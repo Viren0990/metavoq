@@ -1,0 +1,11 @@
+# metavoq.com — Next.js on Netlify (the Next.js runtime is detected automatically).
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# One canonical host: metavoq.com (no www). Canonical URLs in the pages use the same host.
+[[redirects]]
+  from = "https://www.metavoq.com/*"
+  to = "https://metavoq.com/:splat"
+  status = 301
+  force = true

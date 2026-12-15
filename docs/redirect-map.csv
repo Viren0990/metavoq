@@ -1,0 +1,30 @@
+old_url,new_url,notes
+https://www.dmdgold.com/,https://metavoq.com/erp,Homepage → ERP overview
+https://www.dmdgold.com/services,https://metavoq.com/erp/features,Features page (was /services)
+https://www.dmdgold.com/software,https://metavoq.com/erp,"Landing page, a duplicate of the old homepage"
+https://www.dmdgold.com/pricing,https://metavoq.com/erp/pricing,
+https://www.dmdgold.com/our-story,https://metavoq.com/about,Company page sits at the root
+https://www.dmdgold.com/features/custom-order-management,https://metavoq.com/erp/custom-orders,
+https://www.dmdgold.com/features/karigar-gold-tracking,https://metavoq.com/erp/karigar-tracking,
+https://www.dmdgold.com/features/huid-hallmark-tracking,https://metavoq.com/erp/huid-tracking,
+https://www.dmdgold.com/features/gst-e-invoice-jewellery,https://metavoq.com/erp/gst-billing,
+https://www.dmdgold.com/features/b2b-wholesale-order-app,https://metavoq.com/erp/wholesale-app,
+https://www.dmdgold.com/features/jewellery-crm,https://metavoq.com/erp/crm,
+https://www.dmdgold.com/features/purchase-history,https://metavoq.com/erp/purchase-history,
+https://www.dmdgold.com/jewellery-software-pune,https://metavoq.com/erp/jewellery-software-pune,
+https://www.dmdgold.com/guides,https://metavoq.com/erp/guides,
+https://www.dmdgold.com/guides/how-to-track-gold-given-to-karigars,https://metavoq.com/erp/guides/how-to-track-gold-given-to-karigars,Slug kept
+https://www.dmdgold.com/guides/huid-hallmarking-rules-for-jewellery-shops,https://metavoq.com/erp/guides/huid-hallmarking-rules-for-jewellery-shops,Slug kept
+https://www.dmdgold.com/guides/e-invoice-for-jewellery-wholesalers,https://metavoq.com/erp/guides/e-invoice-for-jewellery-wholesalers,Slug kept
+https://www.dmdgold.com/guides/how-to-manage-custom-jewellery-orders,https://metavoq.com/erp/guides/how-to-manage-custom-jewellery-orders,Slug kept
+https://www.dmdgold.com/guides/moving-from-paper-registers-to-jewellery-software,https://metavoq.com/erp/guides/moving-from-paper-registers-to-jewellery-software,Slug kept
+https://www.dmdgold.com/guides/dmd-gold-vs-tally-for-jewellers,https://metavoq.com/erp/guides/metavoq-erp-vs-tally-for-jewellers,Metavoq ERP vs Tally (slug renamed)
+https://www.dmdgold.com/guides/online-marketplace-connecting-jewellery-wholesalers-and-retailers,https://metavoq.com/erp/guides/online-marketplace-connecting-jewellery-wholesalers-and-retailers,Slug kept
+https://www.dmdgold.com/guides/why-jewellery-shops-need-a-crm,https://metavoq.com/erp/guides/why-jewellery-shops-need-a-crm,Slug kept
+https://www.dmdgold.com/guides/why-jewellers-should-keep-purchase-records,https://metavoq.com/erp/guides/why-jewellers-should-keep-purchase-records,Slug kept
+https://www.dmdgold.com/privacy-policy,https://metavoq.com/privacy,
+https://www.dmdgold.com/terms-and-conditions,https://metavoq.com/terms,
+https://www.dmdgold.com/thank-you,https://metavoq.com/thank-you,noindex on both sites
+https://www.dmdgold.com/features,https://metavoq.com/erp/features,No page existed here; catches the bare folder
+https://www.dmdgold.com/features/*,https://metavoq.com/erp/features,"Catch-all for unknown feature URLs (rule only, not tested)"
+https://www.dmdgold.com/guides/*,https://metavoq.com/erp/guides,"Catch-all for unknown guide URLs (rule only, not tested)"

@@ -1,0 +1,34 @@
+/*
+ * Tailwind for the /erp pages ported from dmdgold.com (overview and features).
+ * Theme + utilities, no global preflight: a scoped reset below covers just .erp-legacy,
+ * so the rest of metavoq.com is untouched.
+ */
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css" source(none);
+@source "./";
+@source "../../app/erp";
+@source "../metavoq-home/HomeHero.tsx";
+
+@theme inline {
+  --font-serif: var(--font-michroma), sans-serif;
+  --font-sans: var(--font-inter-tight), system-ui, sans-serif;
+}
+
+.erp-legacy { font-family: var(--font-inter-tight), system-ui, sans-serif; }
+:where(.erp-legacy) :where(*, ::before, ::after) { border-width: 0; border-style: solid; }
+:where(.erp-legacy) :where(h1, h2, h3, h4, h5, h6, p, blockquote, figure, dl, dd, ul, ol) { margin: 0; }
+:where(.erp-legacy) :where(h1, h2, h3, h4, h5, h6) { font-size: inherit; font-weight: inherit; }
+:where(.erp-legacy) :where(ul, ol) { padding: 0; list-style: none; }
+:where(.erp-legacy) :where(button) { background: transparent; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+:where(.erp-legacy) :where(input, select, textarea) { font: inherit; color: inherit; background: transparent; }
+:where(.erp-legacy) :where(img, video, canvas) { display: block; max-width: 100%; }
+.erp-legacy .font-serif { font-weight: 400; letter-spacing: -0.01em; }
+
+@keyframes erpRise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.erp-rise { animation: erpRise .8s cubic-bezier(.2, .7, .2, 1) both; }
+@media (prefers-reduced-motion: reduce) { .erp-rise { animation: none; } }
+
+/* /erp hero: fanned ERP screens */
+.erp-fan-card { transition: transform 1s cubic-bezier(.2, .7, .2, 1), opacity .7s ease, translate .35s ease; }
+.erp-fan-card:hover { translate: 0 -14px; }
+@media (prefers-reduced-motion: reduce) { .erp-fan-card { transition: none; } }

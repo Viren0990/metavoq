@@ -1,0 +1,69 @@
+# dmdgold.com → metavoq.com redirects. Generated from metavoq/docs/redirect-map.csv
+# by scripts/build-redirects.mjs — edit the CSV, not this file.
+#
+# Deploy: copy this file to the dmdgold.com project's public/ folder (public/_redirects)
+# and deploy that site, only once metavoq.com/erp is live. Then run:
+#   node scripts/check-redirects.mjs
+#
+# Not redirected on purpose (payments stay on dmdgold.com for now):
+#   /checkout, /checkout/success, /test-payment, /admin/*, /api/* (incl. the Razorpay
+#   webhook), /_next/*, /images/*, /models/*, /textures/*, /sitemap.xml, /robots.txt
+
+# Pages: one rule per old URL, specific rules first
+/                                                                           https://metavoq.com/erp  301!
+/services                                                                   https://metavoq.com/erp/features  301!
+/services/                                                                  https://metavoq.com/erp/features  301!
+/software                                                                   https://metavoq.com/erp  301!
+/software/                                                                  https://metavoq.com/erp  301!
+/pricing                                                                    https://metavoq.com/erp/pricing  301!
+/pricing/                                                                   https://metavoq.com/erp/pricing  301!
+/our-story                                                                  https://metavoq.com/about  301!
+/our-story/                                                                 https://metavoq.com/about  301!
+/features/custom-order-management                                           https://metavoq.com/erp/custom-orders  301!
+/features/custom-order-management/                                          https://metavoq.com/erp/custom-orders  301!
+/features/karigar-gold-tracking                                             https://metavoq.com/erp/karigar-tracking  301!
+/features/karigar-gold-tracking/                                            https://metavoq.com/erp/karigar-tracking  301!
+/features/huid-hallmark-tracking                                            https://metavoq.com/erp/huid-tracking  301!
+/features/huid-hallmark-tracking/                                           https://metavoq.com/erp/huid-tracking  301!
+/features/gst-e-invoice-jewellery                                           https://metavoq.com/erp/gst-billing  301!
+/features/gst-e-invoice-jewellery/                                          https://metavoq.com/erp/gst-billing  301!
+/features/b2b-wholesale-order-app                                           https://metavoq.com/erp/wholesale-app  301!
+/features/b2b-wholesale-order-app/                                          https://metavoq.com/erp/wholesale-app  301!
+/features/jewellery-crm                                                     https://metavoq.com/erp/crm  301!
+/features/jewellery-crm/                                                    https://metavoq.com/erp/crm  301!
+/features/purchase-history                                                  https://metavoq.com/erp/purchase-history  301!
+/features/purchase-history/                                                 https://metavoq.com/erp/purchase-history  301!
+/jewellery-software-pune                                                    https://metavoq.com/erp/jewellery-software-pune  301!
+/jewellery-software-pune/                                                   https://metavoq.com/erp/jewellery-software-pune  301!
+/guides                                                                     https://metavoq.com/erp/guides  301!
+/guides/                                                                    https://metavoq.com/erp/guides  301!
+/guides/how-to-track-gold-given-to-karigars                                 https://metavoq.com/erp/guides/how-to-track-gold-given-to-karigars  301!
+/guides/how-to-track-gold-given-to-karigars/                                https://metavoq.com/erp/guides/how-to-track-gold-given-to-karigars  301!
+/guides/huid-hallmarking-rules-for-jewellery-shops                          https://metavoq.com/erp/guides/huid-hallmarking-rules-for-jewellery-shops  301!
+/guides/huid-hallmarking-rules-for-jewellery-shops/                         https://metavoq.com/erp/guides/huid-hallmarking-rules-for-jewellery-shops  301!
+/guides/e-invoice-for-jewellery-wholesalers                                 https://metavoq.com/erp/guides/e-invoice-for-jewellery-wholesalers  301!
+/guides/e-invoice-for-jewellery-wholesalers/                                https://metavoq.com/erp/guides/e-invoice-for-jewellery-wholesalers  301!
+/guides/how-to-manage-custom-jewellery-orders                               https://metavoq.com/erp/guides/how-to-manage-custom-jewellery-orders  301!
+/guides/how-to-manage-custom-jewellery-orders/                              https://metavoq.com/erp/guides/how-to-manage-custom-jewellery-orders  301!
+/guides/moving-from-paper-registers-to-jewellery-software                   https://metavoq.com/erp/guides/moving-from-paper-registers-to-jewellery-software  301!
+/guides/moving-from-paper-registers-to-jewellery-software/                  https://metavoq.com/erp/guides/moving-from-paper-registers-to-jewellery-software  301!
+/guides/dmd-gold-vs-tally-for-jewellers                                     https://metavoq.com/erp/guides/metavoq-erp-vs-tally-for-jewellers  301!
+/guides/dmd-gold-vs-tally-for-jewellers/                                    https://metavoq.com/erp/guides/metavoq-erp-vs-tally-for-jewellers  301!
+/guides/online-marketplace-connecting-jewellery-wholesalers-and-retailers   https://metavoq.com/erp/guides/online-marketplace-connecting-jewellery-wholesalers-and-retailers  301!
+/guides/online-marketplace-connecting-jewellery-wholesalers-and-retailers/  https://metavoq.com/erp/guides/online-marketplace-connecting-jewellery-wholesalers-and-retailers  301!
+/guides/why-jewellery-shops-need-a-crm                                      https://metavoq.com/erp/guides/why-jewellery-shops-need-a-crm  301!
+/guides/why-jewellery-shops-need-a-crm/                                     https://metavoq.com/erp/guides/why-jewellery-shops-need-a-crm  301!
+/guides/why-jewellers-should-keep-purchase-records                          https://metavoq.com/erp/guides/why-jewellers-should-keep-purchase-records  301!
+/guides/why-jewellers-should-keep-purchase-records/                         https://metavoq.com/erp/guides/why-jewellers-should-keep-purchase-records  301!
+/privacy-policy                                                             https://metavoq.com/privacy  301!
+/privacy-policy/                                                            https://metavoq.com/privacy  301!
+/terms-and-conditions                                                       https://metavoq.com/terms  301!
+/terms-and-conditions/                                                      https://metavoq.com/terms  301!
+/thank-you                                                                  https://metavoq.com/thank-you  301!
+/thank-you/                                                                 https://metavoq.com/thank-you  301!
+/features                                                                   https://metavoq.com/erp/features  301!
+/features/                                                                  https://metavoq.com/erp/features  301!
+
+# Catch-alls for unknown URLs inside the migrated sections (keep these last)
+/features/*                                                                 https://metavoq.com/erp/features  301!
+/guides/*                                                                   https://metavoq.com/erp/guides  301!
