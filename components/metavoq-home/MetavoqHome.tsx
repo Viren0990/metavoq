@@ -95,11 +95,11 @@ function RingSketch({ style, label = true }: { style?: CSSProperties; label?: bo
 }
 
 const stages = [
-  { n: "1", name: "Metal issue", desc: "Fine weight and purity logged against the karigar." },
-  { n: "2", name: "Casting", desc: "Gross and net weights captured per job." },
-  { n: "3", name: "Setting", desc: "Stones issued, set and counted back." },
-  { n: "4", name: "Polishing", desc: "Loss measured against allowed wastage." },
-  { n: "5", name: "Receipt & hallmark", desc: "Piece tagged, hallmarked and stocked." },
+  { n: "1", name: "Order booked", desc: "The customer picks a design, approximate weight and delivery date." },
+  { n: "2", name: "Confirmed", desc: "Mark the order confirmed once the customer agrees." },
+  { n: "3", name: "Assigned to karigars", desc: "Each item goes to a karigar — different items to different karigars." },
+  { n: "4", name: "Due back", desc: "Set the date each piece is expected back. Revoke or reassign if plans change." },
+  { n: "5", name: "Job cards & receipt", desc: "Download job cards for karigars and a professional order receipt for the customer." },
 ];
 
 export default function MetavoqHome() {
@@ -267,12 +267,13 @@ export default function MetavoqHome() {
               <Link href="/erp" className="mv-lift" style={{ display: "inline-flex", alignItems: "center", gap: "10px", minHeight: "48px", padding: "0 26px", borderRadius: "999px", background: "#D4AF6A", color: "#16130F", fontSize: "13px", fontWeight: 600, letterSpacing: ".14em", textTransform: "uppercase" }}>See the full ERP <span aria-hidden="true">→</span></Link>
             </div>
 
-            {/* Karigar journey */}
+            {/* Order journey */}
             <div className="mv-reveal" style={{ marginTop: "clamp(72px, 8vw, 120px)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "16px", padding: "clamp(28px, 4vw, 56px)", background: "rgba(255,255,255,.03)" }}>
               <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "16px", alignItems: "baseline" }}>
-                <h3 style={{ margin: "0", fontFamily: "var(--font-michroma), sans-serif", fontWeight: "400", fontSize: "clamp(20px, 2vw, 28px)" }}>The karigar journey, traced.</h3>
-                <span style={{ fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", color: "#A89F90" }}><span className="mv-pulse" style={{ color: "#D4AF6A" }}>●</span>  Live job tracking</span>
+                <h3 style={{ margin: "0", fontFamily: "var(--font-michroma), sans-serif", fontWeight: "400", fontSize: "clamp(20px, 2vw, 28px)" }}>The order journey, traced.</h3>
+                <span style={{ fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", color: "#A89F90" }}><span className="mv-pulse" style={{ color: "#D4AF6A" }}>●</span>  Tracked end to end</span>
               </div>
+              <p style={{ margin: "16px 0 0", maxWidth: "720px", fontSize: "15px", lineHeight: "1.65", color: "#A89F90" }}>Custom order &amp; job card management. Much of India&apos;s jewellery business runs on orders — Metavoq ERP tracks the full order cycle, from booking to delivery.</p>
               <div style={{ position: "relative", marginTop: "56px" }}>
                 <div aria-hidden="true" style={{ position: "absolute", left: "10%", right: "10%", top: "13px", height: "1px", background: "linear-gradient(90deg, rgba(212,175,106,.1), rgba(212,175,106,.5), rgba(212,175,106,.1))" }}>
                   <div className="mv-dot" style={{ position: "absolute", top: "-4px", width: "9px", height: "9px", marginLeft: "-4px", borderRadius: "50%", background: "#F0D9A8", boxShadow: "0 0 18px 4px #D4AF6A" }}></div>
