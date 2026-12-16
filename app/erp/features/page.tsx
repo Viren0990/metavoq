@@ -9,9 +9,9 @@ import { featurePages } from "@/lib/content/featurePages";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Features — Retailer & Wholesaler Jewellery Software",
+  title: "Jewellery Software Features — Retail & Wholesale",
   description:
-    "Explore Metavoq ERP's feature-rich jewellery software in two tailored editions — Retailer (billing, inventory, CRM, URD, karigar) and Wholesaler (KYC, cataloging, bulk management, E-invoicing, order tracking). Built for Indian jewellers.",
+    "Every Metavoq ERP module: billing & POS, GST e-invoice, HUID & barcode stock, URD old-gold exchange, karigar tracking, custom orders, CRM and a B2B marketplace.",
   path: "/erp/features",
   keywords: ["jewellery software features", "retailer jewellery software", "wholesaler jewellery software", "jewellery inventory management india", "karigar management software", "jewellery GST billing", "B2B jewellery platform", "HUID tracking software", "jewellery POS software india", "jewellery ERP modules"],
 });

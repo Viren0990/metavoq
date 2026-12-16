@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ContactSection, Crumbs, JsonLd } from "@/components/site/ui";
 import { getGuide, guides, type GuideBlock } from "@/lib/content/guides";
 import { FOUNDER } from "@/lib/site";
-import { abs, breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
+import { abs, breadcrumbJsonLd, faqJsonLd, ORG_ID, pageMetadata, WEBSITE_ID } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const guide = getGuide((await params).slug);
   if (!guide) return {};
-  const meta = pageMetadata({ title: guide.title, description: guide.description, keywords: guide.keywords, path: `/erp/guides/${guide.slug}`, type: "article" });
+  const meta = pageMetadata({ title: guide.seoTitle ?? guide.title, description: guide.description, keywords: guide.keywords, path: `/erp/guides/${guide.slug}`, type: "article" });
   return {
     ...meta,
     authors: [{ name: FOUNDER.name }],
@@ -52,7 +52,9 @@ export default async function GuidePage({ params }: Props) {
   const guide = getGuide((await params).slug);
   if (!guide) notFound();
   const path = `/erp/guides/${guide.slug}`;
-  const others = guides.filter((g) => g.slug !== guide.slug).slice(0, 3);
+  // The next three guides in the list (wrapping round), so every guide is linked from three others.
+  const at = guides.findIndex((g) => g.slug === guide.slug);
+  const others = [1, 2, 3].map((n) => guides[(at + n) % guides.length]);
 
   return (
     <>
@@ -66,8 +68,11 @@ export default async function GuidePage({ params }: Props) {
             datePublished: guide.published,
             dateModified: guide.updated,
             mainEntityOfPage: abs(path),
+            inLanguage: "en-IN",
+            keywords: guide.keywords.join(", "),
+            isPartOf: { "@id": WEBSITE_ID },
             author: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: abs("/about") },
-            publisher: { "@type": "Organization", name: "METAVOQ", logo: { "@type": "ImageObject", url: abs("/metavoq-logo.png") } },
+            publisher: { "@type": "Organization", "@id": ORG_ID, name: "METAVOQ", logo: { "@type": "ImageObject", url: abs("/metavoq-logo.png") } },
           },
           faqJsonLd(guide.faqs),
           breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Metavoq ERP", path: "/erp" }, { name: "Guides", path: "/erp/guides" }, { name: guide.title, path }]),

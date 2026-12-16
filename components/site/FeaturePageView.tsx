@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { ContactSection, CrossSell, Faq, JsonLd, PageHero, SectionHead } from "./ui";
 import { featurePages, type FeaturePage } from "@/lib/content/featurePages";
+import { guides as allGuides, type Guide } from "@/lib/content/guides";
 import { CONTACT } from "@/lib/site";
 import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 
@@ -11,6 +12,7 @@ export function featureMetadata(page: FeaturePage) {
 
 export default function FeaturePageView({ page, h1, children }: { page: FeaturePage; h1?: ReactNode; children?: ReactNode }) {
   const related = page.related.map((slug) => featurePages.find((p) => p.slug === slug)).filter((p): p is FeaturePage => Boolean(p));
+  const guides = (page.guides ?? []).map((slug) => allGuides.find((g) => g.slug === slug)).filter((g): g is Guide => Boolean(g));
 
   return (
     <>
@@ -86,6 +88,23 @@ export default function FeaturePageView({ page, h1, children }: { page: FeatureP
                 <Link key={r.slug} href={r.path} className="mv-card mv-card--hover" style={{ background: "#F5F1E8" }}>
                   <div className="mv-h4">{r.navLabel}</div>
                   <div className="mv-small" style={{ marginTop: "8px" }}>{r.eyebrow} <span aria-hidden="true">→</span></div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* GUIDES */}
+      {guides.length > 0 && (
+        <section className="mv-section">
+          <div className="mv-wrap">
+            <SectionHead eyebrow="05 — Learn more" title="Guides on this topic" />
+            <div className="mv-grid mv-mt-l">
+              {guides.map((g) => (
+                <Link key={g.slug} href={`/erp/guides/${g.slug}`} className="mv-card mv-card--hover">
+                  <div className="mv-h4">{g.title}</div>
+                  <div className="mv-small" style={{ marginTop: "10px" }}>{g.readMinutes} min read <span aria-hidden="true">→</span></div>
                 </Link>
               ))}
             </div>

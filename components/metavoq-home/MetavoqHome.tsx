@@ -10,7 +10,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Fragment, useEffect, useRef, useState, type CSSProperties } from "react";
+import { Fragment, useEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { ClipboardCheck, FileText, Hammer, Receipt, ScanBarcode, ShoppingCart, Store, Users, type LucideIcon } from "lucide-react";
 import WaitlistForm from "@/components/site/WaitlistForm";
 import HomeHero from "./HomeHero";
@@ -102,8 +102,16 @@ const stages = [
   { n: "5", name: "Job cards & receipt", desc: "Download job cards for karigars and a professional order receipt for the customer." },
 ];
 
+/** Phones/tablets show the platform products as an accordion (matches the 899px breakpoint in metavoq-home.css). */
+const NARROW = "(max-width: 899px)";
+const subscribeNarrow = (cb: () => void) => { const m = matchMedia(NARROW); m.addEventListener("change", cb); return () => m.removeEventListener("change", cb); };
+const useNarrow = () => useSyncExternalStore(subscribeNarrow, () => matchMedia(NARROW).matches, () => false);
+
 export default function MetavoqHome() {
   const [tab, setTab] = useState(0);
+  // On phones every product starts closed; tapping one opens its details, tapping it again closes them.
+  const [picked, setPicked] = useState(false);
+  const narrow = useNarrow();
   const [prompt, setPrompt] = useState(0);
   const [typing, setTyping] = useState(false);
   const typingTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -126,7 +134,8 @@ export default function MetavoqHome() {
     const badgeStyle: CSSProperties = p.live
       ? { color: "#FBF8F2", background: "var(--mv-gold)" }
       : { color: "#545B65", border: "1px solid rgba(84,91,101,.45)" };
-    return { ...p, selected: sel, pick: () => setTab(i), tabSel, badgeStyle };
+    const pick = () => { if (picked && sel) setPicked(false); else { setTab(i); setPicked(true); } };
+    return { ...p, selected: sel, expanded: narrow ? picked && sel : sel, pick, tabSel, badgeStyle };
   });
   const cur = products[tab];
 
@@ -156,7 +165,7 @@ export default function MetavoqHome() {
 
         {/* PROOF */}
         <section aria-label="Metavoq in numbers" style={{ borderBottom: "1px solid rgba(22,19,15,.08)" }}>
-          <div style={{ maxWidth: "1360px", margin: "0 auto", padding: "0 clamp(20px, 4vw, 56px)", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))" }}>
+          <div className="mv-proof" style={{ maxWidth: "1360px", margin: "0 auto", padding: "0 clamp(20px, 4vw, 56px)", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))" }}>
             <div className="mv-reveal" style={{ padding: "44px 24px 40px 0", borderRight: "1px solid rgba(22,19,15,.1)" }}><div style={{ fontFamily: "var(--font-michroma), sans-serif", fontSize: "clamp(36px, 4vw, 56px)", lineHeight: "1", color: "var(--mv-gold)" }}><CountUp value="25+" /></div><div style={{ marginTop: "14px", fontSize: "13px", letterSpacing: ".16em", textTransform: "uppercase", color: "#665E52" }}>Years in the trade</div></div>
             <div className="mv-reveal" style={{ ...delay(120), padding: "44px 24px 40px", borderRight: "1px solid rgba(22,19,15,.1)" }}><div style={{ fontFamily: "var(--font-michroma), sans-serif", fontSize: "clamp(36px, 4vw, 56px)", lineHeight: "1", color: "#16130F" }}><CountUp value="500+" /></div><div style={{ marginTop: "14px", fontSize: "13px", letterSpacing: ".16em", textTransform: "uppercase", color: "#665E52" }}>Jewellery shops powered</div></div>
             <div className="mv-reveal" style={{ ...delay(240), padding: "44px 24px 40px", borderRight: "1px solid rgba(22,19,15,.1)" }}><div style={{ fontFamily: "var(--font-michroma), sans-serif", fontSize: "clamp(36px, 4vw, 56px)", lineHeight: "1", color: "#16130F" }}><CountUp value="10M+" /></div><div style={{ marginTop: "14px", fontSize: "13px", letterSpacing: ".16em", textTransform: "uppercase", color: "#665E52" }}>Inventory items tracked</div></div>
@@ -175,20 +184,22 @@ export default function MetavoqHome() {
               <p style={{ margin: "0", maxWidth: "420px", fontSize: "16px", lineHeight: "1.65", color: "#665E52" }}>Each product stands alone. Together they share one ledger of metal, one catalogue of designs and one intelligence across your business.</p>
             </div>
 
-            <div className="mv-reveal" style={{ display: "flex", flexWrap: "wrap", gap: "0", marginTop: "64px", border: "1px solid rgba(22,19,15,.12)", background: "rgba(251,248,242,.55)", boxShadow: "0 40px 80px -48px rgba(22,19,15,.35)" }}>
-              <div role="tablist" aria-label="Metavoq products" style={{ flex: "1 1 340px", minWidth: "0", display: "flex", flexDirection: "column", borderRight: "1px solid rgba(22,19,15,.12)" }}>
+            {/* data-picked, not a class: useReveal adds its own class to this element and a className change would drop it. */}
+            <div className="mv-reveal mv-plat" data-picked={picked || undefined} style={{ display: "flex", flexWrap: "wrap", gap: "0", marginTop: "64px", border: "1px solid rgba(22,19,15,.12)", background: "rgba(251,248,242,.55)", boxShadow: "0 40px 80px -48px rgba(22,19,15,.35)" }}>
+              <div className="mv-plat-list" style={{ flex: "1 1 340px", minWidth: "0", display: "flex", flexDirection: "column", borderRight: "1px solid rgba(22,19,15,.12)" }}>
                 {products.map((p, i) => (<Fragment key={i}>
-                  <button className="mv-tab" role="tab" aria-selected={p.selected} onClick={p.pick} style={{ all: "unset", boxSizing: "border-box", cursor: "pointer", display: "block", width: "100%", padding: "32px 32px 30px", borderBottom: "1px solid rgba(22,19,15,.12)", transition: "background .3s", ...p.tabSel }}>
+                  <button type="button" id={`mv-plat-tab-${i}`} className="mv-tab" aria-expanded={p.expanded} aria-controls="mv-plat-panel" onClick={p.pick} style={{ all: "unset", order: i * 2, boxSizing: "border-box", cursor: "pointer", display: "block", width: "100%", padding: "32px 32px 30px", borderBottom: "1px solid rgba(22,19,15,.12)", transition: "background .3s", ...p.tabSel }}>
                     <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
                       <span style={{ fontFamily: "var(--font-michroma), sans-serif", fontSize: "12px", letterSpacing: ".14em", color: "#665E52" }}>{p.code}</span>
                       <span style={{ fontSize: "11px", letterSpacing: ".18em", textTransform: "uppercase", padding: "5px 10px", borderRadius: "999px", ...p.badgeStyle }}>{p.status}</span>
                     </span>
                     <span style={{ display: "block", marginTop: "18px", fontFamily: "var(--font-michroma), sans-serif", fontSize: "22px", color: "#16130F" }}>{p.name}</span>
                     <span style={{ display: "block", marginTop: "8px", fontSize: "15px", color: "#665E52" }}>{p.tag}</span>
+                    <span className="mv-plat-more" aria-hidden="true">{p.expanded ? "Hide details" : "View details"}<i></i></span>
                   </button>
                 </Fragment>))}
               </div>
-              <div role="tabpanel" style={{ flex: "999 1 520px", minWidth: "0", padding: "clamp(32px, 4vw, 56px)", position: "relative", overflow: "hidden" }}>
+              <div id="mv-plat-panel" role="region" aria-labelledby={`mv-plat-tab-${tab}`} className="mv-plat-panel" style={{ order: tab * 2 + 1, flex: "999 1 520px", minWidth: "0", padding: "clamp(32px, 4vw, 56px)", position: "relative", overflow: "hidden" }}>
                 <div aria-hidden="true" style={{ position: "absolute", right: "-40px", bottom: "-70px", fontFamily: "var(--font-michroma), sans-serif", fontSize: "260px", lineHeight: "1", color: "rgba(113,85,34,.08)" }}>{cur.num}</div>
                 <div key={tab} className="mv-swap mv-panel-grid" style={{ position: "relative" }}>
                  <div>
@@ -262,7 +273,7 @@ export default function MetavoqHome() {
               })}
             </div>
 
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "20px", marginTop: "32px" }}>
+            <div className="mv-erp-plans" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "20px", marginTop: "32px" }}>
               <span style={{ fontSize: "15px", color: "#CFC7B8" }}>Plans from <strong style={{ fontWeight: "600", color: "#F5F1E8" }}>₹6,000 / year</strong> · Free demo</span>
               <Link href="/erp" className="mv-lift" style={{ display: "inline-flex", alignItems: "center", gap: "10px", minHeight: "48px", padding: "0 26px", borderRadius: "999px", background: "#D4AF6A", color: "#16130F", fontSize: "13px", fontWeight: 600, letterSpacing: ".14em", textTransform: "uppercase" }}>See the full ERP <span aria-hidden="true">→</span></Link>
             </div>
@@ -274,13 +285,13 @@ export default function MetavoqHome() {
                 <span style={{ fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", color: "#A89F90" }}><span className="mv-pulse" style={{ color: "#D4AF6A" }}>●</span>  Tracked end to end</span>
               </div>
               <p style={{ margin: "16px 0 0", maxWidth: "720px", fontSize: "15px", lineHeight: "1.65", color: "#A89F90" }}>Custom order &amp; job card management. Much of India&apos;s jewellery business runs on orders — Metavoq ERP tracks the full order cycle, from booking to delivery.</p>
-              <div style={{ position: "relative", marginTop: "56px" }}>
-                <div aria-hidden="true" style={{ position: "absolute", left: "10%", right: "10%", top: "13px", height: "1px", background: "linear-gradient(90deg, rgba(212,175,106,.1), rgba(212,175,106,.5), rgba(212,175,106,.1))" }}>
+              <div className="mv-jr-wrap" style={{ position: "relative", marginTop: "56px" }}>
+                <div aria-hidden="true" className="mv-jr-line" style={{ position: "absolute", left: "10%", right: "10%", top: "13px", height: "1px", background: "linear-gradient(90deg, rgba(212,175,106,.1), rgba(212,175,106,.5), rgba(212,175,106,.1))" }}>
                   <div className="mv-dot" style={{ position: "absolute", top: "-4px", width: "9px", height: "9px", marginLeft: "-4px", borderRadius: "50%", background: "#F0D9A8", boxShadow: "0 0 18px 4px #D4AF6A" }}></div>
                 </div>
-                <ol style={{ listStyle: "none", margin: "0", padding: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "32px 16px", position: "relative" }}>
+                <ol className="mv-jr" style={{ listStyle: "none", margin: "0", padding: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "32px 16px", position: "relative" }}>
                   {stages.map((s, i) => (<Fragment key={i}>
-                    <li style={{ textAlign: "center", padding: "0 8px" }}>
+                    <li className="mv-jr-step" style={{ textAlign: "center", padding: "0 8px" }}>
                       <div style={{ width: "27px", height: "27px", margin: "0 auto", border: "1px solid #D4AF6A", borderRadius: "50%", background: "#1F1B16", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-michroma), sans-serif", fontSize: "10px", color: "#D4AF6A" }}>{s.n}</div>
                       <div style={{ marginTop: "22px", fontFamily: "var(--font-michroma), sans-serif", fontSize: "14px" }}>{s.name}</div>
                       <p style={{ margin: "10px 0 0", fontSize: "14px", lineHeight: "1.55", color: "#A89F90" }}>{s.desc}</p>
@@ -295,7 +306,7 @@ export default function MetavoqHome() {
         {/* DESIGN / CAD */}
         <section id="design" style={{ borderTop: "1px solid rgba(22,19,15,.08)", background: "#ECE6DA", position: "relative" }}>
           <div style={{ maxWidth: "1360px", margin: "0 auto", padding: "clamp(80px, 10vw, 140px) clamp(20px, 4vw, 56px)", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "clamp(40px, 6vw, 96px)" }}>
-            <div className="mv-reveal" style={{ flex: "1 1 420px", minWidth: "0", display: "flex", justifyContent: "center", position: "relative" }}>
+            <div className="mv-reveal mv-design-art" style={{ flex: "1 1 420px", minWidth: "0", display: "flex", justifyContent: "center", position: "relative" }}>
               <div aria-hidden="true" style={{ position: "absolute", inset: "0", margin: "auto", width: "80%", aspectRatio: "1", borderRadius: "50%", background: "radial-gradient(circle, rgba(212,175,106,.30), transparent 65%)" }}></div>
               <RingSketch style={{ position: "relative", width: "min(100%, 520px)", height: "auto" }} />
             </div>

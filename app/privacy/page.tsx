@@ -3,7 +3,7 @@ import { PageHero } from "@/components/site/ui";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Privacy Policy — METAVOQ",
+  title: "Privacy Policy",
   description:
     "Read the Privacy Policy of METAVOQ. Learn how we collect, use, store, and protect your personal and business information.",
   path: "/privacy",

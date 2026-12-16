@@ -182,14 +182,14 @@ export default function RetailerFeatures() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16 space-y-4"
         >
-          <h2 className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
+          <p className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
             <span>For Retailers</span>
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
-          </h2>
-          <h3 className="text-3xl md:text-5xl font-serif text-[#16130F]">
+          </p>
+          <h2 className="text-3xl md:text-5xl font-serif text-[#16130F]">
             A <span className="text-[#715522]">Premium</span> B2B Jewellery Buying Experience
-          </h3>
+          </h2>
           <p className="text-[#665E52] max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
             Your B2B buyers get a Flipkart-like shopping experience — browse catalogues, save favourites, place orders, and track deliveries, all from their device.
           </p>
@@ -226,9 +226,9 @@ export default function RetailerFeatures() {
                       <Icon className="w-4 h-4 text-[#715522]" />
                     </div>
                     <div>
-                      <h4 className="text-[#16130F] font-bold text-sm mb-1 group-hover:text-[#715522] transition-colors duration-300">
+                      <h3 className="text-[#16130F] font-bold text-sm mb-1 group-hover:text-[#715522] transition-colors duration-300">
                         {feature.title}
-                      </h4>
+                      </h3>
                       <p className="text-[#665E52] text-xs leading-relaxed mb-2">
                         {feature.description}
                       </p>

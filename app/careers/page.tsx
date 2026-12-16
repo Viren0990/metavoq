@@ -3,7 +3,7 @@ import { CONTACT } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Careers at METAVOQ — Jewellery Software, Pune",
+  title: "Careers — Jewellery Software Jobs in Pune",
   description: "Work on software for the precious metal and jewellery trade at METAVOQ in Pune. Send us your CV.",
   path: "/careers",
 });

@@ -9,6 +9,8 @@ export type GuideBlock =
 export type Guide = {
   slug: string;
   title: string;
+  /** Shorter title for search results; the page h1 keeps `title`. */
+  seoTitle?: string;
   description: string;
   keywords: string[];
   category: 'Guide' | 'Comparison';
@@ -28,7 +30,184 @@ const SIMPLE_UI =
 
 export const guides: Guide[] = [
   {
+    slug: 'how-to-choose-jewellery-software',
+    seoTitle: 'How to Choose Jewellery Software in India',
+    title: 'How to Choose Jewellery Software in India — A 12-Point Checklist',
+    description: 'What to check before buying jewellery software in India: weight-based billing, GST and e-invoice, HUID, karigar tracking, old gold, support and price.',
+    keywords: ['how to choose jewellery software', 'best jewellery software india', 'jewellery billing software checklist', 'jewellery ERP software india', 'jewellery shop software features', 'gold billing software'],
+    category: 'Guide',
+    readMinutes: 7,
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    summary: 'Pick software made for jewellery, not general retail: it must bill by weight, purity, gold rate, making charges and wastage, handle GST, e-invoice and HUID, track gold with karigars and old-gold exchange, and come with real support. Always test it on your own stock in a demo before you pay.',
+    sections: [
+      {
+        heading: 'Why generic billing software falls short for jewellers',
+        blocks: [
+          { type: 'p', text: 'A general billing app thinks in pieces and fixed prices. A jewellery shop thinks in grams, purity and today’s rate. Every bill depends on gross and net weight, the purity of the metal, the day’s gold rate, making charges and wastage — and the stock, the karigars and the old gold coming back over the counter all move in grams too.' },
+          { type: 'p', text: 'So the first question is simple: was this software built for jewellery, or adapted to it? The checklist below is what we would ask any vendor — including us.' },
+        ],
+      },
+      {
+        heading: 'The 12-point checklist',
+        blocks: [
+          { type: 'ol', items: [
+            'Weight-based billing — gross weight, net weight and purity on every item, priced at the daily gold rate.',
+            'Making charges and wastage — per gram, percentage or flat, the way you actually charge them.',
+            'GST done right — correct tax on gold jewellery, and B2C and B2B bill formats.',
+            'E-invoicing — if your turnover is above the e-invoice limit, IRN and QR code generated from the bill itself.',
+            'HUID and hallmark records — the HUID stored with every piece and printed on the bill.',
+            'Barcode tags and stock-take — print tags, scan to bill, and count the whole showroom by scanning.',
+            'Old gold (URD) purchase and exchange — buy old gold from customers and adjust its value against a new bill.',
+            'Karigar tracking — gold issued and received on challans, a fine-gold balance per karigar and the ghat (loss) on every job.',
+            'Custom orders — order receipts for customers, job cards for karigars and return dates per item.',
+            'Customer records — purchase history, occasions and offers, so customers come back.',
+            'Wholesale tools (if you are a wholesaler) — order booking, bulk invoices and a way for retailers to order from you.',
+            'Support, data and price — who helps you when billing stops on a festival day, where your data is kept, and what you pay every year.',
+          ] },
+        ],
+      },
+      {
+        heading: 'Questions to ask in the demo',
+        blocks: [
+          { type: 'ul', items: [
+            'Can you make a bill for one of my real items — with my making charge and wastage — while I watch?',
+            'How do I enter my existing stock: one by one, or by bulk upload?',
+            'What happens to a HUID when a piece is sold, returned or sent for repair?',
+            'Show me a karigar’s fine-gold balance after one issue and one receipt.',
+            'Is the price yearly or one-time? What is included, and what costs extra?',
+            'How do I reach support — phone, WhatsApp, remote help — and at what hours?',
+            'Can my family members and counter staff use it without computer training?',
+          ] },
+          { type: 'callout', text: 'The best test is your own data. A demo on your stock, your karigars and your counter will tell you more than any feature list.' },
+        ],
+      },
+      {
+        heading: 'Retailer, wholesaler or manufacturer?',
+        blocks: [
+          { type: 'table', head: ['Your business', 'Must-haves'], rows: [
+            ['Retail showroom', 'POS billing at the gold rate, HUID and barcode stock, old-gold exchange, custom orders, customer records'],
+            ['Wholesaler', 'Order booking, GST invoicing and e-invoice, bulk invoicing, karigar and job-work management, a B2B ordering channel for retailers'],
+            ['Manufacturer', 'Karigar gold issue and receipt, ghat tracking, job cards, fine-gold balances, e-invoice'],
+          ] },
+        ],
+      },
+      {
+        heading: 'Where Metavoq ERP fits',
+        blocks: [
+          { type: 'p', text: `${SIMPLE_UI} It comes in two editions: the Retailer Edition at ₹6,000 a year for showrooms, and the Wholesaler Edition at ₹12,000 a year for wholesalers and manufacturers, both with full support included. It covers every point on this checklist, and you can book a free demo on your own stock before you decide.` },
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the most important feature in jewellery software?', answer: 'Weight-based billing: every item needs gross weight, net weight and purity, priced at the daily gold rate with your making charges and wastage. Everything else — stock, GST, karigars, old gold — builds on that.' },
+      { question: 'Can I use normal retail billing software for a jewellery shop?', answer: 'You can make basic bills, but general retail software does not understand purity, gold rate, making charges, wastage, HUID, karigar gold or old-gold exchange, so most of that ends up back on paper.' },
+      { question: 'How much does jewellery software cost in India?', answer: 'Prices vary widely between yearly plans and one-time licences, so compare what is included. Metavoq ERP costs ₹6,000 a year for the Retailer Edition and ₹12,000 a year for the Wholesaler Edition, with full support included.' },
+      { question: 'Should I ask for a demo before buying?', answer: 'Yes. Ask the vendor to bill one of your real items and show a karigar balance on your own data. Metavoq offers a free demo.' },
+    ],
+    cta: { label: 'Book a free demo', href: '/contact', text: 'See Metavoq ERP on your own stock, karigars and counter.' },
+  },
+  {
+    slug: 'jewellery-terms-explained',
+    seoTitle: 'Jewellery Terms Explained: 916, HUID & Wastage',
+    title: 'Jewellery Terms Explained: 916, HUID, Making Charges, Wastage & More',
+    description: 'What 916, karat, HUID, gross, net and fine weight, making charges, wastage, ghat, tunch and URD mean on a jewellery bill — explained simply.',
+    keywords: ['916 gold meaning', '22k vs 916', 'making charges meaning', 'wastage in jewellery', 'fine weight gold', 'net weight vs gross weight jewellery', 'URD purchase meaning', 'ghat meaning jewellery'],
+    category: 'Guide',
+    readMinutes: 6,
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    regulatoryNote: true,
+    summary: '916 means 91.6% pure gold, which is 22 karat. Gross weight is the whole piece, net weight is the metal only, and fine weight is the pure gold inside it. Making charges pay for the work, wastage covers metal lost in making, and a HUID is the 6-character code in every BIS hallmark.',
+    sections: [
+      {
+        heading: 'Purity: karat, fineness and 916',
+        blocks: [
+          { type: 'p', text: 'Karat (K) measures gold purity out of 24 parts. Fineness says the same thing in parts per thousand — that is the number you see in the hallmark.' },
+          { type: 'table', head: ['Karat', 'Fineness', 'Pure gold content'], rows: [
+            ['24K', '999', '99.9%'],
+            ['22K', '916', '91.6%'],
+            ['18K', '750', '75.0%'],
+            ['14K', '585', '58.5%'],
+          ] },
+          { type: 'p', text: 'So “916 gold” and “22 karat gold” mean the same purity. Tunch is the purity found when the metal is actually tested — the trade’s way of saying what a piece really contains.' },
+        ],
+      },
+      {
+        heading: 'Weight: gross, net and fine',
+        blocks: [
+          { type: 'ul', items: [
+            'Gross weight — the whole piece as it sits on the scale, stones and all.',
+            'Net weight — the metal only: gross weight minus the weight of stones and other non-metal parts.',
+            'Fine weight — the pure gold inside the metal: net weight × purity. For example, 10 g of 22K (916) gold contains 9.16 g of fine gold.',
+          ] },
+          { type: 'p', text: 'Fine weight is how jewellers keep accounts with karigars and suppliers, because it compares metal of different purities on equal terms.' },
+        ],
+      },
+      {
+        heading: 'Charges on the bill',
+        blocks: [
+          { type: 'ul', items: [
+            'Gold rate — the day’s price of gold, applied to the weight of the piece.',
+            'Making charges — the charge for the craftsmanship, set per gram, as a percentage of the metal value, or as a flat amount.',
+            'Wastage (also called value addition or VA) — an allowance for the metal lost while making the piece, usually a percentage of its weight.',
+            'GST — tax on the sale. Gold jewellery is taxed at 3%; check the current rate for other items and services.',
+          ] },
+        ],
+      },
+      {
+        heading: 'Hallmark and HUID',
+        blocks: [
+          { type: 'ul', items: [
+            'BIS hallmark — the purity certification of the Bureau of Indian Standards. Today it has three marks: the BIS logo, the purity grade (such as 22K916) and the HUID.',
+            'HUID (Hallmark Unique Identification) — a 6-character alphanumeric code unique to each hallmarked piece. Customers can check it in the BIS CARE app.',
+            'AHC — an Assaying & Hallmarking Centre recognised by BIS, where pieces are tested and hallmarked.',
+          ] },
+        ],
+      },
+      {
+        heading: 'Karigars and making',
+        blocks: [
+          { type: 'ul', items: [
+            'Karigar — the craftsman who makes or repairs jewellery.',
+            'Issue and receipt challans — the documents recording metal given to a karigar and the finished work and metal returned.',
+            'Ghat — the loss of metal during a karigar’s work. Jewellers agree an allowed ghat and compare it with the actual loss on each job.',
+            'Job work — making jewellery from metal supplied by someone else.',
+            'Job card — the sheet given to the karigar with the details of the piece to be made.',
+          ] },
+        ],
+      },
+      {
+        heading: 'Old gold, invoices and wholesale',
+        blocks: [
+          { type: 'ul', items: [
+            'URD purchase — buying from an unregistered dealer, most often old gold bought from a customer who is not GST-registered, recorded on a URD purchase invoice.',
+            'Old gold exchange — the value of the customer’s old gold is deducted from the bill for their new piece.',
+            'E-invoice and IRN — a B2B invoice registered on the government Invoice Registration Portal, which returns an Invoice Reference Number (IRN) and a signed QR code. Required above the turnover limit.',
+            'Approval / memo — jewellery given to a retailer or customer to show or try, which is returned if it is not bought.',
+            'Bullion — gold or silver in bars and coins rather than jewellery.',
+          ] },
+        ],
+      },
+      {
+        heading: 'Keeping all of this in one place',
+        blocks: [
+          { type: 'p', text: `${SIMPLE_UI} Metavoq ERP records gross weight, net weight and purity for every item, prices bills at the daily gold rate with making charges and wastage, stores HUIDs, handles URD old-gold exchange, and keeps a fine-gold balance for every karigar.` },
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What does 916 mean on gold?', answer: '916 means the gold is 91.6% pure, which is 22 karat. It is shown in the BIS hallmark as 22K916.' },
+      { question: 'What is the difference between gross weight and net weight?', answer: 'Gross weight is the whole piece including stones; net weight is the metal only, after subtracting the weight of stones and other non-metal parts.' },
+      { question: 'What is fine weight?', answer: 'Fine weight is the pure gold in a piece: net weight multiplied by purity. 10 g of 22K (916) gold has 9.16 g of fine gold.' },
+      { question: 'What are making charges and wastage?', answer: 'Making charges pay for the craftsmanship. Wastage (value addition) is an allowance for metal lost while making the piece, usually a percentage of its weight.' },
+      { question: 'What is a URD purchase in jewellery?', answer: 'A URD purchase is a purchase from an unregistered dealer — usually old gold bought from a customer who is not GST-registered — recorded on a URD purchase invoice.' },
+    ],
+    cta: { label: 'See jewellery billing in Metavoq ERP', href: '/erp/gst-billing', text: 'Bill by weight, purity, gold rate, making charges and wastage — with HUID and old-gold exchange built in.' },
+  },
+  {
     slug: 'how-to-track-gold-given-to-karigars',
+    seoTitle: 'How to Track Gold Given to Karigars',
     title: 'How to Track Gold Given to Karigars (Without Losing a Gram)',
     description: 'A practical guide for jewellers on tracking gold issued to karigars — issue and receive challans, fine-gold balance, ghat (loss) and the records you should keep.',
     keywords: ['how to track gold given to karigar', 'karigar gold tracking', 'karigar ghat calculation', 'karigar challan', 'karigar fine gold balance'],
@@ -93,6 +272,7 @@ export const guides: Guide[] = [
   },
   {
     slug: 'huid-hallmarking-rules-for-jewellery-shops',
+    seoTitle: 'HUID Hallmarking Rules for Jewellery Shops',
     title: 'HUID Hallmarking Rules for Jewellery Shops — Explained Simply',
     description: 'What HUID is, what a BIS hallmark contains, what jewellery shops must do, and how to keep HUID records for every piece in your stock.',
     keywords: ['HUID rules for jewellers', 'HUID hallmark explained', 'BIS hallmarking rules', 'HUID number jewellery', 'hallmark jewellery shop india'],
@@ -153,6 +333,7 @@ export const guides: Guide[] = [
   },
   {
     slug: 'e-invoice-for-jewellery-wholesalers',
+    seoTitle: 'E-Invoice for Jewellery Wholesalers Explained',
     title: 'E-Invoice for Jewellery Wholesalers: When It Applies and How to Do It',
     description: 'When GST e-invoicing applies to jewellery wholesalers and manufacturers, what IRN and the QR code are, and a simple step-by-step process.',
     keywords: ['e-invoice for jewellers', 'e-invoice jewellery wholesaler', 'IRN jewellery', 'gst e-invoice threshold', 'e-invoice gold'],
@@ -200,6 +381,7 @@ export const guides: Guide[] = [
   },
   {
     slug: 'how-to-manage-custom-jewellery-orders',
+    seoTitle: 'How to Manage Custom Jewellery Orders',
     title: 'How to Manage Custom Jewellery Orders — From Counter to Karigar and Back',
     description: 'A step-by-step system for custom jewellery orders: taking the order, confirming it, assigning items to karigars, job cards, return dates and customer receipts.',
     keywords: ['how to manage jewellery orders', 'custom jewellery order process', 'jewellery job card', 'jewellery order book', 'karigar order tracking'],
@@ -250,8 +432,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'moving-from-paper-registers-to-jewellery-software',
+    seoTitle: 'Paper Registers to Jewellery Software',
     title: 'Moving From Paper Registers to Jewellery Software — Before the Festive Season',
-    description: 'How a jewellery shop can switch from paper registers or old desktop software to jewellery software without disrupting billing — what to prepare, when to switch, and how to train staff.',
+    description: 'How to move from paper registers or old desktop software to jewellery software without disrupting billing: what to prepare, when to switch, how to train staff.',
     keywords: ['jewellery software for beginners', 'switch to jewellery software', 'paper register to software jewellery', 'easy jewellery billing software', 'jewellery shop computerisation'],
     category: 'Guide',
     readMinutes: 5,
@@ -300,8 +483,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'metavoq-erp-vs-tally-for-jewellers',
+    seoTitle: 'Metavoq ERP vs Tally for Jewellers',
     title: 'Metavoq ERP vs Tally for Jewellers — An Honest Comparison',
-    description: 'A fair comparison of Metavoq ERP and TallyPrime for jewellery businesses: what each is built for, jewellery features, ease of use, accounting, pricing, and when to use both.',
+    description: 'A fair comparison of Metavoq ERP and TallyPrime for jewellers: what each is built for, jewellery features, ease of use, accounting, pricing and using both.',
     keywords: ['metavoq vs tally', 'tally for jewellers', 'tally vs jewellery software', 'best software for jewellery shop', 'jewellery software comparison'],
     category: 'Comparison',
     readMinutes: 6,
@@ -362,8 +546,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'online-marketplace-connecting-jewellery-wholesalers-and-retailers',
+    seoTitle: 'B2B Jewellery Marketplace: How It Works',
     title: 'How an Online Marketplace Connects Jewellery Wholesalers and Retailers',
-    description: 'Why jewellery wholesalers and retailers are moving orders online, how a B2B jewellery marketplace works, and what both sides should look for — KYC, rate locking, catalogues and order tracking.',
+    description: 'How a B2B jewellery marketplace works for wholesalers and retailers, and what to look for: KYC-verified buyers, rate locking, catalogues and order tracking.',
     keywords: ['B2B jewellery marketplace', 'jewellery wholesale online india', 'online jewellery ordering for retailers', 'jewellery wholesaler retailer platform', 'buy jewellery wholesale online'],
     category: 'Guide',
     readMinutes: 6,
@@ -425,8 +610,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'why-jewellery-shops-need-a-crm',
+    seoTitle: 'Why Every Jewellery Shop Needs a CRM',
     title: 'Why Every Jewellery Shop Needs a CRM (and What It Should Do)',
-    description: 'Why customer relationships matter more in jewellery than almost any other trade, what a jewellery CRM should do, and simple ways to turn one-time buyers into lifelong customers.',
+    description: 'Why customer relationships matter so much in jewellery, what a jewellery CRM should do, and simple ways to turn one-time buyers into lifelong customers.',
     keywords: ['CRM for jewellery shop', 'importance of CRM jewellery', 'jewellery customer retention', 'jewellery customer database', 'jewellery repeat customers'],
     category: 'Guide',
     readMinutes: 5,
@@ -481,8 +667,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'why-jewellers-should-keep-purchase-records',
+    seoTitle: 'Why Jewellers Should Keep Purchase Records',
     title: 'Why Jewellers Should Keep Proper Purchase Records',
-    description: 'Why recording every purchase — what you bought, from whom and when — matters for jewellery retailers and wholesalers, and how to build a simple purchase-record habit.',
+    description: 'Why recording every purchase — what you bought, from whom and when — matters for jewellers, and how to build a simple purchase-record habit.',
     keywords: ['jewellery purchase records', 'importance of purchase history', 'jewellery purchase register', 'supplier records jewellery', 'jewellery stock purchase tracking'],
     category: 'Guide',
     readMinutes: 4,

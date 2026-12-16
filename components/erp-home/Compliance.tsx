@@ -18,13 +18,13 @@ export default function Compliance() {
         {/* LEFT: TEXT CONTENT */}
         <div className="flex-1 space-y-6 z-10 w-full">
           <div>
-            <h2 className="text-[#C6A87C] text-xs font-bold tracking-[0.3em] uppercase mb-3">
+            <p className="text-[#C6A87C] text-xs font-bold tracking-[0.3em] uppercase mb-3">
               Uncompromising Security
-            </h2>
-            <h3 className="text-3xl md:text-4xl font-serif text-white leading-tight">
+            </p>
+            <h2 className="text-3xl md:text-4xl font-serif text-white leading-tight">
               Compliance is <br />
               <span className="text-[#C6A87C]">Always On</span>
-            </h3>
+            </h2>
           </div>
           
           <p className="text-[#B5AC9C] text-base leading-relaxed max-w-lg">
@@ -37,21 +37,21 @@ export default function Compliance() {
             <div className="flex gap-3">
               <CheckIcon />
               <div>
-                <h4 className="text-white font-medium text-base">Built with Your Security in Mind</h4>
+                <h3 className="text-white font-medium text-base">Built with Your Security in Mind</h3>
                 <p className="text-[#A89F90] text-sm">Hosted on secure, privately managed in-house servers</p>
               </div>
             </div>
             <div className="flex gap-3">
               <CheckIcon />
               <div>
-                <h4 className="text-white font-medium text-base">GST & e-Invoicing</h4>
+                <h3 className="text-white font-medium text-base">GST & e-Invoicing</h3>
                 <p className="text-[#A89F90] text-sm">Automated tax calculations and e-way bill generation.</p>
               </div>
             </div>
             <div className="flex gap-3">
               <CheckIcon />
               <div>
-                <h4 className="text-white font-medium text-base">Vendor Data Validation</h4>
+                <h3 className="text-white font-medium text-base">Vendor Data Validation</h3>
                 <p className="text-[#A89F90] text-sm">Real-time MSME and PAN verification.</p>
               </div>
             </div>

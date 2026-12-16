@@ -3,7 +3,7 @@ import { PageHero } from "@/components/site/ui";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Terms & Conditions — METAVOQ",
+  title: "Terms & Conditions",
   description:
     "Read the Terms & Conditions for Metavoq ERP. Covers licensing, pricing, refund policy, support, and more.",
   path: "/terms",

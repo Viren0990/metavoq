@@ -60,14 +60,14 @@ export default function FAQ() {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 space-y-4"
         >
-          <h2 className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
+          <p className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
             <span>Frequently Asked Questions</span>
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
-          </h2>
-          <h3 className="text-3xl md:text-4xl font-serif text-[#16130F]">
+          </p>
+          <h2 className="text-3xl md:text-4xl font-serif text-[#16130F]">
             Everything About <span className="text-[#715522]">Metavoq ERP</span> Jewellery Software
-          </h3>
+          </h2>
           <p className="text-[#665E52] max-w-xl mx-auto text-base leading-relaxed">
             Have questions about Metavoq ERP jewellery software? Find your answers below.
           </p>

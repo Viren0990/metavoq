@@ -26,7 +26,7 @@ export default function CustomOrderManagementPage() {
   return (
     <FeaturePageView
       page={page}
-      h1={<>Every custom order, from the <span className="mv-gold">counter</span> to the <span className="mv-gold">karigar</span> and back.</>}
+      h1={<>Jewellery order management: every custom order, from the <span className="mv-gold">counter</span> to the <span className="mv-gold">karigar</span> and back.</>}
     >
       <section className="mv-section">
         <div className="mv-wrap">

@@ -44,18 +44,48 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
 
 const ADDRESS = { "@type": "PostalAddress", ...CONTACT.address };
 
+/** Stable ids so every page's structured data points at the same organisation and website. */
+export const ORG_ID = `${SITE_URL}/#organization`;
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+const PUBLISHER = { "@type": "Organization", "@id": ORG_ID, name: "METAVOQ", url: SITE_URL };
+
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    name: "METAVOQ",
+    alternateName: ["Metavoq", "Metavoq ERP"],
+    url: SITE_URL,
+    inLanguage: "en-IN",
+    publisher: PUBLISHER,
+  };
+}
+
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": ORG_ID,
     name: "METAVOQ",
+    alternateName: "Metavoq",
     url: SITE_URL,
     logo: abs("/metavoq-logo.png"),
     description: "Software for the precious metal and jewellery industry, built in Pune: Metavoq ERP, Metavoq Design and Metavoq AI.",
     email: CONTACT.email,
     telephone: CONTACT.phoneSchema,
     address: ADDRESS,
-    founder: { "@type": "Person", name: FOUNDER.name },
+    founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role, url: abs("/about") },
+    areaServed: { "@type": "Country", name: "India" },
+    knowsAbout: [
+      "Jewellery software",
+      "Jewellery ERP",
+      "Jewellery billing and GST e-invoicing",
+      "HUID hallmark tracking",
+      "Karigar gold tracking",
+      "Jewellery CAD",
+      "AI for jewellers",
+    ],
     contactPoint: {
       "@type": "ContactPoint",
       telephone: CONTACT.phoneSchema,
@@ -79,14 +109,37 @@ export function erpSoftwareJsonLd() {
     url: abs("/erp"),
     description:
       "Jewellery ERP software for retailers and wholesalers: GST billing and e-invoicing, HUID and stock tracking, karigar gold tracking, custom orders, CRM and a B2B wholesale order app.",
+    featureList: [
+      "GST billing and POS with daily gold rate, making charges and wastage",
+      "GST e-invoice with IRN and QR code",
+      "HUID hallmark tracking, barcode tags and scan-based stock-take",
+      "Stock register by gross weight, net weight and purity",
+      "Old-gold (URD) purchase and exchange",
+      "Karigar gold issue and receipt with fine-gold balance and ghat tracking",
+      "Custom order management with karigar job cards and customer receipts",
+      "Jewellery CRM with purchase history and birthday offers",
+      "B2B wholesale order app and marketplace for retailers",
+      "Quotations and purchase records",
+    ],
+    audience: { "@type": "BusinessAudience", audienceType: "Jewellery retailers, wholesalers and manufacturers in India" },
     offers: PRICING_PLANS.map((p) => ({
       "@type": "Offer",
-      name: p.name,
+      name: `Metavoq ERP ${p.name}`,
+      description: p.tagline,
       price: p.priceNumber,
       priceCurrency: "INR",
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        price: p.priceNumber,
+        priceCurrency: "INR",
+        unitText: "per year",
+        referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "ANN" },
+      },
+      availability: "https://schema.org/InStock",
       url: abs("/erp/pricing"),
+      seller: PUBLISHER,
     })),
-    publisher: { "@type": "Organization", name: "METAVOQ", url: SITE_URL },
+    publisher: PUBLISHER,
   };
 }
 
@@ -100,7 +153,7 @@ export function aiSoftwareJsonLd() {
     operatingSystem: "Web",
     url: abs("/ai"),
     description:
-      "An AI trained specifically for precious metal and jewellery, connected to Metavoq ERP: purity and hallmark knowledge, quotes with making charges and GST, karigar loss analysis and answers from your own data.",
-    publisher: { "@type": "Organization", name: "METAVOQ", url: SITE_URL },
+      "Coming soon. An AI trained specifically for precious metal and jewellery, connected to Metavoq ERP: purity and hallmark knowledge, quotes with making charges and GST, karigar loss analysis and answers from your own data.",
+    publisher: PUBLISHER,
   };
 }

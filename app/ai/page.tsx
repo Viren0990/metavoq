@@ -5,9 +5,9 @@ import { CrossSell, JsonLd, PageHero, SectionHead } from "@/components/site/ui";
 import { aiSoftwareJsonLd, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Metavoq AI — AI for Jewellers, Trained for Precious Metal (Coming Soon)",
+  title: "AI for Jewellers — Metavoq AI (Coming Soon)",
   description:
-    "Coming soon: Metavoq AI is an AI for jewellers, trained specifically for precious metal and jewellery and connected to Metavoq ERP: purity and hallmarks, quotes with making charges and GST, karigar loss analysis, answers from your own data.",
+    "Coming soon: an AI trained for the jewellery trade. It understands purity, HUID, making charges and wastage, and answers from your own ERP data. Join the waitlist.",
   path: "/ai",
   keywords: ["AI for jewellers", "jewellery AI", "AI for jewellery business", "gold jewellery AI assistant", "jewellery ERP AI"],
 });

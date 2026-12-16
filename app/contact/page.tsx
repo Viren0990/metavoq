@@ -1,11 +1,12 @@
+import Link from "next/link";
 import { ContactSection, JsonLd } from "@/components/site/ui";
 import { CONTACT } from "@/lib/site";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Book a Free Demo — Jewellery ERP Software",
+  title: "Book a Free Jewellery Software Demo",
   description:
-    "Book a free demo of Metavoq ERP on your own stock, karigars and counters. Call +91 93711 23699 or WhatsApp us. Pune, India.",
+    "Book a free demo of Metavoq ERP jewellery software on your own stock, karigars and counters. Call +91 93711 23699, WhatsApp us or email info@metavoq.com.",
   path: "/contact",
 });
 
@@ -31,6 +32,7 @@ export default function ContactPage() {
               <address className="mv-small" style={{ fontStyle: "normal", marginTop: "16px" }}>
                 {a.streetAddress},<br />{a.addressLocality}, {a.addressRegion} {a.postalCode}, India
               </address>
+              <Link href="/erp/jewellery-software-pune" className="mv-inline-link mv-small" style={{ display: "inline-block", marginTop: "12px" }}>Jewellery software in Pune <span aria-hidden="true">→</span></Link>
             </div>
           </div>
         </div>

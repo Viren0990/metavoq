@@ -4,9 +4,9 @@ import { guides } from "@/lib/content/guides";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Guides for Jewellers — Karigars, HUID, E-Invoice & Orders",
+  title: "Guides for Jewellers — HUID, GST, Karigars & More",
   description:
-    "Practical guides for Indian jewellery shops and wholesalers: tracking karigar gold, HUID hallmarking rules, GST e-invoicing, custom orders and switching to software.",
+    "Practical guides for Indian jewellers: karigar gold tracking, HUID hallmarking, e-invoicing, custom orders, jewellery terms and choosing jewellery software.",
   path: "/erp/guides",
 });
 

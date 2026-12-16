@@ -5,10 +5,10 @@ import { FOUNDER, TRUST_STATS } from "@/lib/site";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Our Story — METAVOQ | Built by a Jeweller, for Jewellers",
+  title: "About METAVOQ — Built by a Jeweller, for Jewellers",
   absoluteTitle: true,
   description:
-    "METAVOQ was born from 25+ years of real experience in India's jewellery trade. Founder Dhanaji Macchindra Dabade, from Pune, built the platform he wished he had as a jeweller. Now used by 500+ jewellery shops.",
+    "METAVOQ was founded in Pune by Dhanaji Macchindra Dabade after 25+ years in India's jewellery trade, to build the software he wished he had. Used by 500+ shops.",
   path: "/about",
   keywords: ["metavoq story", "metavoq", "jewellery software founder", "jewellery software pune", "indian jewellery software", "jewellery industry experience"],
 });

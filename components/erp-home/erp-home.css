@@ -3,6 +3,8 @@
  * Theme + utilities, no global preflight: a scoped reset below covers just .erp-legacy,
  * so the rest of metavoq.com is untouched.
  */
+/* Declare layer order first so the scoped reset (base) never beats utilities like mb-4 / space-y-4. */
+@layer theme, base, components, utilities;
 @import "tailwindcss/theme.css";
 @import "tailwindcss/utilities.css" source(none);
 @source "./";
@@ -15,13 +17,15 @@
 }
 
 .erp-legacy { font-family: var(--font-inter-tight), system-ui, sans-serif; }
-:where(.erp-legacy) :where(*, ::before, ::after) { border-width: 0; border-style: solid; }
-:where(.erp-legacy) :where(h1, h2, h3, h4, h5, h6, p, blockquote, figure, dl, dd, ul, ol) { margin: 0; }
-:where(.erp-legacy) :where(h1, h2, h3, h4, h5, h6) { font-size: inherit; font-weight: inherit; }
-:where(.erp-legacy) :where(ul, ol) { padding: 0; list-style: none; }
-:where(.erp-legacy) :where(button) { background: transparent; padding: 0; font: inherit; color: inherit; cursor: pointer; }
-:where(.erp-legacy) :where(input, select, textarea) { font: inherit; color: inherit; background: transparent; }
-:where(.erp-legacy) :where(img, video, canvas) { display: block; max-width: 100%; }
+@layer base {
+  :where(.erp-legacy) :where(*, ::before, ::after) { border-width: 0; border-style: solid; }
+  :where(.erp-legacy) :where(h1, h2, h3, h4, h5, h6, p, blockquote, figure, dl, dd, ul, ol) { margin: 0; }
+  :where(.erp-legacy) :where(h1, h2, h3, h4, h5, h6) { font-size: inherit; font-weight: inherit; }
+  :where(.erp-legacy) :where(ul, ol) { padding: 0; list-style: none; }
+  :where(.erp-legacy) :where(button) { background: transparent; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+  :where(.erp-legacy) :where(input, select, textarea) { font: inherit; color: inherit; background: transparent; }
+  :where(.erp-legacy) :where(img, video, canvas) { display: block; max-width: 100%; }
+}
 .erp-legacy .font-serif { font-weight: 400; letter-spacing: -0.01em; }
 
 @keyframes erpRise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
@@ -32,3 +36,14 @@
 .erp-fan-card { transition: transform 1s cubic-bezier(.2, .7, .2, 1), opacity .7s ease, translate .35s ease; }
 .erp-fan-card:hover { translate: 0 -14px; }
 @media (prefers-reduced-motion: reduce) { .erp-fan-card { transition: none; } }
+
+/* ── Phones: Michroma is a very wide face, so section headings need smaller sizes than Tailwind's defaults ── */
+@media (max-width: 639px) {
+  .erp-legacy .font-serif.text-4xl,
+  .erp-legacy .font-serif.text-3xl { font-size: 1.55rem; line-height: 1.25; }
+  .erp-legacy .font-serif.text-2xl { font-size: 1.3rem; line-height: 1.3; }
+  .erp-legacy blockquote.font-serif,
+  .erp-legacy p.font-serif.text-xl { font-size: 1.05rem; line-height: 1.7; }
+  .erp-legacy .text-center.mb-20 { margin-bottom: 3rem; }
+  .erp-legacy h1.font-serif.text-4xl { font-size: 2rem; line-height: 1.15; }
+}

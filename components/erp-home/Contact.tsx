@@ -11,12 +11,12 @@ export default function Contact() {
         {/* LEFT SIDE */}
         <div className="flex-1 space-y-8">
            <div>
-            <h2 className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase mb-4">
+            <p className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase mb-4">
               Get Started
-            </h2>
-            <h3 className="text-4xl md:text-5xl font-serif text-[#16130F] leading-tight">
+            </p>
+            <h2 className="text-4xl md:text-5xl font-serif text-[#16130F] leading-tight">
               Ready to <span className="text-[#715522]">Transform</span> Your Jewelry Business?
-            </h3>
+            </h2>
           </div>
           <p className="text-[#665E52] leading-relaxed">
             Book a personalized demo with our experts.

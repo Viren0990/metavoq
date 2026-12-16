@@ -65,14 +65,14 @@ export default function PlatformCapabilities() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16 space-y-4"
         >
-          <h2 className="text-[#C6A87C] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
+          <p className="text-[#C6A87C] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
             <span>Complete Platform</span>
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
-          </h2>
-          <h3 className="text-3xl md:text-5xl font-serif text-white">
+          </p>
+          <h2 className="text-3xl md:text-5xl font-serif text-white">
             16 Powerful Modules, <span className="text-[#C6A87C]">One Jewellery Software Platform</span>
-          </h3>
+          </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
             Every tool a jeweller needs — from multi-category product listing to GST-compliant invoicing, karigar management to B2B wholesale.
           </p>
@@ -115,7 +115,7 @@ export default function PlatformCapabilities() {
                 <div className={`w-10 h-10 mx-auto rounded-xl bg-gradient-to-br ${mod.color} flex items-center justify-center shadow-lg mb-3`}>
                   <Icon className="w-5 h-5 text-white" />
                 </div>
-                <h4 className="text-white font-bold text-[11px] leading-tight mb-1">{mod.title}</h4>
+                <h3 className="text-white font-bold text-[11px] leading-tight mb-1">{mod.title}</h3>
                 <p className="text-gray-500 text-[9px] leading-snug hidden md:block">{mod.tagline}</p>
               </motion.div>
             );

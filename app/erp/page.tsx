@@ -13,12 +13,12 @@ import { erpFaqs } from "@/lib/content/erpHome";
 import { breadcrumbJsonLd, erpSoftwareJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Metavoq ERP — Jewellery Software for Billing, Inventory & B2B",
+  title: "Jewellery ERP Software — Billing, Stock & Karigars | METAVOQ",
   absoluteTitle: true,
   description:
-    "Metavoq ERP is jewellery software for billing, inventory, karigar tracking and B2B wholesale orders — built by a jeweller, for jewellers. Trusted by 500+ shops. From ₹6,000/year. Book a free demo.",
+    "Jewellery ERP for retailers and wholesalers: GST billing, e-invoice, HUID stock, karigar gold tracking, custom orders and a B2B order app. From ₹6,000/year.",
   path: "/erp",
-  keywords: ["jewellery software", "jewellery software india", "jewellery management software", "jewellery billing software", "jewellery erp", "jewellery ERP software India"],
+  keywords: ["jewellery ERP software", "jewellery software", "jewellery shop software", "jewellery management software", "jewellery inventory software", "jewellery billing software", "gold billing software", "jewellery software for retailers", "jewellery software for wholesalers"],
 });
 
 /** The dmdgold.com homepage, carried over section by section in the METAVOQ palette. */

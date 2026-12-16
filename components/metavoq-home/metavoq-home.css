@@ -203,3 +203,59 @@ input::placeholder { color: #6E665A; }
 
 /* Content after the hero. */
 .mv-after-hero { position: relative; z-index: 30; background: var(--mv-ivory); }
+
+/* ── Phone layout fixes ── */
+@media (max-width: 599px) {
+  /* Numbers: a tidy 2 × 2 grid */
+  .mv-proof { grid-template-columns: repeat(2, 1fr) !important; }
+  .mv-proof > div { padding: 28px 12px 24px 0 !important; border-right: 0 !important; }
+  .mv-proof > div:nth-child(odd) { border-right: 1px solid rgba(22,19,15,.1) !important; }
+  .mv-proof > div:nth-child(even) { padding-left: 20px !important; }
+  .mv-proof > div:nth-child(-n+2) { border-bottom: 1px solid rgba(22,19,15,.1); }
+  .mv-proof > div > div:first-child { font-size: 34px !important; }
+  .mv-proof > div > div:last-child { font-size: 10.5px !important; letter-spacing: .14em !important; line-height: 1.5; }
+
+  /* ERP modules: two compact columns instead of eight tall rows */
+  .mv-modgrid { grid-template-columns: repeat(2, 1fr); }
+  .mv-mod { padding: 20px 14px 22px !important; }
+  .mv-mod .mv-mod-ico { width: 36px !important; height: 36px !important; border-radius: 10px !important; }
+  .mv-mod > div:first-child > span:last-child { display: none; }
+  .mv-mod > div:nth-child(2) { margin-top: 16px !important; font-size: 12.5px !important; line-height: 1.35; }
+  .mv-mod > p { font-size: 12.5px !important; line-height: 1.5 !important; }
+
+  /* Order journey: a vertical timeline */
+  .mv-jr-wrap { margin-top: 32px !important; }
+  .mv-jr-line { display: none; }
+  .mv-jr { grid-template-columns: 1fr !important; gap: 0 !important; }
+  .mv-jr-step { position: relative; display: grid; grid-template-columns: 27px 1fr; column-gap: 16px; text-align: left !important; padding: 0 0 26px !important; }
+  .mv-jr-step > div:first-child { margin: 0 !important; grid-row: span 2; position: relative; z-index: 1; }
+  .mv-jr-step > div:nth-child(2) { margin-top: 4px !important; }
+  .mv-jr-step > p { margin-top: 6px !important; }
+  .mv-jr-step:not(:last-child)::before { content: ""; position: absolute; left: 13px; top: 27px; bottom: 0; width: 1px; background: linear-gradient(rgba(212,175,106,.55), rgba(212,175,106,.15)); }
+  .mv-jr-step:last-child { padding-bottom: 0 !important; }
+
+  /* Design: pull the ring drawing up into its empty top margin */
+  .mv-design-art { margin: -48px 0 -24px; }
+}
+
+/* Platform products on phones/tablets: the description opens right under the product you tap */
+@media (max-width: 899px) {
+  .mv-plat-list { display: contents !important; }
+  .mv-plat > * { flex: 1 1 100% !important; }
+  .mv-plat .mv-tab { padding: 24px 22px 22px !important; }
+  .mv-plat .mv-tab[aria-expanded="true"] { border-bottom-color: transparent !important; }
+  .mv-plat-panel { padding: 8px 22px 36px !important; border-bottom: 1px solid rgba(22,19,15,.12); background: linear-gradient(90deg, rgba(212,175,106,.22), rgba(212,175,106,.04)); box-shadow: inset 3px 0 0 var(--mv-gold); }
+  .mv-erp-plans { flex-direction: column; justify-content: center !important; text-align: center; }
+}
+
+/* Accordion cue: "View details +" on phones only */
+.mv-plat-more { display: none; }
+@media (max-width: 899px) {
+  .mv-plat:not([data-picked]) .mv-plat-panel { display: none; }
+  .mv-plat:not([data-picked]) .mv-tab { background: transparent !important; box-shadow: none !important; border-bottom-color: rgba(22,19,15,.12) !important; }
+  .mv-plat-more { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--mv-gold); }
+  .mv-plat-more i { position: relative; width: 22px; height: 22px; border: 1px solid currentColor; border-radius: 50%; }
+  .mv-plat-more i::before, .mv-plat-more i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 1.5px; margin: -.75px 0 0 -4.5px; background: currentColor; transition: transform .3s; }
+  .mv-plat-more i::after { transform: rotate(90deg); }
+  .mv-tab[aria-expanded="true"] .mv-plat-more i::after { transform: rotate(0deg); }
+}

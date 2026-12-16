@@ -221,9 +221,9 @@ const BentoCard = ({
           <div className="p-2 bg-[#F5F1E8] rounded-lg shadow-sm border border-[#C6A87C]/10">
             <Icon className="w-5 h-5 text-[#715522]" />
           </div>
-          <h4 className="text-[#715522] text-[10px] md:text-xs font-bold tracking-[0.2em] uppercase">
+          <p className="text-[#715522] text-[10px] md:text-xs font-bold tracking-[0.2em] uppercase">
             {subtitle}
-          </h4>
+          </p>
         </div>
         <h3 className="text-xl md:text-2xl font-serif text-[#16130F] mb-3 group-hover:text-[#715522] transition-colors duration-300">
           {title}
@@ -320,14 +320,14 @@ export default function Features() {
           transition={{ duration: 0.8 }}
           className="text-center mb-20 space-y-4"
         >
-          <h2 className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
+          <p className="text-[#715522] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
             <span>Powerful Features</span>
             <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
-          </h2>
-          <h3 className="text-4xl md:text-5xl font-serif text-[#16130F]">
+          </p>
+          <h2 className="text-4xl md:text-5xl font-serif text-[#16130F]">
             Everything Your Jewellery Business Needs
-          </h3>
+          </h2>
           <p className="text-[#665E52] max-w-2xl mx-auto text-lg leading-relaxed">
             From tracking every gram of gold to generating instant E-invoices. Multi-category product management, GST-compliant billing, karigar tracking, and B2B wholesale — all in one platform.
           </p>
@@ -349,9 +349,9 @@ export default function Features() {
               <span className="inline-block px-4 py-1.5 bg-[#C6A87C]/10 text-[#715522] text-xs font-bold tracking-widest uppercase rounded-full border border-[#C6A87C]/20 mb-4">
                 Two Tailored Plans
               </span>
-              <h4 className="text-3xl md:text-4xl font-serif text-[#16130F] mb-4">
+              <h3 className="text-3xl md:text-4xl font-serif text-[#16130F] mb-4">
                 Built for <span className="text-[#715522]">Retailers</span> &amp; <span className="text-[#715522]">Wholesalers</span>
-              </h4>
+              </h3>
               <p className="text-[#665E52] leading-relaxed mb-6">
                 Whether you run a fast-paced retail showroom or manage a high-volume B2B manufacturing business, we have a specialized edition designed exactly for your workflow. Explore the glimpse of shared features below, or dive into the complete plans.
               </p>

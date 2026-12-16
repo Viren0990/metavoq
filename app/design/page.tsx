@@ -4,9 +4,9 @@ import { CrossSell, JsonLd, SectionHead } from "@/components/site/ui";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Metavoq Design — Jewellery CAD Software (Coming Soon)",
+  title: "Jewellery CAD Software — Metavoq Design (Soon)",
   description:
-    "Metavoq Design is jewellery CAD software made for jewellery: parametric ring sizing, stone and setting libraries, metal weight by alloy and purity, and designs that flow into your ERP catalogue. Join the waitlist.",
+    "Coming soon: jewellery CAD for rings, settings and collections, with metal weight estimated by alloy and purity before casting. Join the Metavoq Design waitlist.",
   path: "/design",
   keywords: ["jewellery CAD software", "jewelry CAD software", "ring design software", "jewellery design software India", "jewellery weight calculator CAD"],
 });
