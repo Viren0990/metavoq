@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Michroma, Inter_Tight } from "next/font/google";
+import localFont from "next/font/local";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import "@/components/metavoq-home/metavoq-home.css";
@@ -7,6 +8,16 @@ import "./site.css";
 
 const michroma = Michroma({ weight: "400", subsets: ["latin"], variable: "--font-michroma", display: "swap" });
 const interTight = Inter_Tight({ weight: ["300", "400", "500", "600"], subsets: ["latin"], variable: "--font-inter-tight", display: "swap" });
+// Michroma is kept only for the METAVOQ wordmark; Cormorant Garamond is the display face for everything else.
+// weight "600 700" clamps the variable font, so any heading asking for 400 or 500 still renders at 600.
+// Self-hosted so size-adjust can scale it up in one place: Cormorant draws small for its font-size.
+const cormorant = localFont({
+  src: "./fonts/cormorant-garamond-latin.woff2",
+  weight: "600 700",
+  variable: "--font-display",
+  display: "swap",
+  declarations: [{ prop: "size-adjust", value: "112%" }],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://metavoq.com"),
@@ -21,7 +32,7 @@ export const viewport: Viewport = { themeColor: "#F5F1E8" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" className={`${michroma.variable} ${interTight.variable}`}>
+    <html lang="en-IN" className={`${michroma.variable} ${interTight.variable} ${cormorant.variable}`}>
       <body>
         <a href="#main" className="mv-skip">Skip to content</a>
         <Header />
