@@ -10,18 +10,18 @@ type Stage = { w: number; h: number; cards: Card[] };
 const ERP_WIDE: Stage = {
   w: 1440, h: 440,
   cards: [
-    { View: InventoryVisual, x: 240, y: 64, rot: -8, scale: 0.56, z: 1 },
-    { View: BillingDeskVisual, x: 572, y: 0, rot: -2.5, scale: 0.62, z: 3 },
-    { View: KarigarVisual, x: 916, y: 14, rot: 3, scale: 0.6, z: 2 },
-    { View: B2BEcommerceStoreVisual, x: 1222, y: 70, rot: 8, scale: 0.56, z: 1 },
+    { View: InventoryVisual, x: 232, y: 64, rot: -8, scale: 0.61, z: 1 },
+    { View: BillingDeskVisual, x: 570, y: 0, rot: -2.5, scale: 0.68, z: 3 },
+    { View: KarigarVisual, x: 924, y: 14, rot: 3, scale: 0.65, z: 2 },
+    { View: B2BEcommerceStoreVisual, x: 1232, y: 70, rot: 8, scale: 0.61, z: 1 },
   ],
 };
 const ERP_NARROW: Stage = {
   w: 760, h: 440,
   cards: [
-    { View: InventoryVisual, x: 176, y: 50, rot: -8, scale: 0.54, z: 1 },
-    { View: BillingDeskVisual, x: 380, y: 0, rot: 0, scale: 0.64, z: 3 },
-    { View: KarigarVisual, x: 584, y: 50, rot: 8, scale: 0.54, z: 1 },
+    { View: InventoryVisual, x: 170, y: 50, rot: -8, scale: 0.6, z: 1 },
+    { View: BillingDeskVisual, x: 380, y: 0, rot: 0, scale: 0.72, z: 3 },
+    { View: KarigarVisual, x: 590, y: 50, rot: 8, scale: 0.6, z: 1 },
   ],
 };
 
@@ -41,7 +41,8 @@ export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout
       const { width, height } = entry.contentRect;
       const wide = width >= 700;
       const stage = wide ? WIDE : NARROW;
-      setFit({ wide, scale: Math.min(1.15, width / stage.w, Math.max(height, 220) / stage.h) });
+      // The bottom edge of the cards may run a little under the fade.
+      setFit({ wide, scale: Math.min(1.15, width / stage.w, Math.max(height, 220) / (stage.h * 0.87)) });
     });
     ro.observe(el);
     // Fan the cards out once the first layout is in place.
@@ -51,7 +52,7 @@ export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout
 
   const stage = fit?.wide === false ? NARROW : WIDE;
   return (
-    <div ref={ref} aria-hidden="true" className="relative w-full flex-1 min-h-[220px] md:min-h-[250px] overflow-hidden">
+    <div ref={ref} aria-hidden="true" className="relative w-full flex-1 min-h-[240px] md:min-h-[270px] overflow-hidden">
       {fit && (
         <div
           className="absolute left-1/2 top-0"

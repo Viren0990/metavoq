@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ErpSubNav from "@/components/site/ErpSubNav";
 import { ContactSection, JsonLd, PageHero } from "@/components/site/ui";
 import { FOUNDER, TRUST_STATS } from "@/lib/site";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
@@ -23,6 +24,8 @@ const pains = [
 export default function AboutPage() {
   return (
     <>
+      {/* "Our story" is part of the jewellery software bar, so the bar stays in place here. */}
+      <ErpSubNav />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Our Story", path: "/about" }])} />
       <PageHero
         eyebrow="Our Story"
