@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
+  // The jewellery software is the homepage; its old address points there for good.
+  async redirects() {
+    return [{ source: "/erp", destination: "/", permanent: true }];
+  },
   async headers() {
     return [
       {

@@ -17,7 +17,7 @@ export default function DesignThankYouPage() {
       lede="Thank you. We’ll email you when Metavoq Design opens for early access."
     >
       <Link href="/" className="mv-btn">Return to Home</Link>
-      <Link href="/erp" className="mv-btn mv-btn--ghost">Explore Metavoq ERP</Link>
+      <Link href="/" className="mv-btn mv-btn--ghost">Explore the software</Link>
     </PageHero>
   );
 }

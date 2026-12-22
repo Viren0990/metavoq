@@ -5,7 +5,7 @@ import { breadcrumbJsonLd, erpSoftwareJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Jewellery Software Price — From ₹6,000/year",
   description:
-    "Metavoq ERP pricing: Retailer Edition ₹6,000/year and Wholesaler Edition ₹12,000/year, full support included. Compare both editions and book a free demo.",
+    "Metavoq pricing: Retailer Edition ₹6,000/year and Wholesaler Edition ₹12,000/year, full support included. Compare both editions and book a free demo.",
   path: "/erp/pricing",
   keywords: ["jewellery software price", "jewellery billing software price", "jewellery ERP pricing", "jewellery software India price"],
 });
@@ -13,9 +13,9 @@ export const metadata = pageMetadata({
 export default function PricingPage() {
   return (
     <>
-      <JsonLd data={[erpSoftwareJsonLd(), breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Metavoq ERP", path: "/erp" }, { name: "Pricing", path: "/erp/pricing" }])]} />
+      <JsonLd data={[erpSoftwareJsonLd(), breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Pricing", path: "/erp/pricing" }])]} />
       <PageHero
-        crumbs={[{ name: "Home", href: "/" }, { name: "Metavoq ERP", href: "/erp" }, { name: "Pricing" }]}
+        crumbs={[{ name: "Home", href: "/" }, { name: "Pricing" }]}
         eyebrow="Simple & Transparent Pricing"
         title={<>Choose Your <span className="mv-gold">Edition</span></>}
         lede="Complete jewellery shop software — billing, stock, schemes, hallmarking & more. Pick the plan that fits your business model."
@@ -49,7 +49,7 @@ export default function PricingPage() {
       </section>
 
       <ContactSection />
-      <CrossSell current="erp" title="Pair Metavoq ERP with Metavoq AI" />
+      <CrossSell current="erp" title="Pair Metavoq with Metavoq AI" />
     </>
   );
 }

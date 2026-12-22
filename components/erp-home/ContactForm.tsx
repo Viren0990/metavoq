@@ -45,11 +45,11 @@ export default function ContactForm() {
           name="Name"
           required
           value={formState.Name}
-          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#16130F] focus:outline-none focus:border-[#C6A87C] transition-colors peer"
+          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#1C1813] focus:outline-none focus:border-[#D6B373] transition-colors peer"
           placeholder=" " 
           onChange={handleChange}
         />
-        <label htmlFor="erp-Name" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#715522] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#715522]">
+        <label htmlFor="erp-Name" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
           Your Name
         </label>
       </div>
@@ -61,11 +61,11 @@ export default function ContactForm() {
           name="Business"
           required
           value={formState.Business}
-          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#16130F] focus:outline-none focus:border-[#C6A87C] transition-colors peer"
+          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#1C1813] focus:outline-none focus:border-[#D6B373] transition-colors peer"
           placeholder=" "
           onChange={handleChange}
         />
-        <label htmlFor="erp-Business" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#715522] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#715522]">
+        <label htmlFor="erp-Business" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
           Jewelry Business Name
         </label>
       </div>
@@ -81,7 +81,7 @@ export default function ContactForm() {
               setBusinessSelect(option);
               setFormState({ ...formState, BusinessType: option === 'Other' ? '' : option });
             }}
-            className={`w-full appearance-none bg-transparent border-b border-gray-300 py-3 pr-8 focus:outline-none focus:border-[#C6A87C] transition-colors cursor-pointer ${businessSelect ? 'text-[#16130F]' : 'text-transparent'}`}
+            className={`w-full appearance-none bg-transparent border-b border-gray-300 py-3 pr-8 focus:outline-none focus:border-[#D6B373] transition-colors cursor-pointer ${businessSelect ? 'text-[#1C1813]' : 'text-transparent'}`}
           >
             <option value="" disabled hidden></option>
             <option value="Retailer">Retailer</option>
@@ -90,7 +90,7 @@ export default function ContactForm() {
           </select>
           <label
             htmlFor="erp-BusinessType"
-            className={`absolute left-0 transition-all pointer-events-none ${businessSelect ? '-top-4 text-xs text-[#715522]' : 'top-3 text-sm text-[#6E665A] peer-focus:-top-4'}`}
+            className={`absolute left-0 transition-all pointer-events-none ${businessSelect ? '-top-4 text-xs text-[#80601F]' : 'top-3 text-sm text-[#6E665A] peer-focus:-top-4'}`}
           >
             Business Type *
           </label>
@@ -107,12 +107,12 @@ export default function ContactForm() {
               name="BusinessType" 
               required 
               value={formState.BusinessType} 
-              className="w-full bg-transparent border-b border-gray-300 py-3 text-[#16130F] focus:outline-none focus:border-[#C6A87C] transition-colors peer"
+              className="w-full bg-transparent border-b border-gray-300 py-3 text-[#1C1813] focus:outline-none focus:border-[#D6B373] transition-colors peer"
               placeholder=" " 
               onChange={handleChange} 
               autoFocus
             />
-            <label htmlFor="erp-BusinessType" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#715522] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#715522]">
+            <label htmlFor="erp-BusinessType" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
               Specify Business Type *
             </label>
           </div>
@@ -122,7 +122,7 @@ export default function ContactForm() {
               setBusinessSelect('');
               setFormState({ ...formState, BusinessType: '' });
             }}
-            className="p-2 mb-1 rounded-full text-[#6E665A] hover:text-[#16130F] hover:bg-gray-100 transition-all"
+            className="p-2 mb-1 rounded-full text-[#6E665A] hover:text-[#1C1813] hover:bg-gray-100 transition-all"
             title="Back to options"
             aria-label="Back to business type options"
           >
@@ -137,11 +137,11 @@ export default function ContactForm() {
           type="email"
           name="Email"
           value={formState.Email}
-          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#16130F] focus:outline-none focus:border-[#C6A87C] transition-colors peer"
+          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#1C1813] focus:outline-none focus:border-[#D6B373] transition-colors peer"
           placeholder=" "
           onChange={handleChange}
         />
-        <label htmlFor="erp-Email" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#715522] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#715522]">
+        <label htmlFor="erp-Email" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
           Email Address (Optional)
         </label>
       </div>
@@ -152,11 +152,11 @@ export default function ContactForm() {
           type="text"
           name="City"
           value={formState.City}
-          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#16130F] focus:outline-none focus:border-[#C6A87C] transition-colors peer"
+          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#1C1813] focus:outline-none focus:border-[#D6B373] transition-colors peer"
           placeholder=" "
           onChange={handleChange}
         />
-        <label htmlFor="erp-City" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#715522] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#715522]">
+        <label htmlFor="erp-City" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
           City (Optional)
         </label>
       </div>
@@ -168,11 +168,11 @@ export default function ContactForm() {
           name="Phone"
           required
           value={formState.Phone}
-          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#16130F] focus:outline-none focus:border-[#C6A87C] transition-colors peer"
+          className="w-full bg-transparent border-b border-gray-300 py-3 text-[#1C1813] focus:outline-none focus:border-[#D6B373] transition-colors peer"
           placeholder=" "
           onChange={handleChange}
         />
-        <label htmlFor="erp-Phone" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#715522] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#715522]">
+        <label htmlFor="erp-Phone" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
           Phone Number
         </label>
       </div>
@@ -182,7 +182,7 @@ export default function ContactForm() {
       )}
       <button 
         disabled={status === 'submitting'}
-        className="w-full bg-[#16130F] text-white py-4 rounded-full font-bold uppercase tracking-widest hover:bg-[#C6A87C] transition-colors duration-300 mt-6 shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
+        className="w-full bg-[#1C1813] text-white py-4 rounded-full font-bold uppercase tracking-widest hover:bg-[#D6B373] transition-colors duration-300 mt-6 shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {status === 'submitting' ? 'Sending...' : 'Schedule My Demo'}
       </button>

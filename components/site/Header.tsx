@@ -5,12 +5,13 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import Logo from "./Logo";
 
+/** The jewellery software leads; Design and AI are add-ons still to come. */
 const LINKS = [
-  { href: "/#platform", label: "Platform" },
-  { href: "/erp", label: "ERP" },
-  { href: "/design", label: "Design" },
-  { href: "/ai", label: "AI" },
-  { href: "/#trade", label: "Industries" },
+  { href: "/", label: "Software" },
+  { href: "/erp/pricing", label: "Pricing" },
+  { href: "/platform", label: "Platform" },
+  { href: "/design", label: "Design", soon: true },
+  { href: "/ai", label: "AI", soon: true },
 ];
 
 export default function Header() {
@@ -34,7 +35,7 @@ export default function Header() {
         <Logo priority />
         <nav id="mv-primary" aria-label="Primary" className="mv-head__nav">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</Link>
+            <Link key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}{l.soon && <span className="mv-head__soon">Soon</span>}</Link>
           ))}
           <Link href="/contact" className="mv-head__cta mv-head__cta--menu" onClick={() => setOpen(false)}>Book a demo <span aria-hidden="true">→</span></Link>
         </nav>

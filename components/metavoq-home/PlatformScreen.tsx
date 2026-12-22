@@ -20,7 +20,7 @@ const d = (ms: number) => ({ "--ps-d": `${ms}ms` }) as CSSProperties;
 const STAGE = { w: 1180, h: 424 };
 const CARDS = {
   design: { x: 226, y: 34, w: 344, h: 386, rot: -5, z: 1, label: "Metavoq Design" },
-  erp: { x: 590, y: 0, w: 364, h: 420, rot: 0, z: 3, label: "Metavoq ERP" },
+  erp: { x: 590, y: 0, w: 364, h: 420, rot: 0, z: 3, label: "Metavoq" },
   ai: { x: 954, y: 34, w: 344, h: 386, rot: 5, z: 2, label: "Ask Metavoq" },
 } as const;
 type CardKey = keyof typeof CARDS;
@@ -105,24 +105,24 @@ export default function PlatformScreen() {
             <header className="mv-ps-head"><span>Solitaire ring</span></header>
             <div className="mv-ps-design">
               <svg viewBox="0 0 200 170" className={`mv-ps-ring${on(1) ? " is-drawn" : ""}`}>
-                <g fill="none" stroke="rgba(22,19,15,.14)" strokeDasharray="3 4">
+                <g fill="none" stroke="rgba(28, 24, 19,.14)" strokeDasharray="3 4">
                   <path d="M100 6 L100 166 M22 108 L178 108" />
                 </g>
                 {/* Soft fills that settle in once the lines are drawn */}
-                <path className="mv-ps-fill" d="M100 52 a56 56 0 1 0 0.01 0 Z M100 61 a47 47 0 1 0 0.01 0 Z" fillRule="evenodd" fill="rgba(212,175,106,.22)" style={d(1400)} />
+                <path className="mv-ps-fill" d="M100 52 a56 56 0 1 0 0.01 0 Z M100 61 a47 47 0 1 0 0.01 0 Z" fillRule="evenodd" fill="rgba(230, 194, 115,.22)" style={d(1400)} />
                 <path className="mv-ps-fill" d="M78 34 L88 22 L112 22 L122 34 L100 56 Z" fill="#E3EEF4" style={d(1700)} />
-                <g fill="none" stroke="#16130F" strokeWidth="1.3">
+                <g fill="none" stroke="#1C1813" strokeWidth="1.3">
                   <circle className="mv-ps-s" pathLength={1} style={d(0)} cx="100" cy="108" r="56" />
                   <circle className="mv-ps-s" pathLength={1} style={d(250)} cx="100" cy="108" r="47" />
                 </g>
-                <g fill="none" stroke="#715522" strokeWidth="1.3">
+                <g fill="none" stroke="#80601F" strokeWidth="1.3">
                   <path className="mv-ps-s" pathLength={1} style={d(700)} d="M92 53 C89 46 83 38 80 28 L83 26" />
                   <path className="mv-ps-s" pathLength={1} style={d(800)} d="M108 53 C111 46 117 38 120 28 L117 26" />
                   <path className="mv-ps-s" pathLength={1} style={d(1000)} d="M78 34 L88 22 L112 22 L122 34 Z" />
                   <path className="mv-ps-s" pathLength={1} style={d(1150)} d="M78 34 L100 56 L122 34" />
                   <path className="mv-ps-s" pathLength={1} style={d(1300)} d="M88 22 L84 34 M100 22 L94 34 M100 22 L106 34 M112 22 L116 34 M90 34 L100 56 L110 34" strokeWidth=".7" />
                 </g>
-                <g fill="none" stroke="rgba(22,19,15,.5)" strokeWidth=".8">
+                <g fill="none" stroke="rgba(28, 24, 19,.5)" strokeWidth=".8">
                   <path className="mv-ps-s" pathLength={1} style={d(1500)} d="M53 108 L147 108 M53 103 L53 113 M147 103 L147 113" />
                 </g>
               </svg>
@@ -155,7 +155,7 @@ export default function PlatformScreen() {
           <section className={pane("ai")} style={place("ai")}>
             {bar("ai")}
             <div className="mv-ps-inner">
-            <header className="mv-ps-head"><span>Connected to your ERP</span></header>
+            <header className="mv-ps-head"><span>Connected to Metavoq</span></header>
             <div className="mv-ps-ai">
               <div className={`mv-ps-q${on(18) ? " is-in" : ""}`}>{qa.q}</div>
               <div className={`mv-ps-a${on(19) ? " is-in" : ""}`}>

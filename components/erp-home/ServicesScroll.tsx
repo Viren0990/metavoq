@@ -37,9 +37,9 @@ function ScaledVisual({ children }: { children: React.ReactNode }) {
 
 const LoginVisual = () => (
   <div className="w-full h-full bg-slate-50 rounded-3xl border border-gray-200 p-6 flex items-center justify-center shadow-2xl relative overflow-hidden">
-    <div className="w-full max-w-sm bg-[#F5F1E8] p-6 rounded-2xl shadow-lg border border-gray-100 relative z-10">
+    <div className="w-full max-w-sm bg-[#FDFAF3] p-6 rounded-2xl shadow-lg border border-gray-100 relative z-10">
       <div className="flex justify-between items-center mb-6 border-b pb-4">
-        <span className="text-[#715522] font-bold border-b-2 border-[#C6A87C] pb-4 -mb-4 px-2">Admin / Seller</span>
+        <span className="text-[#80601F] font-bold border-b-2 border-[#D6B373] pb-4 -mb-4 px-2">Admin / Seller</span>
         <span className="text-[#6E665A] font-medium px-2 cursor-pointer hover:text-[#4A443B]">B2B Buyer</span>
       </div>
       <div className="space-y-5">
@@ -51,20 +51,20 @@ const LoginVisual = () => (
           <label className="text-[10px] text-[#665E52] uppercase tracking-wider font-bold">Registered Mobile / Staff ID</label>
           <div className="h-10 w-full bg-gray-50 rounded-lg border border-gray-200 mt-1 flex items-center px-3 text-gray-700 text-sm flex justify-between">
             <span className="font-medium">+91 98765 43210</span>
-            <span className="text-[#715522] text-xs font-bold cursor-pointer">Get OTP</span>
+            <span className="text-[#80601F] text-xs font-bold cursor-pointer">Get OTP</span>
           </div>
         </div>
         <div>
           <label className="text-[10px] text-[#665E52] uppercase tracking-wider font-bold">Security PIN / OTP</label>
           <div className="flex gap-2 mt-1">
             {[...Array(6)].map((_, i) => (
-              <div key={i} className={`h-10 flex-1 rounded-lg border flex items-center justify-center text-lg font-bold ${i < 4 ? 'border-[#C6A87C] text-[#16130F] bg-[#F5F1E8]' : 'border-gray-200 bg-gray-50 text-transparent'}`}>
+              <div key={i} className={`h-10 flex-1 rounded-lg border flex items-center justify-center text-lg font-bold ${i < 4 ? 'border-[#D6B373] text-[#1C1813] bg-[#FDFAF3]' : 'border-gray-200 bg-gray-50 text-transparent'}`}>
                 {i < 4 ? '•' : ''}
               </div>
             ))}
           </div>
         </div>
-        <div className="h-11 w-full bg-[#16130F] rounded-lg mt-6 flex items-center justify-center text-white font-bold text-sm shadow-md cursor-pointer hover:bg-black transition-colors">
+        <div className="h-11 w-full bg-[#1C1813] rounded-lg mt-6 flex items-center justify-center text-white font-bold text-sm shadow-md cursor-pointer hover:bg-black transition-colors">
           Secure Login
         </div>
         <div className="text-center text-[10px] text-[#6E665A] mt-2 flex items-center justify-center gap-1">
@@ -73,41 +73,41 @@ const LoginVisual = () => (
       </div>
     </div>
     {/* Background decorative elements */}
-    <div className="absolute -top-20 -right-20 w-64 h-64 bg-[#C6A87C]/10 rounded-full blur-3xl"></div>
-    <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-[#16130F]/5 rounded-full blur-3xl"></div>
+    <div className="absolute -top-20 -right-20 w-64 h-64 bg-[#D6B373]/10 rounded-full blur-3xl"></div>
+    <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-[#1C1813]/5 rounded-full blur-3xl"></div>
   </div>
 );
 
 const URDVisual = () => (
-  <div className="w-full h-full bg-[#F5F1E8] rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
+  <div className="w-full h-full bg-[#FDFAF3] rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
     <div className="text-center mb-6">
       <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-2 text-orange-700 font-bold">URD</div>
-      <div className="font-bold text-[#16130F]">Old Gold Purchase</div>
+      <div className="font-bold text-[#1C1813]">Old Gold Purchase</div>
     </div>
     <div className="bg-gray-50 p-4 rounded-xl border border-gray-200 space-y-4">
       <div className="flex justify-between border-b pb-2">
         <span className="text-sm text-[#665E52]">Item Received</span>
-        <span className="font-medium text-[#16130F]">Old Bangles</span>
+        <span className="font-medium text-[#1C1813]">Old Bangles</span>
       </div>
       <div className="flex justify-between border-b pb-2">
         <span className="text-sm text-[#665E52]">Gross Wt. / Purity</span>
-        <span className="font-medium text-[#16130F]">20.00g / 75%</span>
+        <span className="font-medium text-[#1C1813]">20.00g / 75%</span>
       </div>
       <div className="flex justify-between">
         <span className="text-sm text-[#665E52]">Fine Gold Yield</span>
-        <span className="font-bold text-[#715522]">15.00g</span>
+        <span className="font-bold text-[#80601F]">15.00g</span>
       </div>
     </div>
     <div className="mt-auto border-t pt-4 text-center">
       <div className="text-xs text-[#6E665A] mb-1 uppercase tracking-widest font-bold">Exchange Value Adjusted</div>
-      <div className="text-3xl font-black text-[#16130F]">₹93,000</div>
+      <div className="text-3xl font-black text-[#1C1813]">₹93,000</div>
     </div>
   </div>
 );
 
 const TrackingVisual = () => (
-  <div className="w-full h-full bg-[#16130F] rounded-3xl border border-white/10 p-8 shadow-2xl relative overflow-hidden">
-     <div className="text-[#C6A87C] text-xs font-bold tracking-widest uppercase mb-8">Order Lifecycle</div>
+  <div className="w-full h-full bg-[#1C1813] rounded-3xl border border-white/10 p-8 shadow-2xl relative overflow-hidden">
+     <div className="text-[#D6B373] text-xs font-bold tracking-widest uppercase mb-8">Order Lifecycle</div>
      
      <div className="space-y-8 relative z-10">
         <div className="flex gap-4 items-center">
@@ -115,7 +115,7 @@ const TrackingVisual = () => (
            <div className="text-gray-300 font-medium">Order Confirmed & Advance</div>
         </div>
         <div className="flex gap-4 items-center">
-           <div className="w-8 h-8 rounded-full bg-[#C6A87C] text-[#16130F] font-bold flex items-center justify-center animate-pulse shadow-lg shadow-[#C6A87C]/30">2</div>
+           <div className="w-8 h-8 rounded-full bg-[#D6B373] text-[#1C1813] font-bold flex items-center justify-center animate-pulse shadow-lg shadow-[#D6B373]/30">2</div>
            <div className="text-white font-bold">In Production / Processing</div>
         </div>
         <div className="flex gap-4 items-center opacity-30">
@@ -129,7 +129,7 @@ const TrackingVisual = () => (
      </div>
 
      <div className="absolute left-[2.2rem] top-20 w-0.5 h-48 bg-gray-800 -z-0">
-        <div className="w-full h-[40%] bg-[#C6A87C]"></div>
+        <div className="w-full h-[40%] bg-[#D6B373]"></div>
      </div>
   </div>
 );
@@ -138,19 +138,19 @@ const EInvoiceVisual = () => (
   <div className="w-full h-full bg-slate-50 rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
     <div className="flex justify-between items-start mb-6">
       <div>
-        <div className="text-xl font-serif font-bold text-[#16130F]">TAX INVOICE</div>
+        <div className="text-xl font-serif font-bold text-[#1C1813]">TAX INVOICE</div>
         <div className="text-xs text-[#665E52] mt-1 font-mono">GSTIN: 27AADCB2230M1Z2</div>
       </div>
-      <div className="w-16 h-16 bg-[#F5F1E8] p-1 border rounded-lg shadow-sm">
+      <div className="w-16 h-16 bg-[#FDFAF3] p-1 border rounded-lg shadow-sm">
         <div className="w-full h-full bg-gray-800 grid grid-cols-3 gap-0.5 p-0.5">
-          {[...Array(9)].map((_, i) => <div key={i} className={i % 2 === 0 ? 'bg-[#F5F1E8]' : 'bg-transparent'} />)}
+          {[...Array(9)].map((_, i) => <div key={i} className={i % 2 === 0 ? 'bg-[#FDFAF3]' : 'bg-transparent'} />)}
         </div>
       </div>
     </div>
-    <div className="space-y-3 bg-[#F5F1E8] p-5 rounded-xl border shadow-sm flex-1">
+    <div className="space-y-3 bg-[#FDFAF3] p-5 rounded-xl border shadow-sm flex-1">
        <div className="flex justify-between text-sm">
          <span className="text-[#4A443B] font-medium">Taxable Value</span>
-         <span className="font-bold text-[#16130F]">₹1,00,000</span>
+         <span className="font-bold text-[#1C1813]">₹1,00,000</span>
        </div>
        <div className="flex justify-between text-sm border-t border-dashed pt-2">
          <span className="text-[#665E52]">CGST (1.5%)</span>
@@ -162,7 +162,7 @@ const EInvoiceVisual = () => (
        </div>
        <div className="flex justify-between text-sm border-t pt-2 mt-2">
          <span className="text-gray-800 font-bold uppercase text-[10px] tracking-wider">Invoice Total</span>
-         <span className="font-black text-[#16130F]">₹1,03,000</span>
+         <span className="font-black text-[#1C1813]">₹1,03,000</span>
        </div>
     </div>
     <div className="mt-6">
@@ -179,7 +179,7 @@ const ExcelVisual = () => (
       <div className="w-10 h-10 bg-green-700 text-white rounded-lg flex items-center justify-center font-bold text-xl shadow-md">X</div>
       <div className="text-green-800 font-bold text-lg">Excel Ready</div>
     </div>
-    <div className="bg-[#F5F1E8] border border-green-100 rounded-xl overflow-hidden flex-1 shadow-sm">
+    <div className="bg-[#FDFAF3] border border-green-100 rounded-xl overflow-hidden flex-1 shadow-sm">
       <div className="flex bg-gray-50 border-b border-gray-200 text-[10px] uppercase tracking-wider font-bold text-[#665E52] p-3">
         <div className="flex-1">Date</div>
         <div className="flex-1">Inv No.</div>
@@ -191,7 +191,7 @@ const ExcelVisual = () => (
           <div key={i} className="flex border-b border-gray-50 text-xs text-[#4A443B] p-3 hover:bg-gray-50 transition-colors">
             <div className="flex-1 font-medium">12 Oct</div>
             <div className="flex-1 font-mono text-[#6E665A]">INV-00{i+1}</div>
-            <div className="flex-1 text-right font-bold text-[#16130F]">₹{staticAmounts[i]}</div>
+            <div className="flex-1 text-right font-bold text-[#1C1813]">₹{staticAmounts[i]}</div>
           </div>
         );
       })}
@@ -206,8 +206,8 @@ const ExcelVisual = () => (
 
 const MultiCategoryHubVisual = () => {
   const categories = [
-    { sym: "Au", name: "Gold", bg: "#C6A87C" },
-    { sym: "Di", name: "Diamond", bg: "#16130F" },
+    { sym: "Au", name: "Gold", bg: "#D6B373" },
+    { sym: "Di", name: "Diamond", bg: "#1C1813" },
     { sym: "Ag", name: "Silver", bg: "#9CA3AF" },
     { sym: "Pt", name: "Platinum", bg: "#6B7280" },
     { sym: "Ti", name: "Titanium", bg: "#475569" },
@@ -216,14 +216,14 @@ const MultiCategoryHubVisual = () => {
     { sym: "Bu", name: "Bullion", bg: "#B45309" },
   ];
   return (
-    <div className="w-full h-full bg-[#ECE6DA] rounded-3xl border border-[#C6A87C]/20 p-8 flex flex-col shadow-2xl relative overflow-hidden">
+    <div className="w-full h-full bg-[#F6F0E3] rounded-3xl border border-[#D6B373]/20 p-8 flex flex-col shadow-2xl relative overflow-hidden">
       <div className="flex justify-between items-center mb-6">
-        <div className="text-[#715522] text-xs font-bold tracking-widest uppercase">Product Hub</div>
-        <div className="px-3 py-1 bg-[#C6A87C] text-[#16130F] text-[10px] tracking-wider font-bold rounded-full shadow-sm uppercase">7+ Categories</div>
+        <div className="text-[#80601F] text-xs font-bold tracking-widest uppercase">Product Hub</div>
+        <div className="px-3 py-1 bg-[#D6B373] text-[#1C1813] text-[10px] tracking-wider font-bold rounded-full shadow-sm uppercase">7+ Categories</div>
       </div>
-      <div className="text-xl font-serif text-[#16130F] mb-4">Jewellery → Necklace → Choker</div>
-      <div className="text-[10px] text-[#665E52] mb-4 bg-[#F5F1E8] px-3 py-2 rounded-lg border border-gray-100 shadow-sm font-mono">
-        SKU: <span className="text-[#715522] font-bold">MVQ-NK-CH-001</span> | HUID: <span className="font-bold">AB34XY</span> | 22K (916)
+      <div className="text-xl font-serif text-[#1C1813] mb-4">Jewellery → Necklace → Choker</div>
+      <div className="text-[10px] text-[#665E52] mb-4 bg-[#FDFAF3] px-3 py-2 rounded-lg border border-gray-100 shadow-sm font-mono">
+        SKU: <span className="text-[#80601F] font-bold">MVQ-NK-CH-001</span> | HUID: <span className="font-bold">AB34XY</span> | 22K (916)
       </div>
       <div className="grid grid-cols-4 gap-2 flex-1">
         {categories.map((cat, i) => (
@@ -235,21 +235,21 @@ const MultiCategoryHubVisual = () => {
         ))}
       </div>
       <div className="mt-4 grid grid-cols-4 gap-2 text-[8px] font-bold uppercase tracking-wider text-center">
-        <div className="bg-[#F5F1E8] rounded-lg p-2 border border-gray-100 shadow-sm">
+        <div className="bg-[#FDFAF3] rounded-lg p-2 border border-gray-100 shadow-sm">
           <div className="text-[#6E665A]">Carat</div>
-          <div className="text-[#16130F] text-sm mt-0.5">22K</div>
+          <div className="text-[#1C1813] text-sm mt-0.5">22K</div>
         </div>
-        <div className="bg-[#F5F1E8] rounded-lg p-2 border border-gray-100 shadow-sm">
+        <div className="bg-[#FDFAF3] rounded-lg p-2 border border-gray-100 shadow-sm">
           <div className="text-[#6E665A]">Weight</div>
-          <div className="text-[#16130F] text-sm mt-0.5">45.5g</div>
+          <div className="text-[#1C1813] text-sm mt-0.5">45.5g</div>
         </div>
-        <div className="bg-[#F5F1E8] rounded-lg p-2 border border-gray-100 shadow-sm">
+        <div className="bg-[#FDFAF3] rounded-lg p-2 border border-gray-100 shadow-sm">
           <div className="text-[#6E665A]">Purity</div>
-          <div className="text-[#16130F] text-sm mt-0.5">916</div>
+          <div className="text-[#1C1813] text-sm mt-0.5">916</div>
         </div>
-        <div className="bg-[#F5F1E8] rounded-lg p-2 border border-gray-100 shadow-sm">
+        <div className="bg-[#FDFAF3] rounded-lg p-2 border border-gray-100 shadow-sm">
           <div className="text-[#6E665A]">Gender</div>
-          <div className="text-[#16130F] text-sm mt-0.5">Unisex</div>
+          <div className="text-[#1C1813] text-sm mt-0.5">Unisex</div>
         </div>
       </div>
     </div>
@@ -257,13 +257,13 @@ const MultiCategoryHubVisual = () => {
 };
 
 const PartyManagementVisual = () => (
-  <div className="w-full h-full bg-[#F5F1E8] rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
-    <div className="text-[#715522] text-xs font-bold tracking-widest uppercase mb-6">Party Network</div>
+  <div className="w-full h-full bg-[#FDFAF3] rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
+    <div className="text-[#80601F] text-xs font-bold tracking-widest uppercase mb-6">Party Network</div>
     <div className="bg-blue-50 border border-blue-200 rounded-xl p-4 mb-3">
       <div className="flex justify-between items-start mb-2">
         <div>
           <div className="text-[10px] text-blue-600 font-bold uppercase tracking-wider">Buyer Party</div>
-          <div className="text-sm font-bold text-[#16130F] mt-1">Sharma Jewellers</div>
+          <div className="text-sm font-bold text-[#1C1813] mt-1">Sharma Jewellers</div>
           <div className="text-[10px] text-[#665E52] mt-0.5">GSTIN: 27AADCS1234M1Z5</div>
         </div>
         <div className="px-2 py-1 bg-green-100 text-green-700 text-[9px] font-bold rounded-full border border-green-200">✓ Approved</div>
@@ -277,7 +277,7 @@ const PartyManagementVisual = () => (
       <div className="flex justify-between items-start mb-2">
         <div>
           <div className="text-[10px] text-orange-700 font-bold uppercase tracking-wider">Seller Party</div>
-          <div className="text-sm font-bold text-[#16130F] mt-1">Zaveri Manufacturers</div>
+          <div className="text-sm font-bold text-[#1C1813] mt-1">Zaveri Manufacturers</div>
           <div className="text-[10px] text-[#665E52] mt-0.5">PAN: ABCDE1234F</div>
         </div>
         <div className="px-2 py-1 bg-yellow-100 text-yellow-700 text-[9px] font-bold rounded-full border border-yellow-200">⏳ In Review</div>
@@ -292,7 +292,7 @@ const PartyManagementVisual = () => (
       <div className="flex items-center gap-1.5 justify-between">
         {['Draft', 'Submitted', 'In Review', 'Approved'].map((step, i) => (
           <React.Fragment key={i}>
-            <div className={`text-[8px] font-bold px-2 py-1 rounded-full ${i < 2 ? 'bg-green-100 text-green-700' : i === 2 ? 'bg-[#C6A87C]/20 text-[#715522]' : 'bg-gray-200 text-[#6E665A]'}`}>
+            <div className={`text-[8px] font-bold px-2 py-1 rounded-full ${i < 2 ? 'bg-green-100 text-green-700' : i === 2 ? 'bg-[#D6B373]/20 text-[#80601F]' : 'bg-gray-200 text-[#6E665A]'}`}>
               {step}
             </div>
             {i < 3 && <div className="w-3 h-0.5 bg-gray-200 flex-shrink-0"></div>}
@@ -304,51 +304,51 @@ const PartyManagementVisual = () => (
 );
 
 const QuotationVisual = () => (
-  <div className="w-full h-full bg-[#ECE6DA] rounded-3xl border border-[#C6A87C]/20 p-8 shadow-2xl flex flex-col relative overflow-hidden">
+  <div className="w-full h-full bg-[#F6F0E3] rounded-3xl border border-[#D6B373]/20 p-8 shadow-2xl flex flex-col relative overflow-hidden">
     <div className="flex justify-between items-center mb-6">
       <div>
-        <div className="text-[#715522] text-xs font-bold tracking-widest uppercase">Quotation Desk</div>
-        <div className="text-lg font-serif text-[#16130F] mt-1">Quick Estimate</div>
+        <div className="text-[#80601F] text-xs font-bold tracking-widest uppercase">Quotation Desk</div>
+        <div className="text-lg font-serif text-[#1C1813] mt-1">Quick Estimate</div>
       </div>
-      <div className="w-10 h-10 rounded-full bg-[#F5F1E8] flex items-center justify-center shadow border border-gray-100">
+      <div className="w-10 h-10 rounded-full bg-[#FDFAF3] flex items-center justify-center shadow border border-gray-100">
         <span className="text-lg">📋</span>
       </div>
     </div>
-    <div className="bg-[#F5F1E8] rounded-xl shadow-sm border border-gray-100 p-5 flex-1">
+    <div className="bg-[#FDFAF3] rounded-xl shadow-sm border border-gray-100 p-5 flex-1">
       <div className="flex justify-between border-b border-gray-100 pb-3 mb-3">
         <div>
           <div className="text-[10px] text-[#6E665A] uppercase font-bold tracking-wider">Customer</div>
-          <div className="text-sm font-bold text-[#16130F] mt-0.5">Mr. Rajesh Patel</div>
+          <div className="text-sm font-bold text-[#1C1813] mt-0.5">Mr. Rajesh Patel</div>
         </div>
         <div className="text-right">
           <div className="text-[10px] text-[#6E665A] uppercase font-bold tracking-wider">Quote #</div>
-          <div className="text-sm font-mono text-[#715522] font-bold mt-0.5">QT-2024-089</div>
+          <div className="text-sm font-mono text-[#80601F] font-bold mt-0.5">QT-2024-089</div>
         </div>
       </div>
       <div className="space-y-2 mb-4">
         <div className="flex justify-between text-sm">
           <span className="text-[#4A443B]">22K Gold Necklace (45g)</span>
-          <span className="font-bold text-[#16130F]">₹2,79,000</span>
+          <span className="font-bold text-[#1C1813]">₹2,79,000</span>
         </div>
         <div className="flex justify-between text-sm">
           <span className="text-[#4A443B]">Diamond Studs (1.2ct)</span>
-          <span className="font-bold text-[#16130F]">₹85,000</span>
+          <span className="font-bold text-[#1C1813]">₹85,000</span>
         </div>
         <div className="flex justify-between text-xs text-[#6E665A] border-t border-dashed pt-2">
           <span>Making Charges</span>
           <span>₹12,500</span>
         </div>
       </div>
-      <div className="flex justify-between items-center bg-[#ECE6DA] p-3 rounded-lg border border-[#C6A87C]/20">
+      <div className="flex justify-between items-center bg-[#F6F0E3] p-3 rounded-lg border border-[#D6B373]/20">
         <span className="text-xs font-bold text-[#6E665A] uppercase tracking-wider">Estimated Total</span>
-        <span className="text-xl font-black text-[#16130F]">₹3,76,500</span>
+        <span className="text-xl font-black text-[#1C1813]">₹3,76,500</span>
       </div>
     </div>
     <div className="mt-4 grid grid-cols-2 gap-3">
-      <div className="h-10 bg-[#F5F1E8] border border-gray-200 rounded-lg flex items-center justify-center text-xs font-bold text-[#4A443B] cursor-pointer hover:bg-gray-50 transition-colors shadow-sm">
+      <div className="h-10 bg-[#FDFAF3] border border-gray-200 rounded-lg flex items-center justify-center text-xs font-bold text-[#4A443B] cursor-pointer hover:bg-gray-50 transition-colors shadow-sm">
         📄 Download PDF
       </div>
-      <div className="h-10 bg-[#C6A87C] rounded-lg flex items-center justify-center text-xs font-bold text-[#16130F] cursor-pointer hover:bg-[#b0956b] transition-colors shadow-lg shadow-[#C6A87C]/20">
+      <div className="h-10 bg-[#D6B373] rounded-lg flex items-center justify-center text-xs font-bold text-[#1C1813] cursor-pointer hover:bg-[#b0956b] transition-colors shadow-lg shadow-[#D6B373]/20">
         → Convert to Invoice
       </div>
     </div>
@@ -357,15 +357,15 @@ const QuotationVisual = () => (
 
 // --- PRODUCT DASHBOARD VISUAL ---
 const ProductDashboardVisual = () => (
-  <div className="w-full h-full bg-[#F5F1E8] rounded-3xl border border-gray-200 p-6 shadow-2xl flex flex-col">
+  <div className="w-full h-full bg-[#FDFAF3] rounded-3xl border border-gray-200 p-6 shadow-2xl flex flex-col">
     <div className="flex justify-between items-center mb-4">
       <div>
-        <div className="text-[#715522] text-[10px] font-bold tracking-widest uppercase">Product Dashboard</div>
-        <div className="text-lg font-serif text-[#16130F]">Stock Overview</div>
+        <div className="text-[#80601F] text-[10px] font-bold tracking-widest uppercase">Product Dashboard</div>
+        <div className="text-lg font-serif text-[#1C1813]">Stock Overview</div>
       </div>
       <div className="flex gap-2">
         <div className="px-2 py-1 bg-gray-100 rounded-md text-[8px] font-bold text-[#4A443B]">Grid View</div>
-        <div className="px-2 py-1 bg-[#C6A87C]/10 rounded-md text-[8px] font-bold text-[#715522]">All Products</div>
+        <div className="px-2 py-1 bg-[#D6B373]/10 rounded-md text-[8px] font-bold text-[#80601F]">All Products</div>
       </div>
     </div>
     {/* Mini product grid */}
@@ -377,12 +377,12 @@ const ProductDashboardVisual = () => (
         { name: 'Platinum Band', sku: 'MVQ-BD-PT-007', status: 'Disabled', huid: 'GH90ST', price: '₹45,000' },
       ].map((item, i) => (
         <div key={i} className="flex items-center gap-3 bg-gray-50 rounded-lg p-2.5 border border-gray-100">
-          <div className="w-8 h-8 rounded-md bg-gradient-to-br from-[#C6A87C]/10 to-[#C6A87C]/20 flex items-center justify-center text-sm flex-shrink-0">💍</div>
+          <div className="w-8 h-8 rounded-md bg-gradient-to-br from-[#D6B373]/10 to-[#D6B373]/20 flex items-center justify-center text-sm flex-shrink-0">💍</div>
           <div className="flex-1 min-w-0">
-            <div className="text-[10px] font-bold text-[#16130F] truncate">{item.name}</div>
+            <div className="text-[10px] font-bold text-[#1C1813] truncate">{item.name}</div>
             <div className="text-[8px] text-[#6E665A] font-mono">{item.sku} · HUID: {item.huid}</div>
           </div>
-          <div className="text-[9px] font-bold text-[#16130F] flex-shrink-0">{item.price}</div>
+          <div className="text-[9px] font-bold text-[#1C1813] flex-shrink-0">{item.price}</div>
           <div className={`px-1.5 py-0.5 rounded text-[7px] font-bold flex-shrink-0 ${item.status === 'Visible' ? 'bg-green-100 text-green-700' : item.status === 'Hidden' ? 'bg-yellow-100 text-yellow-700' : 'bg-red-100 text-red-600'}`}>{item.status}</div>
         </div>
       ))}
@@ -390,7 +390,7 @@ const ProductDashboardVisual = () => (
     {/* Bottom actions */}
     <div className="mt-3 flex justify-between items-center pt-3 border-t border-gray-100">
       <div className="flex gap-2">
-        <div className="px-2 py-1 bg-[#16130F] text-white rounded text-[8px] font-bold">Edit Selected</div>
+        <div className="px-2 py-1 bg-[#1C1813] text-white rounded text-[8px] font-bold">Edit Selected</div>
         <div className="px-2 py-1 bg-gray-100 text-[#4A443B] rounded text-[8px] font-bold">Print Barcode</div>
       </div>
       <div className="text-[9px] text-[#6E665A]">Showing 4 of 342 products</div>
@@ -401,28 +401,28 @@ const ProductDashboardVisual = () => (
 // --- KARIGAR MANAGEMENT VISUAL ---
 // --- BULK UPLOAD VISUAL ---
 const BulkUploadVisual = () => (
-  <div className="w-full h-full bg-[#F5F1E8] rounded-3xl border border-gray-200 p-6 shadow-2xl flex flex-col">
+  <div className="w-full h-full bg-[#FDFAF3] rounded-3xl border border-gray-200 p-6 shadow-2xl flex flex-col">
     <div className="flex justify-between items-center mb-5">
       <div>
-        <div className="text-[#715522] text-[10px] font-bold tracking-widest uppercase">Bulk Upload</div>
-        <div className="text-lg font-serif text-[#16130F]">Batch Import</div>
+        <div className="text-[#80601F] text-[10px] font-bold tracking-widest uppercase">Bulk Upload</div>
+        <div className="text-lg font-serif text-[#1C1813]">Batch Import</div>
       </div>
       <div className="px-3 py-1 bg-indigo-100 text-indigo-700 text-[9px] font-bold rounded-full">500+ Items</div>
     </div>
     {/* Upload Zone */}
-    <div className="border-2 border-dashed border-[#C6A87C]/30 rounded-xl p-5 text-center bg-[#ECE6DA] mb-4">
+    <div className="border-2 border-dashed border-[#D6B373]/30 rounded-xl p-5 text-center bg-[#F6F0E3] mb-4">
       <div className="text-2xl mb-2">📁</div>
-      <div className="text-sm font-bold text-[#16130F]">Drop Excel / CSV File</div>
+      <div className="text-sm font-bold text-[#1C1813]">Drop Excel / CSV File</div>
       <div className="text-[9px] text-[#665E52] mt-1">or click to browse files</div>
     </div>
     {/* Progress */}
     <div className="bg-gray-50 rounded-xl p-4 border border-gray-100 mb-3">
       <div className="flex justify-between items-center mb-2">
-        <span className="text-[10px] font-bold text-[#16130F]">Uploading Products...</span>
-        <span className="text-[10px] font-bold text-[#715522]">78%</span>
+        <span className="text-[10px] font-bold text-[#1C1813]">Uploading Products...</span>
+        <span className="text-[10px] font-bold text-[#80601F]">78%</span>
       </div>
       <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
-        <div className="w-[78%] h-full bg-gradient-to-r from-[#C6A87C] to-[#b0956b] rounded-full"></div>
+        <div className="w-[78%] h-full bg-gradient-to-r from-[#D6B373] to-[#b0956b] rounded-full"></div>
       </div>
       <div className="flex justify-between mt-2 text-[8px] text-[#665E52]">
         <span>390 of 500 products imported</span>
@@ -449,24 +449,24 @@ const BulkUploadVisual = () => (
 
 // --- SMART SEARCH VISUAL (Wholesaler) ---
 const SmartSearchVisual = () => (
-  <div className="w-full h-full bg-[#ECE6DA] rounded-3xl border border-[#C6A87C]/20 p-8 shadow-2xl flex flex-col relative overflow-hidden">
+  <div className="w-full h-full bg-[#F6F0E3] rounded-3xl border border-[#D6B373]/20 p-8 shadow-2xl flex flex-col relative overflow-hidden">
     <div className="flex justify-between items-center mb-6">
       <div>
-        <div className="text-[#715522] text-xs font-bold tracking-widest uppercase">Smart Search</div>
-        <div className="text-lg font-serif text-[#16130F] mt-1">Find Anything Instantly</div>
+        <div className="text-[#80601F] text-xs font-bold tracking-widest uppercase">Smart Search</div>
+        <div className="text-lg font-serif text-[#1C1813] mt-1">Find Anything Instantly</div>
       </div>
-      <div className="px-3 py-1 bg-[#C6A87C] text-[#16130F] text-[9px] font-bold rounded-full uppercase">AI Powered</div>
+      <div className="px-3 py-1 bg-[#D6B373] text-[#1C1813] text-[9px] font-bold rounded-full uppercase">AI Powered</div>
     </div>
     {/* Search Bar */}
-    <div className="bg-[#F5F1E8] rounded-xl shadow-sm border border-gray-100 p-4 mb-4">
+    <div className="bg-[#FDFAF3] rounded-xl shadow-sm border border-gray-100 p-4 mb-4">
       <div className="flex items-center gap-3 bg-gray-50 rounded-lg px-4 py-3 border border-gray-200 mb-4">
-        <svg className="w-4 h-4 text-[#715522]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+        <svg className="w-4 h-4 text-[#80601F]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
         <span className="text-sm text-[#6E665A]">Search jewelry by name, gender, body part...</span>
       </div>
       {/* Filter Tags */}
       <div className="flex flex-wrap gap-2 mb-4">
         {['Women', 'Necklace', 'Gold 22K', 'Kundan'].map((tag, i) => (
-          <span key={i} className={`px-3 py-1 rounded-full text-[10px] font-bold border ${i === 0 ? 'bg-[#C6A87C] text-[#16130F] border-[#C6A87C]' : 'bg-[#C6A87C]/10 text-[#715522] border-[#C6A87C]/20'}`}>
+          <span key={i} className={`px-3 py-1 rounded-full text-[10px] font-bold border ${i === 0 ? 'bg-[#D6B373] text-[#1C1813] border-[#D6B373]' : 'bg-[#D6B373]/10 text-[#80601F] border-[#D6B373]/20'}`}>
             {tag} {i > 0 && '×'}
           </span>
         ))}
@@ -478,13 +478,13 @@ const SmartSearchVisual = () => (
           { name: 'Kundan Necklace', seller: 'Shree Gold', weight: '38.2g', price: '₹2.1L' },
           { name: 'Temple Haar', seller: 'Mumbai Jewels', weight: '62.0g', price: '₹3.9L' },
         ].map((item, i) => (
-          <div key={i} className="flex items-center gap-3 p-2.5 rounded-lg bg-gray-50/50 border border-gray-100 hover:border-[#C6A87C]/30 transition-colors cursor-pointer">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#C6A87C]/10 to-[#C6A87C]/30 flex items-center justify-center text-lg">💍</div>
+          <div key={i} className="flex items-center gap-3 p-2.5 rounded-lg bg-gray-50/50 border border-gray-100 hover:border-[#D6B373]/30 transition-colors cursor-pointer">
+            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#D6B373]/10 to-[#D6B373]/30 flex items-center justify-center text-lg">💍</div>
             <div className="flex-1 min-w-0">
-              <div className="text-[11px] font-bold text-[#16130F]">{item.name}</div>
+              <div className="text-[11px] font-bold text-[#1C1813]">{item.name}</div>
               <div className="text-[9px] text-[#6E665A]">{item.seller} · {item.weight}</div>
             </div>
-            <div className="text-xs font-bold text-[#715522]">{item.price}</div>
+            <div className="text-xs font-bold text-[#80601F]">{item.price}</div>
           </div>
         ))}
       </div>
@@ -497,25 +497,25 @@ const SmartSearchVisual = () => (
 const RoleAccessVisual = () => {
   const roles = [
     { name: 'Admin', icon: '👑', color: 'bg-red-500', perms: ['Full Access', 'Settings', 'Staff Mgmt', 'Reports'] },
-    { name: 'Supervisor', icon: '🔍', color: 'bg-[#C6A87C]', perms: ['Approve Products', 'View Reports', 'Edit Items'] },
+    { name: 'Supervisor', icon: '🔍', color: 'bg-[#D6B373]', perms: ['Approve Products', 'View Reports', 'Edit Items'] },
     { name: 'Billing', icon: '📋', color: 'bg-blue-500', perms: ['Create Invoices', 'POS Access', 'Print Bills'] },
     { name: 'Upload', icon: '📤', color: 'bg-green-500', perms: ['Add Products', 'Upload Images', 'Edit Details'] },
   ];
   return (
-    <div className="w-full h-full bg-[#F5F1E8] rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
+    <div className="w-full h-full bg-[#FDFAF3] rounded-3xl border border-gray-200 p-8 shadow-2xl flex flex-col">
       <div className="flex justify-between items-center mb-6">
         <div>
-          <div className="text-[#715522] text-xs font-bold tracking-widest uppercase">Staff Access</div>
-          <div className="text-lg font-serif text-[#16130F] mt-1">Role-Based Permissions</div>
+          <div className="text-[#80601F] text-xs font-bold tracking-widest uppercase">Staff Access</div>
+          <div className="text-lg font-serif text-[#1C1813] mt-1">Role-Based Permissions</div>
         </div>
-        <div className="px-3 py-1 bg-[#16130F] text-[#C6A87C] text-[9px] font-bold rounded-full uppercase">4 Levels</div>
+        <div className="px-3 py-1 bg-[#1C1813] text-[#D6B373] text-[9px] font-bold rounded-full uppercase">4 Levels</div>
       </div>
       <div className="grid grid-cols-2 gap-3 flex-1">
         {roles.map((role, i) => (
-          <div key={i} className="bg-gray-50 rounded-xl border border-gray-100 p-4 flex flex-col hover:border-[#C6A87C]/30 transition-colors">
+          <div key={i} className="bg-gray-50 rounded-xl border border-gray-100 p-4 flex flex-col hover:border-[#D6B373]/30 transition-colors">
             <div className="flex items-center gap-2 mb-3">
               <div className={`w-8 h-8 ${role.color} rounded-lg flex items-center justify-center text-sm shadow-sm`}>{role.icon}</div>
-              <div className="text-sm font-bold text-[#16130F]">{role.name}</div>
+              <div className="text-sm font-bold text-[#1C1813]">{role.name}</div>
             </div>
             <div className="space-y-1 flex-1">
               {role.perms.map((perm, j) => (
@@ -537,25 +537,25 @@ const RoleAccessVisual = () => {
 
 // --- QR & BARCODE SCANNER VISUAL ---
 const BarcodeVisual = () => (
-  <div className="w-full h-full bg-[#16130F] rounded-3xl border border-white/10 p-8 shadow-2xl flex flex-col relative overflow-hidden">
+  <div className="w-full h-full bg-[#1C1813] rounded-3xl border border-white/10 p-8 shadow-2xl flex flex-col relative overflow-hidden">
     <div className="flex justify-between items-center mb-6">
       <div>
-        <div className="text-[#C6A87C] text-xs font-bold tracking-widest uppercase">Scanner</div>
+        <div className="text-[#D6B373] text-xs font-bold tracking-widest uppercase">Scanner</div>
         <div className="text-lg font-serif text-white mt-1">Scan & Identify</div>
       </div>
       <div className="px-3 py-1 bg-green-500/20 text-green-400 text-[9px] font-bold rounded-full border border-green-500/30">● Active</div>
     </div>
     {/* Scanner viewport */}
-    <div className="flex-1 bg-white/5 rounded-2xl border-2 border-dashed border-[#C6A87C]/30 flex items-center justify-center relative mb-5 overflow-hidden">
+    <div className="flex-1 bg-white/5 rounded-2xl border-2 border-dashed border-[#D6B373]/30 flex items-center justify-center relative mb-5 overflow-hidden">
       {/* Scan crosshair */}
-      <div className="absolute inset-8 border-2 border-[#C6A87C]/50 rounded-xl">
-        <div className="absolute top-0 left-0 w-5 h-5 border-t-2 border-l-2 border-[#C6A87C] rounded-tl-lg"></div>
-        <div className="absolute top-0 right-0 w-5 h-5 border-t-2 border-r-2 border-[#C6A87C] rounded-tr-lg"></div>
-        <div className="absolute bottom-0 left-0 w-5 h-5 border-b-2 border-l-2 border-[#C6A87C] rounded-bl-lg"></div>
-        <div className="absolute bottom-0 right-0 w-5 h-5 border-b-2 border-r-2 border-[#C6A87C] rounded-br-lg"></div>
+      <div className="absolute inset-8 border-2 border-[#D6B373]/50 rounded-xl">
+        <div className="absolute top-0 left-0 w-5 h-5 border-t-2 border-l-2 border-[#D6B373] rounded-tl-lg"></div>
+        <div className="absolute top-0 right-0 w-5 h-5 border-t-2 border-r-2 border-[#D6B373] rounded-tr-lg"></div>
+        <div className="absolute bottom-0 left-0 w-5 h-5 border-b-2 border-l-2 border-[#D6B373] rounded-bl-lg"></div>
+        <div className="absolute bottom-0 right-0 w-5 h-5 border-b-2 border-r-2 border-[#D6B373] rounded-br-lg"></div>
       </div>
       {/* Animated scan line */}
-      <div className="absolute left-10 right-10 h-0.5 bg-gradient-to-r from-transparent via-[#C6A87C] to-transparent animate-pulse"></div>
+      <div className="absolute left-10 right-10 h-0.5 bg-gradient-to-r from-transparent via-[#D6B373] to-transparent animate-pulse"></div>
       {/* Barcode in center */}
       <div className="flex flex-col items-center z-10">
         <div className="flex space-x-0.5 mb-2">
@@ -569,12 +569,12 @@ const BarcodeVisual = () => (
     {/* Scanned result */}
     <div className="bg-white/5 rounded-xl p-4 border border-white/10">
       <div className="flex items-center gap-3">
-        <div className="w-10 h-10 rounded-lg bg-[#C6A87C]/20 flex items-center justify-center text-lg">💍</div>
+        <div className="w-10 h-10 rounded-lg bg-[#D6B373]/20 flex items-center justify-center text-lg">💍</div>
         <div className="flex-1">
           <div className="text-white text-sm font-bold">Gold Choker Set — 22K</div>
           <div className="text-gray-400 text-[10px] mt-0.5">HUID: AB34XY · 45.5g · In Stock</div>
         </div>
-        <div className="text-[#C6A87C] font-bold text-sm">₹2.8L</div>
+        <div className="text-[#D6B373] font-bold text-sm">₹2.8L</div>
       </div>
     </div>
   </div>
@@ -583,19 +583,19 @@ const BarcodeVisual = () => (
 // --- COLLECTIONS & CAROUSELS VISUAL ---
 // --- ORDER & PAYMENT HISTORY VISUAL ---
 const OrderHistoryVisual = () => (
-  <div className="w-full h-full bg-[#ECE6DA] rounded-3xl border border-[#C6A87C]/20 p-6 shadow-2xl flex flex-col">
+  <div className="w-full h-full bg-[#F6F0E3] rounded-3xl border border-[#D6B373]/20 p-6 shadow-2xl flex flex-col">
     <div className="flex justify-between items-center mb-5">
       <div>
-        <div className="text-[#715522] text-[10px] font-bold tracking-widest uppercase">History</div>
-        <div className="text-lg font-serif text-[#16130F]">Orders & Payments</div>
+        <div className="text-[#80601F] text-[10px] font-bold tracking-widest uppercase">History</div>
+        <div className="text-lg font-serif text-[#1C1813]">Orders & Payments</div>
       </div>
       <div className="flex gap-2">
-        <div className="px-2 py-1 bg-[#F5F1E8] rounded-md text-[8px] font-bold text-[#4A443B] shadow-sm border border-gray-100">📅 Last 30 Days</div>
-        <div className="px-2 py-1 bg-[#C6A87C] rounded-md text-[8px] font-bold text-[#16130F] shadow-sm">Export ↓</div>
+        <div className="px-2 py-1 bg-[#FDFAF3] rounded-md text-[8px] font-bold text-[#4A443B] shadow-sm border border-gray-100">📅 Last 30 Days</div>
+        <div className="px-2 py-1 bg-[#D6B373] rounded-md text-[8px] font-bold text-[#1C1813] shadow-sm">Export ↓</div>
       </div>
     </div>
     {/* History Table */}
-    <div className="bg-[#F5F1E8] rounded-xl border border-gray-100 shadow-sm overflow-hidden flex-1">
+    <div className="bg-[#FDFAF3] rounded-xl border border-gray-100 shadow-sm overflow-hidden flex-1">
       {/* Header Row */}
       <div className="grid grid-cols-5 gap-1 px-3 py-2 bg-gray-50 border-b border-gray-100">
         {['Order #', 'Party', 'Amount', 'Paid', 'Status'].map((h, i) => (
@@ -610,9 +610,9 @@ const OrderHistoryVisual = () => (
         { id: '#1079', party: 'Zaveri Exports', amount: '₹2.1L', paid: '₹0', status: 'Pending', color: 'text-red-500 bg-red-50' },
       ].map((row, i) => (
         <div key={i} className="grid grid-cols-5 gap-1 px-3 py-2 border-b border-gray-50 last:border-0">
-          <div className="text-[9px] font-mono font-bold text-[#715522]">{row.id}</div>
-          <div className="text-[9px] text-[#16130F] font-medium truncate">{row.party}</div>
-          <div className="text-[9px] font-bold text-[#16130F]">{row.amount}</div>
+          <div className="text-[9px] font-mono font-bold text-[#80601F]">{row.id}</div>
+          <div className="text-[9px] text-[#1C1813] font-medium truncate">{row.party}</div>
+          <div className="text-[9px] font-bold text-[#1C1813]">{row.amount}</div>
           <div className="text-[9px] text-[#4A443B]">{row.paid}</div>
           <div className={`text-[7px] font-bold px-1.5 py-0.5 rounded ${row.color} w-fit`}>{row.status}</div>
         </div>
@@ -620,15 +620,15 @@ const OrderHistoryVisual = () => (
     </div>
     {/* Summary Footer */}
     <div className="mt-3 grid grid-cols-3 gap-2">
-      <div className="bg-[#F5F1E8] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
+      <div className="bg-[#FDFAF3] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
         <div className="text-[8px] text-[#6E665A] uppercase font-bold">Total Orders</div>
-        <div className="text-sm font-bold text-[#16130F]">1,089</div>
+        <div className="text-sm font-bold text-[#1C1813]">1,089</div>
       </div>
-      <div className="bg-[#F5F1E8] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
+      <div className="bg-[#FDFAF3] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
         <div className="text-[8px] text-[#6E665A] uppercase font-bold">Revenue</div>
         <div className="text-sm font-bold text-green-700">₹3.2Cr</div>
       </div>
-      <div className="bg-[#F5F1E8] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
+      <div className="bg-[#FDFAF3] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
         <div className="text-[8px] text-[#6E665A] uppercase font-bold">Pending</div>
         <div className="text-sm font-bold text-orange-700">₹8.4L</div>
       </div>
@@ -637,11 +637,11 @@ const OrderHistoryVisual = () => (
 );
 
 const CustomOrderVisual = () => (
-  <div className="w-full h-full bg-[#ECE6DA] rounded-3xl border border-[#C6A87C]/20 p-6 shadow-2xl flex flex-col">
+  <div className="w-full h-full bg-[#F6F0E3] rounded-3xl border border-[#D6B373]/20 p-6 shadow-2xl flex flex-col">
     <div className="flex justify-between items-center mb-4">
       <div>
-        <div className="text-[#715522] text-[10px] font-bold tracking-widest uppercase">Custom Order #ORD-2214</div>
-        <div className="text-lg font-serif text-[#16130F]">Bridal Set — Customer Order</div>
+        <div className="text-[#80601F] text-[10px] font-bold tracking-widest uppercase">Custom Order #ORD-2214</div>
+        <div className="text-lg font-serif text-[#1C1813]">Bridal Set — Customer Order</div>
       </div>
       <div className="px-3 py-1 bg-green-50 text-green-700 text-[9px] font-bold rounded-full border border-green-100 uppercase">Confirmed</div>
     </div>
@@ -649,13 +649,13 @@ const CustomOrderVisual = () => (
     <div className="flex items-center gap-1 mb-4">
       {['Created', 'Confirmed', 'With Karigar', 'Ready', 'Delivered'].map((step, i) => (
         <div key={step} className="flex-1 flex flex-col items-center gap-1">
-          <div className={`w-full h-1.5 rounded-full ${i <= 2 ? 'bg-[#C6A87C]' : 'bg-gray-200'}`} />
-          <div className={`text-[7px] font-bold uppercase ${i <= 2 ? 'text-[#715522]' : 'text-[#6E665A]'}`}>{step}</div>
+          <div className={`w-full h-1.5 rounded-full ${i <= 2 ? 'bg-[#D6B373]' : 'bg-gray-200'}`} />
+          <div className={`text-[7px] font-bold uppercase ${i <= 2 ? 'text-[#80601F]' : 'text-[#6E665A]'}`}>{step}</div>
         </div>
       ))}
     </div>
     {/* Items assigned to karigars */}
-    <div className="bg-[#F5F1E8] rounded-xl border border-gray-100 shadow-sm overflow-hidden flex-1">
+    <div className="bg-[#FDFAF3] rounded-xl border border-gray-100 shadow-sm overflow-hidden flex-1">
       <div className="grid grid-cols-4 gap-1 px-3 py-2 bg-gray-50 border-b border-gray-100">
         {['Item', 'Approx Wt', 'Karigar', 'Return By'].map((h) => (
           <div key={h} className="text-[7px] font-bold text-[#6E665A] uppercase tracking-wider">{h}</div>
@@ -668,32 +668,32 @@ const CustomOrderVisual = () => (
         { item: 'Ring', wt: '6 g', karigar: 'Unassigned', date: '—' },
       ].map((row) => (
         <div key={row.item} className="grid grid-cols-4 gap-1 px-3 py-2 border-b border-gray-50 last:border-0">
-          <div className="text-[9px] text-[#16130F] font-medium">{row.item}</div>
-          <div className="text-[9px] font-bold text-[#16130F]">{row.wt}</div>
-          <div className={`text-[9px] font-medium ${row.karigar === 'Unassigned' ? 'text-orange-700' : 'text-[#715522]'}`}>{row.karigar}</div>
+          <div className="text-[9px] text-[#1C1813] font-medium">{row.item}</div>
+          <div className="text-[9px] font-bold text-[#1C1813]">{row.wt}</div>
+          <div className={`text-[9px] font-medium ${row.karigar === 'Unassigned' ? 'text-orange-700' : 'text-[#80601F]'}`}>{row.karigar}</div>
           <div className="text-[9px] text-[#665E52]">{row.date}</div>
         </div>
       ))}
     </div>
     <div className="flex gap-2 mt-4">
-      <div className="flex-1 py-2 bg-[#16130F] text-white text-[9px] font-bold rounded-lg text-center uppercase tracking-wider">⬇ Karigar Job Cards</div>
-      <div className="flex-1 py-2 bg-[#C6A87C] text-[#16130F] text-[9px] font-bold rounded-lg text-center uppercase tracking-wider">⬇ Customer Receipt</div>
+      <div className="flex-1 py-2 bg-[#1C1813] text-white text-[9px] font-bold rounded-lg text-center uppercase tracking-wider">⬇ Karigar Job Cards</div>
+      <div className="flex-1 py-2 bg-[#D6B373] text-[#1C1813] text-[9px] font-bold rounded-lg text-center uppercase tracking-wider">⬇ Customer Receipt</div>
     </div>
   </div>
 );
 
 const PurchaseHistoryVisual = () => (
-  <div className="w-full h-full bg-[#ECE6DA] rounded-3xl border border-[#C6A87C]/20 p-6 shadow-2xl flex flex-col">
+  <div className="w-full h-full bg-[#F6F0E3] rounded-3xl border border-[#D6B373]/20 p-6 shadow-2xl flex flex-col">
     <div className="flex justify-between items-center mb-5">
       <div>
-        <div className="text-[#715522] text-[10px] font-bold tracking-widest uppercase">Purchases</div>
-        <div className="text-lg font-serif text-[#16130F]">Purchase History</div>
+        <div className="text-[#80601F] text-[10px] font-bold tracking-widest uppercase">Purchases</div>
+        <div className="text-lg font-serif text-[#1C1813]">Purchase History</div>
       </div>
       <div className="flex gap-2">
-        <div className="px-2 py-1 bg-[#C6A87C] rounded-md text-[8px] font-bold text-[#16130F] shadow-sm">+ Add Purchase</div>
+        <div className="px-2 py-1 bg-[#D6B373] rounded-md text-[8px] font-bold text-[#1C1813] shadow-sm">+ Add Purchase</div>
       </div>
     </div>
-    <div className="bg-[#F5F1E8] rounded-xl border border-gray-100 shadow-sm overflow-hidden flex-1">
+    <div className="bg-[#FDFAF3] rounded-xl border border-gray-100 shadow-sm overflow-hidden flex-1">
       <div className="grid grid-cols-5 gap-1 px-3 py-2 bg-gray-50 border-b border-gray-100">
         {['Date', 'Supplier', 'Item', 'Weight', 'Amount'].map((h) => (
           <div key={h} className="text-[7px] font-bold text-[#6E665A] uppercase tracking-wider">{h}</div>
@@ -707,21 +707,21 @@ const PurchaseHistoryVisual = () => (
       ].map((row) => (
         <div key={row.date + row.supplier} className="grid grid-cols-5 gap-1 px-3 py-2 border-b border-gray-50 last:border-0">
           <div className="text-[9px] text-[#665E52]">{row.date}</div>
-          <div className="text-[9px] text-[#16130F] font-medium truncate">{row.supplier}</div>
-          <div className="text-[9px] text-[#16130F] truncate">{row.item}</div>
-          <div className="text-[9px] font-bold text-[#16130F]">{row.wt}</div>
-          <div className="text-[9px] font-bold text-[#715522]">{row.amt}</div>
+          <div className="text-[9px] text-[#1C1813] font-medium truncate">{row.supplier}</div>
+          <div className="text-[9px] text-[#1C1813] truncate">{row.item}</div>
+          <div className="text-[9px] font-bold text-[#1C1813]">{row.wt}</div>
+          <div className="text-[9px] font-bold text-[#80601F]">{row.amt}</div>
         </div>
       ))}
     </div>
     <div className="grid grid-cols-2 gap-3 mt-4">
-      <div className="bg-[#F5F1E8] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
+      <div className="bg-[#FDFAF3] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
         <div className="text-[8px] text-[#6E665A] uppercase font-bold">This Month</div>
-        <div className="text-sm font-bold text-[#16130F]">₹15.6L</div>
+        <div className="text-sm font-bold text-[#1C1813]">₹15.6L</div>
       </div>
-      <div className="bg-[#F5F1E8] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
+      <div className="bg-[#FDFAF3] rounded-lg p-2 text-center border border-gray-100 shadow-sm">
         <div className="text-[8px] text-[#6E665A] uppercase font-bold">Suppliers</div>
-        <div className="text-sm font-bold text-[#16130F]">18</div>
+        <div className="text-sm font-bold text-[#1C1813]">18</div>
       </div>
     </div>
   </div>
@@ -1040,15 +1040,15 @@ export default function ServicesScroll() {
   }, []);
 
   return (
-    <div ref={containerRef} id={activeEdition} className="scroll-mt-24 relative w-full bg-[#F5F1E8] py-24">
+    <div ref={containerRef} id={activeEdition} className="scroll-mt-24 relative w-full bg-[#FDFAF3] py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
 
         {/* ── EDITION TOGGLE ── */}
         <div className="flex justify-center mb-16">
-          <div className="relative inline-flex items-center bg-white/90 backdrop-blur-md border border-[#C6A87C]/20 rounded-2xl p-1.5 shadow-lg shadow-black/5">
+          <div className="relative inline-flex items-center bg-white/90 backdrop-blur-md border border-[#D6B373]/20 rounded-2xl p-1.5 shadow-lg shadow-black/5">
             {/* Sliding pill indicator */}
             <div
-              className={`absolute top-1.5 bottom-1.5 w-[calc(50%-3px)] rounded-xl bg-[#715522] shadow-md transition-all duration-300 ease-out ${
+              className={`absolute top-1.5 bottom-1.5 w-[calc(50%-3px)] rounded-xl bg-[#80601F] shadow-md transition-all duration-300 ease-out ${
                 activeEdition === 'retailers'
                   ? 'left-1.5'
                   : 'left-[calc(50%+1.5px)]'
@@ -1059,7 +1059,7 @@ export default function ServicesScroll() {
               aria-pressed={activeEdition === 'retailers'}
               onClick={() => handleEditionChange('retailers')}
               className={`relative z-10 flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 text-xs sm:text-sm font-bold tracking-wider uppercase transition-colors duration-300 rounded-xl ${
-                activeEdition === 'retailers' ? 'text-[#FBF8F2]' : 'text-[#4A443B] hover:text-[#715522]'
+                activeEdition === 'retailers' ? 'text-[#FFFDF8]' : 'text-[#4A443B] hover:text-[#80601F]'
               }`}
             >
               <Store className="w-4 h-4" />
@@ -1070,7 +1070,7 @@ export default function ServicesScroll() {
               aria-pressed={activeEdition === 'wholesalers'}
               onClick={() => handleEditionChange('wholesalers')}
               className={`relative z-10 flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 text-xs sm:text-sm font-bold tracking-wider uppercase transition-colors duration-300 rounded-xl ${
-                activeEdition === 'wholesalers' ? 'text-[#FBF8F2]' : 'text-[#4A443B] hover:text-[#715522]'
+                activeEdition === 'wholesalers' ? 'text-[#FFFDF8]' : 'text-[#4A443B] hover:text-[#80601F]'
               }`}
             >
               <Briefcase className="w-4 h-4" />
@@ -1086,10 +1086,10 @@ export default function ServicesScroll() {
             {features.map((feature, index) => (
               <div key={feature.id} className="service-step py-10 md:py-0 md:min-h-[80vh] flex flex-col justify-center">
                 <div className={`transition-all duration-500 ${activeIndex === index ? 'opacity-100 translate-x-0' : 'md:opacity-30 md:-translate-x-4'}`}>
-                  <p className="text-[#715522] text-sm font-bold tracking-[0.2em] uppercase mb-4">
+                  <p className="text-[#80601F] text-sm font-bold tracking-[0.2em] uppercase mb-4">
                     {feature.subtitle}
                   </p>
-                  <h2 className="text-3xl md:text-5xl font-serif text-[#16130F] mb-6">
+                  <h2 className="text-3xl md:text-5xl font-serif text-[#1C1813] mb-6">
                     {feature.title}
                   </h2>
                   <p className="text-[#665E52] text-lg leading-relaxed max-w-md">

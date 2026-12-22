@@ -14,7 +14,7 @@ export default function CareersPage() {
       <PageHero
         eyebrow="Careers"
         title={<>Build software for the <span className="mv-gold">jewellery trade.</span></>}
-        lede="METAVOQ builds ERP, design and AI tools for jewellers in India, from our office in Pune."
+        lede="METAVOQ builds jewellery software, design and AI tools for jewellers in India, from our office in Pune."
       >
         <a href={`mailto:${CONTACT.email}?subject=Careers%20at%20METAVOQ`} className="mv-btn">Send us your CV <span aria-hidden="true">→</span></a>
       </PageHero>

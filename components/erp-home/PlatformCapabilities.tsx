@@ -29,12 +29,12 @@ interface ModuleItem {
 }
 
 const modules: ModuleItem[] = [
-  { icon: Gem, title: 'Multi-Category Products', tagline: 'Gold, Diamond, Silver, Platinum, Titanium, Gems & Bullion', color: 'from-[#C6A87C] to-[#b0956b]' },
+  { icon: Gem, title: 'Multi-Category Products', tagline: 'Gold, Diamond, Silver, Platinum, Titanium, Gems & Bullion', color: 'from-[#D6B373] to-[#b0956b]' },
   { icon: Layers, title: 'Stepper-Based Creation', tagline: 'Guided product listing with auto-SKU & HUID', color: 'from-blue-500 to-blue-600' },
   { icon: BarChart3, title: 'Product Dashboard', tagline: 'Full stock control with visibility & pricing', color: 'from-purple-500 to-purple-600' },
   { icon: FileText, title: 'Invoice System', tagline: '8 invoice types, GST-compliant, E-Invoice ready', color: 'from-emerald-500 to-emerald-600' },
   { icon: Hammer, title: 'Karigar Management', tagline: 'Artisan tracking, challans & payment records', color: 'from-orange-500 to-orange-600' },
-  { icon: CreditCard, title: 'Billing Desk (POS)', tagline: 'Phone lookup, SKU scan, instant billing', color: 'from-[#C6A87C] to-[#96784e]' },
+  { icon: CreditCard, title: 'Billing Desk (POS)', tagline: 'Phone lookup, SKU scan, instant billing', color: 'from-[#D6B373] to-[#96784e]' },
   { icon: ClipboardList, title: 'Quotation Desk', tagline: 'Quick estimates, one-click convert to invoice', color: 'from-cyan-500 to-cyan-600' },
   { icon: Upload, title: 'Bulk Upload', tagline: 'Hundreds of products uploaded in minutes', color: 'from-indigo-500 to-indigo-600' },
   { icon: Users, title: 'Party Management', tagline: 'Buyer/Seller network with KYC & approval', color: 'from-rose-500 to-rose-600' },
@@ -49,12 +49,12 @@ const modules: ModuleItem[] = [
 
 export default function PlatformCapabilities() {
   return (
-    <section id="capabilities" className="scroll-mt-24 w-full bg-[#16130F] py-24 px-6 md:px-12 relative overflow-hidden">
+    <section id="capabilities" className="scroll-mt-24 w-full bg-[#1C1813] py-24 px-6 md:px-12 relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
-           style={{ backgroundImage: 'radial-gradient(#C6A87C 1px, transparent 1px)', backgroundSize: '60px 60px' }}></div>
-      <div className="absolute top-0 right-0 w-96 h-96 bg-[#C6A87C]/5 rounded-full blur-[120px]"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#C6A87C]/3 rounded-full blur-[120px]"></div>
+           style={{ backgroundImage: 'radial-gradient(#D6B373 1px, transparent 1px)', backgroundSize: '60px 60px' }}></div>
+      <div className="absolute top-0 right-0 w-96 h-96 bg-[#D6B373]/5 rounded-full blur-[120px]"></div>
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#D6B373]/3 rounded-full blur-[120px]"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         {/* Section Header */}
@@ -65,13 +65,13 @@ export default function PlatformCapabilities() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16 space-y-4"
         >
-          <p className="text-[#C6A87C] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
-            <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
+          <p className="text-[#D6B373] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
+            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
             <span>Complete Platform</span>
-            <span className="w-8 h-[1px] bg-[#C6A87C]/50"></span>
+            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
           </p>
           <h2 className="text-3xl md:text-5xl font-serif text-white">
-            16 Powerful Modules, <span className="text-[#C6A87C]">One Jewellery Software Platform</span>
+            16 Powerful Modules, <span className="text-[#D6B373]">One Jewellery Software Platform</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
             Every tool a jeweller needs — from multi-category product listing to GST-compliant invoicing, karigar management to B2B wholesale.
@@ -93,7 +93,7 @@ export default function PlatformCapabilities() {
             { value: '100%', label: 'GST Compliant' },
           ].map((stat, i) => (
             <div key={i} className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
-              <div className="text-2xl md:text-3xl font-serif font-bold text-[#C6A87C]">{stat.value}</div>
+              <div className="text-2xl md:text-3xl font-serif font-bold text-[#D6B373]">{stat.value}</div>
               <div className="text-[10px] md:text-xs uppercase tracking-widest text-gray-500 font-bold mt-1">{stat.label}</div>
             </div>
           ))}
@@ -110,7 +110,7 @@ export default function PlatformCapabilities() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.04 }}
-                className="group bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#C6A87C]/30 rounded-2xl p-4 text-center transition-all duration-300 cursor-default"
+                className="group bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#D6B373]/30 rounded-2xl p-4 text-center transition-all duration-300 cursor-default"
               >
                 <div className={`w-10 h-10 mx-auto rounded-xl bg-gradient-to-br ${mod.color} flex items-center justify-center shadow-lg mb-3`}>
                   <Icon className="w-5 h-5 text-white" />

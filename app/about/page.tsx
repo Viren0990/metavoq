@@ -38,7 +38,7 @@ export default function AboutPage() {
             Built from 25 years in the jewellery trade. <span style={{ color: "#6E665A" }}>Metavoq grows from one product</span> into a platform for the whole trade.
           </p>
           <div className="mv-hairgrid mv-mt-xl">
-            <div><div className="mv-num">MV / 01</div><h3 className="mv-h4" style={{ marginTop: "20px" }}><Link href="/erp">Metavoq ERP</Link></h3><p className="mv-small">Retailer and Wholesaler editions, used by 500+ jewellery shops.</p></div>
+            <div><div className="mv-num">MV / 01</div><h3 className="mv-h4" style={{ marginTop: "20px" }}><Link href="/">Metavoq jewellery software</Link></h3><p className="mv-small">Retailer and Wholesaler editions, used by 500+ jewellery shops.</p></div>
             <div><div className="mv-num">MV / 02</div><h3 className="mv-h4" style={{ marginTop: "20px" }}><Link href="/design">Metavoq Design</Link></h3><p className="mv-small">Jewellery CAD and design software. Coming soon.</p></div>
             <div><div className="mv-num">MV / 03</div><h3 className="mv-h4" style={{ marginTop: "20px" }}><Link href="/ai">Metavoq AI</Link></h3><p className="mv-small">An AI trained specifically for precious metal and jewellery. Coming soon.</p></div>
           </div>
@@ -89,7 +89,7 @@ export default function AboutPage() {
           <h2 className="mv-h2" style={{ marginTop: "24px" }}>&ldquo;What if the market <span className="mv-gold">came to us?</span>&rdquo;</h2>
           <div className="mv-text mv-mt-l" style={{ textAlign: "left" }}>
             <p>After years of watching fellow jewelers struggle with the same cycle — travel, buy, return, manage, repeat — our founder asked a simple but revolutionary question: What if jewelers could access trusted wholesale vendors, manage their inventory, and run their billing from a single, elegant platform — without ever leaving the shop?</p>
-            <p>That question became the seed for <strong>Metavoq ERP</strong>. He partnered with a team of passionate engineers who shared his vision and, together, they set out to build a platform that truly understood the jeweler&apos;s world — because it was built by someone who had lived it.</p>
+            <p>That question became the seed for <strong>Metavoq</strong>. He partnered with a team of passionate engineers who shared his vision and, together, they set out to build a platform that truly understood the jeweler&apos;s world — because it was built by someone who had lived it.</p>
           </div>
         </div>
       </section>

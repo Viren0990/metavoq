@@ -28,7 +28,7 @@ const ERP_NARROW: Stage = {
 const LAYOUTS = { erp: [ERP_WIDE, ERP_NARROW] } as const;
 
 /** A hand of ERP screens fanned out under the /erp headline. Decorative: hidden from assistive tech. */
-export default function ScreenFan({ layout = 'erp', fade = '#F5F1E8' }: { layout?: keyof typeof LAYOUTS; fade?: string }) {
+export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout?: keyof typeof LAYOUTS; fade?: string }) {
   const [WIDE, NARROW] = LAYOUTS[layout];
   const ref = useRef<HTMLDivElement>(null);
   const [fit, setFit] = useState<{ scale: number; wide: boolean } | null>(null);

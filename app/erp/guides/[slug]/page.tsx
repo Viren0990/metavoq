@@ -75,7 +75,7 @@ export default async function GuidePage({ params }: Props) {
             publisher: { "@type": "Organization", "@id": ORG_ID, name: "METAVOQ", logo: { "@type": "ImageObject", url: abs("/metavoq-logo.png") } },
           },
           faqJsonLd(guide.faqs),
-          breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Metavoq ERP", path: "/erp" }, { name: "Guides", path: "/erp/guides" }, { name: guide.title, path }]),
+          breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Guides", path: "/erp/guides" }, { name: guide.title, path }]),
         ]}
       />
       <article>
@@ -109,8 +109,8 @@ export default async function GuidePage({ params }: Props) {
             {guide.disclaimer && <p className="mv-small" style={{ marginTop: "16px" }}>{guide.disclaimer}</p>}
 
             <div className="mv-card" style={{ margin: "48px 0" }}>
-              <p style={{ margin: 0, color: "#16130F" }}>{guide.cta.text}</p>
-              <Link href={guide.cta.href} className="mv-btn" style={{ marginTop: "20px", borderBottom: "none", color: "#FBF8F2" }}>{guide.cta.label} <span aria-hidden="true">→</span></Link>
+              <p style={{ margin: 0, color: "#1C1813" }}>{guide.cta.text}</p>
+              <Link href={guide.cta.href} className="mv-btn" style={{ marginTop: "20px", borderBottom: "none", color: "#FFFDF8" }}>{guide.cta.label} <span aria-hidden="true">→</span></Link>
             </div>
 
             <section>
@@ -131,7 +131,7 @@ export default async function GuidePage({ params }: Props) {
           <h2 className="mv-h2">More guides</h2>
           <div className="mv-grid mv-mt-l">
             {others.map((g) => (
-              <Link key={g.slug} href={`/erp/guides/${g.slug}`} className="mv-card mv-card--hover" style={{ background: "#F5F1E8" }}>
+              <Link key={g.slug} href={`/erp/guides/${g.slug}`} className="mv-card mv-card--hover" style={{ background: "#FDFAF3" }}>
                 <div className="mv-h4">{g.title}</div>
                 <div className="mv-small" style={{ marginTop: "10px" }}>{g.readMinutes} min read <span aria-hidden="true">→</span></div>
               </Link>

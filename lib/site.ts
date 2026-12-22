@@ -27,7 +27,7 @@ export const FOUNDER = {
   role: "Founder, METAVOQ",
   photo: "/images/founder.webp",
   quote:
-    "I spent 25 years behind the counter, in the karkhana and on the road to wholesale markets. Metavoq ERP is the software I wished I had as a jeweller.",
+    "I spent 25 years behind the counter, in the karkhana and on the road to wholesale markets. Metavoq is the software I wished I had as a jeweller.",
 };
 
 export const TRUST_STATS = [

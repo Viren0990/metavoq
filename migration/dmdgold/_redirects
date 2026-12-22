@@ -2,7 +2,7 @@
 # by scripts/build-redirects.mjs — edit the CSV, not this file.
 #
 # Deploy: copy this file to the dmdgold.com project's public/ folder (public/_redirects)
-# and deploy that site, only once metavoq.com/erp is live. Then run:
+# and deploy that site, only once metavoq.com is live. Then run:
 #   node scripts/check-redirects.mjs
 #
 # Not redirected on purpose (payments stay on dmdgold.com for now):
@@ -10,11 +10,11 @@
 #   webhook), /_next/*, /images/*, /models/*, /textures/*, /sitemap.xml, /robots.txt
 
 # Pages: one rule per old URL, specific rules first
-/                                                                           https://metavoq.com/erp  301!
+/                                                                           https://metavoq.com/  301!
 /services                                                                   https://metavoq.com/erp/features  301!
 /services/                                                                  https://metavoq.com/erp/features  301!
-/software                                                                   https://metavoq.com/erp  301!
-/software/                                                                  https://metavoq.com/erp  301!
+/software                                                                   https://metavoq.com/  301!
+/software/                                                                  https://metavoq.com/  301!
 /pricing                                                                    https://metavoq.com/erp/pricing  301!
 /pricing/                                                                   https://metavoq.com/erp/pricing  301!
 /our-story                                                                  https://metavoq.com/about  301!

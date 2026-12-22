@@ -26,7 +26,7 @@ export type Guide = {
 };
 
 const SIMPLE_UI =
-  'Metavoq ERP is made only for the jewellery trade, with a simple screen that shop owners, family members and counter staff can learn without any computer background.';
+  'Metavoq is made only for the jewellery trade, with a simple screen that shop owners, family members and counter staff can learn without any computer background.';
 
 export const guides: Guide[] = [
   {
@@ -93,7 +93,7 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: 'Where Metavoq ERP fits',
+        heading: 'Where Metavoq fits',
         blocks: [
           { type: 'p', text: `${SIMPLE_UI} It comes in two editions: the Retailer Edition at ₹6,000 a year for showrooms, and the Wholesaler Edition at ₹12,000 a year for wholesalers and manufacturers, both with full support included. It covers every point on this checklist, and you can book a free demo on your own stock before you decide.` },
         ],
@@ -102,10 +102,10 @@ export const guides: Guide[] = [
     faqs: [
       { question: 'What is the most important feature in jewellery software?', answer: 'Weight-based billing: every item needs gross weight, net weight and purity, priced at the daily gold rate with your making charges and wastage. Everything else — stock, GST, karigars, old gold — builds on that.' },
       { question: 'Can I use normal retail billing software for a jewellery shop?', answer: 'You can make basic bills, but general retail software does not understand purity, gold rate, making charges, wastage, HUID, karigar gold or old-gold exchange, so most of that ends up back on paper.' },
-      { question: 'How much does jewellery software cost in India?', answer: 'Prices vary widely between yearly plans and one-time licences, so compare what is included. Metavoq ERP costs ₹6,000 a year for the Retailer Edition and ₹12,000 a year for the Wholesaler Edition, with full support included.' },
+      { question: 'How much does jewellery software cost in India?', answer: 'Prices vary widely between yearly plans and one-time licences, so compare what is included. Metavoq costs ₹6,000 a year for the Retailer Edition and ₹12,000 a year for the Wholesaler Edition, with full support included.' },
       { question: 'Should I ask for a demo before buying?', answer: 'Yes. Ask the vendor to bill one of your real items and show a karigar balance on your own data. Metavoq offers a free demo.' },
     ],
-    cta: { label: 'Book a free demo', href: '/contact', text: 'See Metavoq ERP on your own stock, karigars and counter.' },
+    cta: { label: 'Book a free demo', href: '/contact', text: 'See Metavoq on your own stock, karigars and counter.' },
   },
   {
     slug: 'jewellery-terms-explained',
@@ -192,7 +192,7 @@ export const guides: Guide[] = [
       {
         heading: 'Keeping all of this in one place',
         blocks: [
-          { type: 'p', text: `${SIMPLE_UI} Metavoq ERP records gross weight, net weight and purity for every item, prices bills at the daily gold rate with making charges and wastage, stores HUIDs, handles URD old-gold exchange, and keeps a fine-gold balance for every karigar.` },
+          { type: 'p', text: `${SIMPLE_UI} Metavoq records gross weight, net weight and purity for every item, prices bills at the daily gold rate with making charges and wastage, stores HUIDs, handles URD old-gold exchange, and keeps a fine-gold balance for every karigar.` },
         ],
       },
     ],
@@ -203,7 +203,7 @@ export const guides: Guide[] = [
       { question: 'What are making charges and wastage?', answer: 'Making charges pay for the craftsmanship. Wastage (value addition) is an allowance for metal lost while making the piece, usually a percentage of its weight.' },
       { question: 'What is a URD purchase in jewellery?', answer: 'A URD purchase is a purchase from an unregistered dealer — usually old gold bought from a customer who is not GST-registered — recorded on a URD purchase invoice.' },
     ],
-    cta: { label: 'See jewellery billing in Metavoq ERP', href: '/erp/gst-billing', text: 'Bill by weight, purity, gold rate, making charges and wastage — with HUID and old-gold exchange built in.' },
+    cta: { label: 'See jewellery billing in Metavoq', href: '/erp/gst-billing', text: 'Bill by weight, purity, gold rate, making charges and wastage — with HUID and old-gold exchange built in.' },
   },
   {
     slug: 'how-to-track-gold-given-to-karigars',
@@ -259,7 +259,7 @@ export const guides: Guide[] = [
       {
         heading: 'Doing this in software',
         blocks: [
-          { type: 'p', text: `${SIMPLE_UI} In Metavoq ERP, you create outward and inward challans in a few taps; the software converts weight and purity to fine gold, keeps every karigar's balance up to date, and shows the loss on each job automatically. Signatures are mandatory on every challan, and karigar profiles hold Aadhaar, PAN and GST details with full history.` },
+          { type: 'p', text: `${SIMPLE_UI} In Metavoq, you create outward and inward challans in a few taps; the software converts weight and purity to fine gold, keeps every karigar's balance up to date, and shows the loss on each job automatically. Signatures are mandatory on every challan, and karigar profiles hold Aadhaar, PAN and GST details with full history.` },
         ],
       },
     ],
@@ -268,7 +268,7 @@ export const guides: Guide[] = [
       { question: 'What is ghat in jewellery making?', answer: 'Ghat is the gold lost during manufacturing — through filing, polishing, soldering and melting. Jewellers usually agree an allowed ghat percentage with each karigar.' },
       { question: 'How often should I check karigar balances?', answer: 'Weekly is a good habit, and always before giving a karigar new gold for a large order.' },
     ],
-    cta: { label: 'See karigar gold tracking', href: '/erp/karigar-tracking', text: 'Metavoq ERP calculates fine-gold balance and ghat for every karigar automatically.' },
+    cta: { label: 'See karigar gold tracking', href: '/erp/karigar-tracking', text: 'Metavoq calculates fine-gold balance and ghat for every karigar automatically.' },
   },
   {
     slug: 'huid-hallmarking-rules-for-jewellery-shops',
@@ -320,7 +320,7 @@ export const guides: Guide[] = [
       {
         heading: 'Doing this in software',
         blocks: [
-          { type: 'p', text: `${SIMPLE_UI} Metavoq ERP stores the HUID with every item — added one by one or through bulk upload — prints barcode tags, and lets you search and trace any piece by its HUID. Scan the tag at the counter and the item, HUID and price fill in on the bill.` },
+          { type: 'p', text: `${SIMPLE_UI} Metavoq stores the HUID with every item — added one by one or through bulk upload — prints barcode tags, and lets you search and trace any piece by its HUID. Scan the tag at the counter and the item, HUID and price fill in on the bill.` },
         ],
       },
     ],
@@ -329,7 +329,7 @@ export const guides: Guide[] = [
       { question: 'Can a customer check a HUID?', answer: 'Yes. Customers can verify a HUID using the BIS CARE app.' },
       { question: 'Is hallmarking mandatory everywhere in India?', answer: 'Hallmarking is mandatory in districts notified by BIS, and the list has been expanded in phases. Check the current BIS notification for your district.' },
     ],
-    cta: { label: 'See HUID & stock tracking', href: '/erp/huid-tracking', text: 'Tag, search and bill every piece by HUID in Metavoq ERP.' },
+    cta: { label: 'See HUID & stock tracking', href: '/erp/huid-tracking', text: 'Tag, search and bill every piece by HUID in Metavoq.' },
   },
   {
     slug: 'e-invoice-for-jewellery-wholesalers',
@@ -368,7 +368,7 @@ export const guides: Guide[] = [
       {
         heading: 'Doing this in software',
         blocks: [
-          { type: 'p', text: `${SIMPLE_UI} In the Metavoq ERP Wholesaler Edition, e-invoicing is built in: you make the invoice as usual and click once — the software sends the data, gets the IRN and QR code, and gives you the finished e-invoice. Bulk e-invoices for multi-piece orders are supported, and e-invoice packs start at ₹3 per invoice and go down to ₹1.95 at volume.` },
+          { type: 'p', text: `${SIMPLE_UI} In the Metavoq Wholesaler Edition, e-invoicing is built in: you make the invoice as usual and click once — the software sends the data, gets the IRN and QR code, and gives you the finished e-invoice. Bulk e-invoices for multi-piece orders are supported, and e-invoice packs start at ₹3 per invoice and go down to ₹1.95 at volume.` },
         ],
       },
     ],
@@ -377,7 +377,7 @@ export const guides: Guide[] = [
       { question: 'Do retail jewellery bills need e-invoices?', answer: 'No. E-invoicing applies to B2B invoices, credit and debit notes and exports — not B2C bills to retail customers.' },
       { question: 'What is the HSN code for gold jewellery?', answer: 'Gold jewellery falls under HSN 7113 (articles of jewellery of precious metal).' },
     ],
-    cta: { label: 'See GST billing & e-invoice', href: '/erp/gst-billing', text: 'Generate the IRN and QR code in one click from your Metavoq ERP invoice.' },
+    cta: { label: 'See GST billing & e-invoice', href: '/erp/gst-billing', text: 'Generate the IRN and QR code in one click from your Metavoq invoice.' },
   },
   {
     slug: 'how-to-manage-custom-jewellery-orders',
@@ -420,7 +420,7 @@ export const guides: Guide[] = [
       {
         heading: 'Doing this in software',
         blocks: [
-          { type: 'p', text: `${SIMPLE_UI} Metavoq ERP’s order management follows exactly this cycle for both retailers and wholesalers: create the order, mark it confirmed, assign each item to a karigar with a return date, revoke and reassign when needed, and download job cards for karigars and an order receipt for the customer.` },
+          { type: 'p', text: `${SIMPLE_UI} Metavoq’s order management follows exactly this cycle for both retailers and wholesalers: create the order, mark it confirmed, assign each item to a karigar with a return date, revoke and reassign when needed, and download job cards for karigars and an order receipt for the customer.` },
         ],
       },
     ],
@@ -428,7 +428,7 @@ export const guides: Guide[] = [
       { question: 'Can one order be split between karigars?', answer: 'Yes — and it should be tracked item by item, each with its own karigar and return date.' },
       { question: 'What should an order receipt include?', answer: 'Customer name, order number, each item with its approximate weight, and the promised delivery date.' },
     ],
-    cta: { label: 'See custom order management', href: '/erp/custom-orders', text: 'Run the full order cycle — job cards, receipts and karigar assignments — in Metavoq ERP.' },
+    cta: { label: 'See custom order management', href: '/erp/custom-orders', text: 'Run the full order cycle — job cards, receipts and karigar assignments — in Metavoq.' },
   },
   {
     slug: 'moving-from-paper-registers-to-jewellery-software',
@@ -469,7 +469,7 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: 'Where Metavoq ERP fits',
+        heading: 'Where Metavoq fits',
         blocks: [
           { type: 'p', text: `${SIMPLE_UI} It was built by a jeweller with 25+ years in the trade, so the screens follow how a jewellery counter already works. Bulk upload, barcode tags, karigar challans, HUID and URD exchange are built in, and support is available on phone and WhatsApp.` },
         ],
@@ -477,33 +477,33 @@ export const guides: Guide[] = [
     ],
     faqs: [
       { question: 'When is the best time to switch to jewellery software?', answer: 'In a quiet month, ideally several weeks before the festive or wedding season, so staff are comfortable before the rush.' },
-      { question: 'Do I need computer knowledge to use jewellery software?', answer: 'Not with software designed for jewellers. Metavoq ERP is built so that shop owners and counter staff without a computer background can use it.' },
+      { question: 'Do I need computer knowledge to use jewellery software?', answer: 'Not with software designed for jewellers. Metavoq is built so that shop owners and counter staff without a computer background can use it.' },
     ],
-    cta: { label: 'Book a free demo', href: '/contact', text: 'See how simple Metavoq ERP is on your own shop’s workflow.' },
+    cta: { label: 'Book a free demo', href: '/contact', text: 'See how simple Metavoq is on your own shop’s workflow.' },
   },
   {
     slug: 'metavoq-erp-vs-tally-for-jewellers',
-    seoTitle: 'Metavoq ERP vs Tally for Jewellers',
-    title: 'Metavoq ERP vs Tally for Jewellers — An Honest Comparison',
-    description: 'A fair comparison of Metavoq ERP and TallyPrime for jewellers: what each is built for, jewellery features, ease of use, accounting, pricing and using both.',
+    seoTitle: 'Metavoq vs Tally for Jewellers',
+    title: 'Metavoq vs Tally for Jewellers — An Honest Comparison',
+    description: 'A fair comparison of Metavoq and TallyPrime for jewellers: what each is built for, jewellery features, ease of use, accounting, pricing and using both.',
     keywords: ['metavoq vs tally', 'tally for jewellers', 'tally vs jewellery software', 'best software for jewellery shop', 'jewellery software comparison'],
     category: 'Comparison',
     readMinutes: 6,
     published: '2026-10-09',
     updated: '2026-10-09',
-    summary: 'TallyPrime is excellent general accounting software that many CAs prefer. Metavoq ERP is built only for jewellery — karigars, HUID, gold rate, custom orders and B2B wholesale ordering — with a simpler screen for counter staff. Many jewellers can use both: Metavoq ERP for the shop, Tally for the books.',
+    summary: 'TallyPrime is excellent general accounting software that many CAs prefer. Metavoq is built only for jewellery — karigars, HUID, gold rate, custom orders and B2B wholesale ordering — with a simpler screen for counter staff. Many jewellers can use both: Metavoq for the shop, Tally for the books.',
     sections: [
       {
         heading: 'They are built for different jobs',
         blocks: [
           { type: 'p', text: 'TallyPrime is one of India’s most widely used accounting and GST packages. It is reliable, your CA probably knows it well, and it is very strong at ledgers, GST returns and financial statements. It is general-purpose: as of October 2026, jewellery-specific workflows are typically added through customisations or add-ons from Tally partners.' },
-          { type: 'p', text: 'Metavoq ERP is built only for the jewellery trade. Gold rate, purity, making charges, karigar challans, HUID, old-gold exchange, custom orders and a B2B wholesale marketplace are part of the product itself, and the screens are designed so that jewellers and counter staff without a computer background can use them.' },
+          { type: 'p', text: 'Metavoq is built only for the jewellery trade. Gold rate, purity, making charges, karigar challans, HUID, old-gold exchange, custom orders and a B2B wholesale marketplace are part of the product itself, and the screens are designed so that jewellers and counter staff without a computer background can use them.' },
         ],
       },
       {
         heading: 'Side-by-side',
         blocks: [
-          { type: 'table', head: ['', 'Metavoq ERP', 'TallyPrime'], rows: [
+          { type: 'table', head: ['', 'Metavoq', 'TallyPrime'], rows: [
             ['Built for', 'Jewellery retailers, wholesalers & manufacturers only', 'All kinds of businesses'],
             ['Ease of use for counter staff', 'Simple screens designed for jewellers with no computer background', 'Powerful, designed around accounting workflows'],
             ['Gold rate, purity, making charges', 'Built in', 'Through customisation or add-ons'],
@@ -524,7 +524,7 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: 'When Metavoq ERP is the better fit',
+        heading: 'When Metavoq is the better fit',
         blocks: [
           { type: 'ul', items: ['You want the owner, family and counter staff to bill without a dedicated operator', 'You give gold to karigars and need balances and ghat tracked', 'You take custom and wedding orders', 'You need HUID on every piece and scan-based billing and stock-take', 'You are a wholesaler who wants retailers to order online'] },
         ],
@@ -532,17 +532,17 @@ export const guides: Guide[] = [
       {
         heading: 'Using both together',
         blocks: [
-          { type: 'p', text: 'You do not have to choose. Many jewellers run the shop — billing, stock, karigars, orders — in Metavoq ERP and keep their books in Tally with their CA. Metavoq ERP exports sales, purchases, stock and GST data to Excel so your accountant can work with it.' },
+          { type: 'p', text: 'You do not have to choose. Many jewellers run the shop — billing, stock, karigars, orders — in Metavoq and keep their books in Tally with their CA. Metavoq exports sales, purchases, stock and GST data to Excel so your accountant can work with it.' },
         ],
       },
     ],
     faqs: [
-      { question: 'Can I use Metavoq ERP and Tally together?', answer: 'Yes. Run billing, stock, karigars and orders in Metavoq ERP and export sales, purchase and GST data to Excel for your CA to use in Tally.' },
-      { question: 'Which is easier for jewellery counter staff?', answer: 'Metavoq ERP is designed only for jewellers, so its screens use jewellery terms and need no accounting knowledge. Tally is designed around accounting and is more powerful for accounting itself.' },
+      { question: 'Can I use Metavoq and Tally together?', answer: 'Yes. Run billing, stock, karigars and orders in Metavoq and export sales, purchase and GST data to Excel for your CA to use in Tally.' },
+      { question: 'Which is easier for jewellery counter staff?', answer: 'Metavoq is designed only for jewellers, so its screens use jewellery terms and need no accounting knowledge. Tally is designed around accounting and is more powerful for accounting itself.' },
       { question: 'Does Tally support jewellery?', answer: 'TallyPrime is general-purpose accounting software. As of October 2026, jewellery features such as karigar tracking or HUID are typically added through customisations or add-ons from Tally partners — check with Tally or a Tally partner for the latest options.' },
     ],
-    cta: { label: 'Compare plans', href: '/erp/pricing', text: 'Metavoq ERP starts at ₹6,000/year with support included.' },
-    disclaimer: 'Tally and TallyPrime are trademarks of Tally Solutions Pvt. Ltd. Metavoq ERP is not affiliated with, endorsed by or sponsored by Tally Solutions. This comparison is based on publicly available information as of October 2026 and on Metavoq ERP’s own product. Features and prices change — please check tallysolutions.com for current details. If anything here is inaccurate, email info@metavoq.com and we will correct it promptly.',
+    cta: { label: 'Compare plans', href: '/erp/pricing', text: 'Metavoq starts at ₹6,000/year with support included.' },
+    disclaimer: 'Tally and TallyPrime are trademarks of Tally Solutions Pvt. Ltd. Metavoq is not affiliated with, endorsed by or sponsored by Tally Solutions. This comparison is based on publicly available information as of October 2026 and on Metavoq’s own product. Features and prices change — please check tallysolutions.com for current details. If anything here is inaccurate, email info@metavoq.com and we will correct it promptly.',
   },
   {
     slug: 'online-marketplace-connecting-jewellery-wholesalers-and-retailers',
@@ -595,18 +595,18 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: 'Where Metavoq ERP fits',
+        heading: 'Where Metavoq fits',
         blocks: [
-          { type: 'p', text: `${SIMPLE_UI} The Metavoq ERP Wholesaler Edition includes a B2B marketplace where your retailers browse your catalogue, add to cart and order online, with KYC, supervisor approval, rate locking and order tracking built in. Wholesalers can enrol their retailers on the platform free, and retailers on Metavoq ERP can browse wholesalers’ inventory from the same software they use for billing.` },
+          { type: 'p', text: `${SIMPLE_UI} The Metavoq Wholesaler Edition includes a B2B marketplace where your retailers browse your catalogue, add to cart and order online, with KYC, supervisor approval, rate locking and order tracking built in. Wholesalers can enrol their retailers on the platform free, and retailers on Metavoq can browse wholesalers’ inventory from the same software they use for billing.` },
         ],
       },
     ],
     faqs: [
-      { question: 'Do retailers pay to order on the Metavoq ERP marketplace?', answer: 'Wholesalers on the Wholesaler Edition can enrol their retailers on the Metavoq platform free.' },
-      { question: 'What stops fake buyers on a jewellery marketplace?', answer: 'KYC. On Metavoq ERP, every buyer is verified with documents such as PAN, GST and Aadhaar before they can see prices or place orders.' },
-      { question: 'What happens if the gold rate changes after an order?', answer: 'On Metavoq ERP, once the rate is confirmed and locked the order cannot be cancelled, protecting both the wholesaler and the retailer.' },
+      { question: 'Do retailers pay to order on the Metavoq marketplace?', answer: 'Wholesalers on the Wholesaler Edition can enrol their retailers on the Metavoq platform free.' },
+      { question: 'What stops fake buyers on a jewellery marketplace?', answer: 'KYC. On Metavoq, every buyer is verified with documents such as PAN, GST and Aadhaar before they can see prices or place orders.' },
+      { question: 'What happens if the gold rate changes after an order?', answer: 'On Metavoq, once the rate is confirmed and locked the order cannot be cancelled, protecting both the wholesaler and the retailer.' },
     ],
-    cta: { label: 'See the wholesale order app', href: '/erp/wholesale-app', text: 'Let your retailers order from you online with Metavoq ERP.' },
+    cta: { label: 'See the wholesale order app', href: '/erp/wholesale-app', text: 'Let your retailers order from you online with Metavoq.' },
   },
   {
     slug: 'why-jewellery-shops-need-a-crm',
@@ -653,7 +653,7 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: 'Where Metavoq ERP fits',
+        heading: 'Where Metavoq fits',
         blocks: [
           { type: 'p', text: `${SIMPLE_UI} Its customer management links every invoice to the customer’s profile, shows full purchase history, helps you spot loyal customers, sends personalised birthday offers automatically and lets you share designs and offers with existing customers. Wholesalers get client and order history — top retailers, payment history and outstanding balances.` },
         ],
@@ -663,7 +663,7 @@ export const guides: Guide[] = [
       { question: 'What is a CRM for a jewellery shop?', answer: 'A digital customer register that records every customer and their purchases, and helps you stay in touch — for example with birthday offers and new-design announcements.' },
       { question: 'Is a CRM useful for a small jewellery shop?', answer: 'Yes. Small shops depend most on repeat customers and word of mouth, and a CRM makes sure no loyal customer is forgotten.' },
     ],
-    cta: { label: 'See jewellery CRM', href: '/erp/crm', text: 'Customer records, purchase history and birthday offers — built into Metavoq ERP.' },
+    cta: { label: 'See jewellery CRM', href: '/erp/crm', text: 'Customer records, purchase history and birthday offers — built into Metavoq.' },
   },
   {
     slug: 'why-jewellers-should-keep-purchase-records',
@@ -703,7 +703,7 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: 'Where Metavoq ERP fits',
+        heading: 'Where Metavoq fits',
         blocks: [
           { type: 'p', text: `${SIMPLE_UI} Its Purchase History feature, available to both retailers and wholesalers, lets you record every purchase — what you bought, from whom and when — so your complete purchase history is in one place instead of scattered bills and registers.` },
         ],
@@ -713,7 +713,7 @@ export const guides: Guide[] = [
       { question: 'What should a purchase record include?', answer: 'At minimum: what you bought, the supplier you bought it from, and the date.' },
       { question: 'Is a supplier bill enough on its own?', answer: 'Keep the bill, but paper is hard to search and easy to lose. A digital purchase record lets you see your full history — and everything bought from a supplier — in one place.' },
     ],
-    cta: { label: 'See purchase history', href: '/erp/purchase-history', text: 'Record every purchase — what, from whom, when — in Metavoq ERP.' },
+    cta: { label: 'See purchase history', href: '/erp/purchase-history', text: 'Record every purchase — what, from whom, when — in Metavoq.' },
   },
 ];
 

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const LINKS = [
-  { href: "/erp", label: "Overview" },
+  { href: "/", label: "Overview" },
   { href: "/erp/features", label: "Features" },
   { href: "/erp/pricing", label: "Pricing" },
   { href: "/erp/guides", label: "Guides" },
@@ -12,14 +12,14 @@ const LINKS = [
 
 export default function ErpSubNav() {
   const path = usePathname();
-  const isActive = (href: string) => (href === "/erp" ? path === "/erp" : path === href || path.startsWith(`${href}/`));
+  const isActive = (href: string) => (href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`));
   return (
     <div className="mv-subnav">
       <div className="mv-wrap">
-        <Link href="/erp" className="mv-subnav__brand">
-          Metavoq ERP
+        <Link href="/" className="mv-subnav__brand">
+          Jewellery Software
         </Link>
-        <nav aria-label="Metavoq ERP">
+        <nav aria-label="Jewellery software">
           <ul>
             {LINKS.map((l) => (
               <li key={l.href}>

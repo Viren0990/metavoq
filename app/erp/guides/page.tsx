@@ -13,9 +13,9 @@ export const metadata = pageMetadata({
 export default function GuidesIndex() {
   return (
     <>
-      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Metavoq ERP", path: "/erp" }, { name: "Guides", path: "/erp/guides" }])} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Guides", path: "/erp/guides" }])} />
       <PageHero
-        crumbs={[{ name: "Home", href: "/" }, { name: "Metavoq ERP", href: "/erp" }, { name: "Guides" }]}
+        crumbs={[{ name: "Home", href: "/" }, { name: "Guides" }]}
         eyebrow="Guides for Jewellers"
         title="Practical answers for running a jewellery business"
         lede="Written from 25+ years in the jewellery trade — karigars, hallmarking, GST, orders and moving from paper to software."
@@ -24,7 +24,7 @@ export default function GuidesIndex() {
         <div className="mv-wrap">
           <div className="mv-grid">
             {guides.map((g) => (
-              <Link key={g.slug} href={`/erp/guides/${g.slug}`} className="mv-card mv-card--hover" style={{ background: "#F5F1E8", display: "flex", flexDirection: "column" }}>
+              <Link key={g.slug} href={`/erp/guides/${g.slug}`} className="mv-card mv-card--hover" style={{ background: "#FDFAF3", display: "flex", flexDirection: "column" }}>
                 <span className="mv-eyebrow" style={{ fontSize: "11px" }}>{g.category} · <span style={{ color: "#665E52" }}>{g.readMinutes} min read</span></span>
                 <h2 className="mv-h3" style={{ marginTop: "18px" }}>{g.title}</h2>
                 <p className="mv-small" style={{ flex: 1 }}>{g.description}</p>

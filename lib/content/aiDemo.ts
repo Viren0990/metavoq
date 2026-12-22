@@ -6,7 +6,7 @@ export const AI_DEMO = [
   },
   {
     label: "Quote a bridal set", q: "Draft a quote for a 22K bridal set, 48 g, 12% making.",
-    a: "Metal value  = 48.000 g × today’s 22K rate\nMaking       = 12% of metal value\nGST          = 3% on metal + making\n\nI’ve pulled today’s rate from your ERP and prepared the quote for the customer — ready to send or convert to an invoice.",
+    a: "Metal value  = 48.000 g × today’s 22K rate\nMaking       = 12% of metal value\nGST          = 3% on metal + making\n\nI’ve pulled today’s rate from Metavoq and prepared the quote for the customer — ready to send or convert to an invoice.",
   },
   {
     label: "Karigar loss this month", q: "Which karigar has the highest loss this month?",

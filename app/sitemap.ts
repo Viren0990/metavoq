@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
   return [
     page("/", 1, "weekly"),
-    page("/erp", 1, "weekly"),
+    page("/platform", 0.8, "monthly"),
     page("/erp/features", 0.9, "weekly"),
     page("/erp/pricing", 0.8),
     ...featurePages.map((p) => page(p.path, 0.8)),

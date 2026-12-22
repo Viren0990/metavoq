@@ -123,12 +123,12 @@ export function ContactSection({
 }
 
 const CROSS = {
-  erp: { href: "/erp", name: "Metavoq ERP", text: "Billing, GST, HUID stock, karigars and B2B orders — the complete jewellery ERP.", cta: "Explore the ERP" },
-  ai: { href: "/ai", name: "Metavoq AI", text: "An AI trained for precious metal and jewellery that answers from your own ERP data.", cta: "Join the waitlist" },
-  design: { href: "/design", name: "Metavoq Design", text: "Jewellery CAD with weight estimates by alloy and purity. Designs flow into your ERP catalogue.", cta: "Join the waitlist" },
+  erp: { href: "/", name: "Jewellery Software", text: "Billing, GST, HUID stock, karigars, B2B orders and a wholesale marketplace — the complete jewellery software.", cta: "Explore the software" },
+  ai: { href: "/ai", name: "Metavoq AI", text: "An AI trained for precious metal and jewellery that answers from your own Metavoq data.", cta: "Join the waitlist" },
+  design: { href: "/design", name: "Metavoq Design", text: "Jewellery CAD with weight estimates by alloy and purity. Designs flow into your Metavoq catalogue.", cta: "Join the waitlist" },
 } as const;
 
-/** "Pair Metavoq ERP with Metavoq AI" — links the products to each other. */
+/** "Pair Metavoq with Metavoq AI" — links the products to each other. */
 export function CrossSell({ current, title }: { current: keyof typeof CROSS; title: string }) {
   const others = (Object.keys(CROSS) as (keyof typeof CROSS)[]).filter((k) => k !== current);
   return (

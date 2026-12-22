@@ -36,7 +36,7 @@ const out = `# dmdgold.com → metavoq.com redirects. Generated from metavoq/doc
 # by scripts/build-redirects.mjs — edit the CSV, not this file.
 #
 # Deploy: copy this file to the dmdgold.com project's public/ folder (public/_redirects)
-# and deploy that site, only once metavoq.com/erp is live. Then run:
+# and deploy that site, only once metavoq.com is live. Then run:
 #   node scripts/check-redirects.mjs
 #
 # Not redirected on purpose (payments stay on dmdgold.com for now):

@@ -1,7 +1,7 @@
 old_url,new_url,notes
-https://www.dmdgold.com/,https://metavoq.com/erp,Homepage → ERP overview
+https://www.dmdgold.com/,https://metavoq.com/,Homepage → ERP overview
 https://www.dmdgold.com/services,https://metavoq.com/erp/features,Features page (was /services)
-https://www.dmdgold.com/software,https://metavoq.com/erp,"Landing page, a duplicate of the old homepage"
+https://www.dmdgold.com/software,https://metavoq.com/,"Landing page, a duplicate of the old homepage"
 https://www.dmdgold.com/pricing,https://metavoq.com/erp/pricing,
 https://www.dmdgold.com/our-story,https://metavoq.com/about,Company page sits at the root
 https://www.dmdgold.com/features/custom-order-management,https://metavoq.com/erp/custom-orders,

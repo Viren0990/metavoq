@@ -55,7 +55,7 @@ export function websiteJsonLd() {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
     name: "METAVOQ",
-    alternateName: ["Metavoq", "Metavoq ERP"],
+    alternateName: ["Metavoq", "Metavoq jewellery software", "Metavoq ERP"],
     url: SITE_URL,
     inLanguage: "en-IN",
     publisher: PUBLISHER,
@@ -71,7 +71,7 @@ export function organizationJsonLd() {
     alternateName: "Metavoq",
     url: SITE_URL,
     logo: abs("/metavoq-logo.png"),
-    description: "Software for the precious metal and jewellery industry, built in Pune: Metavoq ERP, Metavoq Design and Metavoq AI.",
+    description: "Software for the precious metal and jewellery industry, built in Pune: the Metavoq jewellery software, Metavoq Design and Metavoq AI.",
     email: CONTACT.email,
     telephone: CONTACT.phoneSchema,
     address: ADDRESS,
@@ -102,11 +102,12 @@ export function erpSoftwareJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Metavoq ERP",
+    name: "Metavoq",
+    alternateName: ["Metavoq jewellery software", "Metavoq ERP"],
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "Jewellery ERP software",
     operatingSystem: "Web",
-    url: abs("/erp"),
+    url: abs("/"),
     description:
       "Jewellery ERP software for retailers and wholesalers: GST billing and e-invoicing, HUID and stock tracking, karigar gold tracking, custom orders, CRM and a B2B wholesale order app.",
     featureList: [
@@ -124,7 +125,7 @@ export function erpSoftwareJsonLd() {
     audience: { "@type": "BusinessAudience", audienceType: "Jewellery retailers, wholesalers and manufacturers in India" },
     offers: PRICING_PLANS.map((p) => ({
       "@type": "Offer",
-      name: `Metavoq ERP ${p.name}`,
+      name: `Metavoq ${p.name}`,
       description: p.tagline,
       price: p.priceNumber,
       priceCurrency: "INR",
@@ -153,7 +154,7 @@ export function aiSoftwareJsonLd() {
     operatingSystem: "Web",
     url: abs("/ai"),
     description:
-      "Coming soon. An AI trained specifically for precious metal and jewellery, connected to Metavoq ERP: purity and hallmark knowledge, quotes with making charges and GST, karigar loss analysis and answers from your own data.",
+      "Coming soon. An AI trained specifically for precious metal and jewellery, connected to Metavoq: purity and hallmark knowledge, quotes with making charges and GST, karigar loss analysis and answers from your own data.",
     publisher: PUBLISHER,
   };
 }

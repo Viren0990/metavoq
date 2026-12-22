@@ -16,9 +16,9 @@ const ABOUT = [
   "METAVOQ makes software for the precious metal and jewellery industry in India. It is based in Wagholi, Pune.",
   `It was founded by ${FOUNDER.name}, who spent 25+ years in the Indian jewellery trade before building the software he wished he had as a jeweller.`,
   "Products:",
-  "- Metavoq ERP (available now): jewellery ERP and billing software for retail showrooms, wholesalers and manufacturers.",
+  "- Metavoq (available now): jewellery ERP and billing software for retail showrooms, wholesalers and manufacturers.",
   "- Metavoq Design (coming soon): jewellery CAD software with metal-weight estimates by alloy and purity.",
-  "- Metavoq AI (coming soon): an AI assistant trained for the jewellery trade, connected to Metavoq ERP data.",
+  "- Metavoq AI (coming soon): an AI assistant trained for the jewellery trade, connected to Metavoq data.",
   `Key facts: ${TRUST_STATS.map((s) => `${s.number} ${s.label.toLowerCase()}`).join("; ")}.`,
 ].join("\n");
 
@@ -36,14 +36,14 @@ const CONTACT_TEXT = [
 export function llmsTxt() {
   return `# METAVOQ — Jewellery software for India
 
-> METAVOQ builds software for jewellers. Metavoq ERP is jewellery ERP and billing software for Indian jewellery retailers, wholesalers and manufacturers: GST billing and e-invoicing, HUID hallmark and barcode stock tracking, karigar gold tracking, custom orders, CRM and a B2B wholesale order app. Plans start at ₹6,000 per year. Metavoq Design (jewellery CAD) and Metavoq AI are coming soon.
+> METAVOQ builds software for jewellers. Metavoq is jewellery ERP and billing software for Indian jewellery retailers, wholesalers and manufacturers: GST billing and e-invoicing, HUID hallmark and barcode stock tracking, karigar gold tracking, custom orders, CRM and a B2B wholesale order app. Plans start at ₹6,000 per year. Metavoq Design (jewellery CAD) and Metavoq AI are coming soon.
 
 ${ABOUT}
 
-## Metavoq ERP
+## Metavoq
 
-- [Metavoq ERP overview](${url("/erp")}): what the jewellery ERP does, for retailers and wholesalers.
-- [All features](${url("/erp/features")}): every module of Metavoq ERP.
+- [Metavoq overview](${url("/")}): what the jewellery ERP does, for retailers and wholesalers.
+- [All features](${url("/erp/features")}): every module of Metavoq.
 - [Pricing](${url("/erp/pricing")}): Retailer Edition ₹6,000/year, Wholesaler Edition ₹12,000/year.
 ${featurePages.map((p) => `- [${p.navLabel}](${url(p.path)}): ${p.description}`).join("\n")}
 
@@ -129,15 +129,15 @@ ${ABOUT}
 
 ${CONTACT_TEXT}
 
-## Metavoq ERP pricing
+## Metavoq pricing
 
 ${PRICING}
 
-## Metavoq ERP — frequently asked questions
+## Metavoq — frequently asked questions
 
 ${faqText(erpFaqs)}
 
-## Metavoq ERP features
+## Metavoq features
 
 ${features}
 

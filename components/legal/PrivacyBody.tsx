@@ -20,7 +20,7 @@ export default function PrivacyBody() {
               <a href="https://metavoq.com">
                 metavoq.com
               </a>{' '}
-              or use the Metavoq ERP. Please read this policy carefully. By
+              or use the Metavoq software. Please read this policy carefully. By
               using our website or software, you consent to the practices
               described herein.
             </p>
@@ -31,7 +31,7 @@ export default function PrivacyBody() {
             <ul>
               <li>All visitors to metavoq.com</li>
               <li>
-                Registered users and subscribers of the Metavoq ERP
+                Registered users and subscribers of the Metavoq software
               </li>
               <li>
                 Customers, partners, jewelers, wholesalers, manufacturers, and
@@ -115,7 +115,7 @@ export default function PrivacyBody() {
             </p>
             <ul>
               <li>
-                To provide, operate, and improve the Metavoq ERP and
+                To provide, operate, and improve the Metavoq software and
                 website services
               </li>
               <li>

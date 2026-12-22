@@ -15,7 +15,7 @@ const features = [
   { n: "D.01", title: "Parametric ring sizing and shanks", text: "Model rings, settings and collections in your sizes — change the size, the design follows." },
   { n: "D.02", title: "Stone and setting libraries", text: "Purpose-built libraries for stones and settings, made for jewellery rather than adapted to it." },
   { n: "D.03", title: "Weight estimates by metal and purity", text: "Know the metal weight in your chosen alloy before a single gram is cast." },
-  { n: "D.04", title: "Designs that flow into your ERP catalogue", text: "Catalogue-ready designs move straight into Metavoq ERP, ready to stock, order and sell." },
+  { n: "D.04", title: "Designs that flow into your catalogue", text: "Catalogue-ready designs move straight into Metavoq, ready to stock, order and sell." },
 ];
 
 export default function DesignPage() {
@@ -46,11 +46,11 @@ export default function DesignPage() {
               </g>
               <g fill="none" strokeWidth="1" style={{ stroke: "var(--mv-gold)" }}>
                 <path d="M196 196 L190 150 M244 196 L250 150 M206 198 L204 156 M234 198 L236 156" />
-                <polygon points="176,150 264,150 252,132 188,132" fill="rgba(212,175,106,.08)" />
+                <polygon points="176,150 264,150 252,132 188,132" fill="rgba(230, 194, 115,.08)" />
                 <path d="M176 150 L220 196 L264 150 M188 132 L200 150 L212 132 L220 150 L228 132 L240 150 L252 132" strokeWidth=".7" />
-                <polygon points="188,132 252,132 236,120 204,120" fill="rgba(212,175,106,.16)" />
+                <polygon points="188,132 252,132 236,120 204,120" fill="rgba(230, 194, 115,.16)" />
               </g>
-              <g stroke="rgba(22,19,15,.4)" strokeWidth=".6" fill="#665E52" fontSize="8" letterSpacing="1.5" style={{ fontFamily: "var(--font-inter-tight), sans-serif" }}>
+              <g stroke="rgba(28, 24, 19,.4)" strokeWidth=".6" fill="#665E52" fontSize="8" letterSpacing="1.5" style={{ fontFamily: "var(--font-inter-tight), sans-serif" }}>
                 <path d="M70 352 L370 352 M70 346 L70 358 M370 346 L370 358" fill="none" />
                 <text x="220" y="370" textAnchor="middle" stroke="none">Ø 17.30 mm · SIZE 14 IN</text>
                 <path d="M290 120 L330 120 M290 196 L330 196 M318 120 L318 196" fill="none" />
@@ -83,12 +83,12 @@ export default function DesignPage() {
           />
           <div>
             <WaitlistForm id="wait-footer" />
-            <p className="mv-small mv-mt-s">Already running a shop? <Link className="mv-inline-link" href="/erp">Metavoq ERP</Link> is live today.</p>
+            <p className="mv-small mv-mt-s">Already running a shop? <Link className="mv-inline-link" href="/">Metavoq jewellery software</Link> is live today.</p>
           </div>
         </div>
       </section>
 
-      <CrossSell current="design" title="Designs that flow into Metavoq ERP" />
+      <CrossSell current="design" title="Designs that flow into Metavoq" />
     </>
   );
 }

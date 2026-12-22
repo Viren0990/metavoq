@@ -21,7 +21,6 @@ export default function FeaturePageView({ page, h1, children }: { page: FeatureP
           faqJsonLd(page.faqs),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
-            { name: "Metavoq ERP", path: "/erp" },
             { name: "Features", path: "/erp/features" },
             { name: page.navLabel, path: page.path },
           ]),
@@ -29,8 +28,8 @@ export default function FeaturePageView({ page, h1, children }: { page: FeatureP
       />
 
       <PageHero
-        crumbs={[{ name: "Home", href: "/" }, { name: "Metavoq ERP", href: "/erp" }, { name: "Features", href: "/erp/features" }, { name: page.navLabel }]}
-        eyebrow={<>{page.eyebrow} · Metavoq ERP</>}
+        crumbs={[{ name: "Home", href: "/" }, { name: "Features", href: "/erp/features" }, { name: page.navLabel }]}
+        eyebrow={<>{page.eyebrow} · Metavoq</>}
         title={h1 ?? page.h1}
         lede={page.intro}
       >
@@ -85,7 +84,7 @@ export default function FeaturePageView({ page, h1, children }: { page: FeatureP
             <SectionHead eyebrow="04 — Works with" title="Related features" />
             <div className="mv-grid mv-mt-l">
               {related.map((r) => (
-                <Link key={r.slug} href={r.path} className="mv-card mv-card--hover" style={{ background: "#F5F1E8" }}>
+                <Link key={r.slug} href={r.path} className="mv-card mv-card--hover" style={{ background: "#FDFAF3" }}>
                   <div className="mv-h4">{r.navLabel}</div>
                   <div className="mv-small" style={{ marginTop: "8px" }}>{r.eyebrow} <span aria-hidden="true">→</span></div>
                 </Link>
@@ -113,7 +112,7 @@ export default function FeaturePageView({ page, h1, children }: { page: FeatureP
       )}
 
       <ContactSection />
-      <CrossSell current="erp" title="Pair Metavoq ERP with Metavoq AI" />
+      <CrossSell current="erp" title="Pair Metavoq with Metavoq AI" />
     </>
   );
 }

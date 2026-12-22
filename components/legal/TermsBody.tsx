@@ -14,7 +14,7 @@ export default function TermsBody() {
             {/* Intro */}
             <p>
               These Terms and Conditions (&quot;Terms&quot;) govern the purchase,
-              licensing, access, and use of the Metavoq ERP and associated
+              licensing, access, and use of the Metavoq software and associated
               services offered by DMD GOLD PROSPERITY PVT LTD (&quot;Company&quot;,
               &quot;We&quot;, &quot;Us&quot;) through its website{' '}
               <a href="https://metavoq.com">
@@ -35,7 +35,7 @@ export default function TermsBody() {
               <li>
                 <strong>1.1</strong> By completing a
                 purchase, signing an order form, or activating a license key for
-                the Metavoq ERP, the Customer unconditionally accepts these
+                the Metavoq software, the Customer unconditionally accepts these
                 Terms and Conditions in full.
               </li>
               <li>
@@ -55,7 +55,7 @@ export default function TermsBody() {
             <SectionHeading number="2" title="Products & Services" />
             <p>
               <strong>2.1</strong> The Company offers
-              the Metavoq ERP — a comprehensive business management
+              the Metavoq software — a comprehensive business management
               application for the jewelry industry — available on B2B and B2C
               platforms via{' '}
               <a href="https://metavoq.com">
@@ -121,7 +121,7 @@ export default function TermsBody() {
               The Company&apos;s process is simple and transparent: the full
               product demonstration is provided first, before any payment or
               commitment is requested. The prospective Customer is shown the
-              complete Metavoq ERP online — all features, modules, billing
+              complete Metavoq software online — all features, modules, billing
               flows, inventory management, reports, and printer integration — via
               screen sharing, video call, or remote access tools. Only after the
               Customer has seen everything and is fully satisfied do they decide
@@ -232,7 +232,7 @@ export default function TermsBody() {
             <ul>
               <li>
                 <strong>5.1</strong> The Company
-                provides installation and setup of the Metavoq ERP on the
+                provides installation and setup of the Metavoq software on the
                 Customer&apos;s designated system(s) as agreed.
               </li>
               <li>
@@ -406,7 +406,7 @@ export default function TermsBody() {
               </h4>
               <p>
                 We show you everything first — a complete, free, no-obligation
-                online demo of the Metavoq ERP. We answer every question and
+                online demo of the Metavoq software. We answer every question and
                 provide full assistance before asking for any payment. You decide
                 to buy only after you are fully satisfied and informed. Once you
                 make that decision and complete payment, we dispatch the printer to

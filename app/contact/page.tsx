@@ -6,7 +6,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Book a Free Jewellery Software Demo",
   description:
-    "Book a free demo of Metavoq ERP jewellery software on your own stock, karigars and counters. Call +91 93711 23699, WhatsApp us or email info@metavoq.com.",
+    "Book a free demo of Metavoq jewellery software on your own stock, karigars and counters. Call +91 93711 23699, WhatsApp us or email info@metavoq.com.",
   path: "/contact",
 });
 
