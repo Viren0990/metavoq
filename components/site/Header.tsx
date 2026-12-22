@@ -9,7 +9,8 @@ import Logo from "./Logo";
 const LINKS = [
   { href: "/", label: "Software" },
   { href: "/erp/pricing", label: "Pricing" },
-  { href: "/platform", label: "Platform" },
+  // Hidden for now; the /platform page still exists. Uncomment to show it in the menu again.
+  // { href: "/platform", label: "Platform" },
   { href: "/design", label: "Design", soon: true },
   { href: "/ai", label: "AI", soon: true },
 ];
