@@ -9,6 +9,8 @@
 @import "tailwindcss/utilities.css" source(none);
 @source "./";
 @source "../../app/erp";
+@source "../../app/page.tsx";
+@source "../../app/about";
 @source "../metavoq-home/HomeHero.tsx";
 
 @theme inline {
