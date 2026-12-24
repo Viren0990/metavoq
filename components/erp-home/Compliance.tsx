@@ -18,17 +18,14 @@ export default function Compliance() {
         {/* LEFT: TEXT CONTENT */}
         <div className="flex-1 space-y-6 z-10 w-full">
           <div>
-            <p className="text-[#D6B373] text-xs font-bold tracking-[0.3em] uppercase mb-3">
-              Uncompromising Security
-            </p>
             <h2 className="text-3xl md:text-4xl font-serif text-white leading-tight">
-              Compliance is <br />
-              <span className="text-[#D6B373]">Always On</span>
+              GST, e-invoice and PAN checks, <br className="hidden md:block" />
+              built in
             </h2>
           </div>
           
           <p className="text-[#B5AC9C] text-base leading-relaxed max-w-lg">
-            Navigate the complexities of the jewelry trade with confidence. 
+            Navigate the complexities of the jewellery trade with confidence. 
             Metavoq automates your statutory requirements, ensuring you remain 
             compliant without lifting a finger.
           </p>

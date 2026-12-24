@@ -17,8 +17,7 @@ export default function ContactPage() {
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])} />
       <ContactSection
         headingLevel="h1"
-        eyebrow="Contact · Book a demo"
-        title={<>Bring your business <span className="mv-gold">into the light.</span></>}
+        title="Book a free demo of Metavoq"
         lede="See Metavoq on your own stock, your own karigars and your own counters."
       />
       <section className="mv-section mv-section--alt">

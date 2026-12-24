@@ -25,13 +25,24 @@ const ERP_NARROW: Stage = {
   ],
 };
 
-const LAYOUTS = { erp: [ERP_WIDE, ERP_NARROW] } as const;
+// Phones: a miniature of the wide fan, all four screens packed closer together.
+const ERP_PHONE: Stage = {
+  w: 520, h: 340,
+  cards: [
+    { View: InventoryVisual, x: 92, y: 44, rot: -9, scale: 0.42, z: 1 },
+    { View: BillingDeskVisual, x: 210, y: 0, rot: -3, scale: 0.5, z: 3 },
+    { View: KarigarVisual, x: 330, y: 12, rot: 4, scale: 0.47, z: 2 },
+    { View: B2BEcommerceStoreVisual, x: 432, y: 48, rot: 9, scale: 0.42, z: 1 },
+  ],
+};
+
+const LAYOUTS = { erp: [ERP_WIDE, ERP_NARROW, ERP_PHONE] } as const;
 
 /** A hand of ERP screens fanned out under the /erp headline. Decorative: hidden from assistive tech. */
 export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout?: keyof typeof LAYOUTS; fade?: string }) {
-  const [WIDE, NARROW] = LAYOUTS[layout];
+  const [WIDE, NARROW, PHONE] = LAYOUTS[layout];
   const ref = useRef<HTMLDivElement>(null);
-  const [fit, setFit] = useState<{ scale: number; wide: boolean } | null>(null);
+  const [fit, setFit] = useState<{ scale: number; mode: 'wide' | 'narrow' | 'phone' } | null>(null);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -39,20 +50,25 @@ export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout
     if (!el) return;
     const ro = new ResizeObserver(([entry]) => {
       const { width, height } = entry.contentRect;
+      if (width < 520) {
+        // On phones the width sets the size; the box grows to fit instead of shrinking the screens.
+        setFit({ mode: 'phone', scale: Math.min(1.1, width / PHONE.w) });
+        return;
+      }
       const wide = width >= 700;
       const stage = wide ? WIDE : NARROW;
       // The bottom edge of the cards may run a little under the fade.
-      setFit({ wide, scale: Math.min(1.15, width / stage.w, Math.max(height, 220) / (stage.h * 0.87)) });
+      setFit({ mode: wide ? 'wide' : 'narrow', scale: Math.min(1.15, width / stage.w, Math.max(height, 220) / (stage.h * 0.87)) });
     });
     ro.observe(el);
     // Fan the cards out once the first layout is in place.
     const t = setTimeout(() => setOpen(true), 120);
     return () => { ro.disconnect(); clearTimeout(t); };
-  }, [WIDE, NARROW]);
+  }, [WIDE, NARROW, PHONE]);
 
-  const stage = fit?.wide === false ? NARROW : WIDE;
+  const stage = fit?.mode === 'phone' ? PHONE : fit?.mode === 'narrow' ? NARROW : WIDE;
   return (
-    <div ref={ref} aria-hidden="true" className="relative w-full flex-1 min-h-[240px] md:min-h-[270px] overflow-hidden">
+    <div ref={ref} aria-hidden="true" className="relative w-full flex-1 min-h-[240px] md:min-h-[270px] overflow-hidden" style={fit?.mode === 'phone' ? { minHeight: Math.round(PHONE.h * fit.scale * 0.92) } : undefined}>
       {fit && (
         <div
           className="absolute left-1/2 top-0"

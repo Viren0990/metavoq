@@ -2,6 +2,7 @@
 
 import React from 'react';
 import ContactForm from './ContactForm';
+import { CONTACT } from '@/lib/site';
 
 export default function Contact() {
   return (
@@ -11,15 +12,17 @@ export default function Contact() {
         {/* LEFT SIDE */}
         <div className="flex-1 space-y-8">
            <div>
-            <p className="text-[#80601F] text-xs font-bold tracking-[0.3em] uppercase mb-4">
-              Get Started
-            </p>
             <h2 className="text-4xl md:text-5xl font-serif text-[#1C1813] leading-tight">
-              Ready to <span className="text-[#80601F]">Transform</span> Your Jewelry Business?
+              Book a free demo
             </h2>
           </div>
           <p className="text-[#665E52] leading-relaxed">
-            Book a personalized demo with our experts.
+            Leave your details and our team will call you to set up a demo.
+          </p>
+          <p className="text-[#665E52] leading-relaxed">
+            Or call <a className="text-[#80601F] underline underline-offset-4" href={CONTACT.phoneHref}>{CONTACT.phoneDisplay}</a>, write to{' '}
+            <a className="text-[#80601F] underline underline-offset-4" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>, or{' '}
+            <a className="text-[#80601F] underline underline-offset-4" href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer">chat on WhatsApp</a>.
           </p>
         </div>
 

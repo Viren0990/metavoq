@@ -3,7 +3,7 @@
 import React, { useRef, useState, useCallback, useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Store, Briefcase } from 'lucide-react';
+import { Store, Briefcase, ChevronDown } from 'lucide-react';
 import { InventoryVisual, BillingDeskVisual, B2BEcommerceStoreVisual, KarigarVisual } from './ErpVisuals';
 
 if (typeof window !== "undefined") {
@@ -24,7 +24,7 @@ function ScaledVisual({ children }: { children: React.ReactNode }) {
     return () => ro.disconnect();
   }, []);
   return (
-    <div ref={ref} aria-hidden="true" className="md:hidden mt-8 w-full" style={{ height: 600 * scale }}>
+    <div ref={ref} aria-hidden="true" className="md:hidden mt-6 w-full" style={{ height: 600 * scale }}>
       <div className="w-[560px] h-[600px] origin-top-left" style={{ transform: `scale(${scale})` }}>
         {children}
       </div>
@@ -980,6 +980,16 @@ export default function ServicesScroll() {
   const containerRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const [activeEdition, setActiveEdition] = useState<Edition>('retailers');
+  // Phones: which module is expanded in the list (-1 = none).
+  const [openIndex, setOpenIndex] = useState(0);
+  const toggleModule = useCallback((index: number, row: HTMLElement) => {
+    setOpenIndex((cur) => (cur === index ? -1 : index));
+    // Keep the tapped row in view once the previous one collapses.
+    requestAnimationFrame(() => {
+      const top = row.getBoundingClientRect().top;
+      if (top < 80) window.scrollTo({ top: window.scrollY + top - 130, behavior: 'smooth' });
+    });
+  }, []);
   const scrollTriggersRef = useRef<ScrollTrigger[]>([]);
 
   const features = activeEdition === 'retailers' ? retailerFeatures : wholesalerFeatures;
@@ -1031,6 +1041,7 @@ export default function ServicesScroll() {
   const handleEditionChange = useCallback((edition: Edition) => {
     setActiveEdition(edition);
     setActiveIndex(0);
+    setOpenIndex(0);
     // Scroll to top of the services section
     if (containerRef.current) {
       const rect = containerRef.current.getBoundingClientRect();
@@ -1040,11 +1051,11 @@ export default function ServicesScroll() {
   }, []);
 
   return (
-    <div ref={containerRef} id={activeEdition} className="scroll-mt-24 relative w-full bg-[#FDFAF3] py-24">
+    <div ref={containerRef} id={activeEdition} className="scroll-mt-24 relative w-full bg-[#FDFAF3] py-10 md:py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
 
         {/* ── EDITION TOGGLE ── */}
-        <div className="flex justify-center mb-16">
+        <div className="flex justify-center mb-8 md:mb-16">
           <div className="relative inline-flex items-center bg-white/90 backdrop-blur-md border border-[#D6B373]/20 rounded-2xl p-1.5 shadow-lg shadow-black/5">
             {/* Sliding pill indicator */}
             <div
@@ -1079,10 +1090,40 @@ export default function ServicesScroll() {
           </div>
         </div>
 
-        {/* ── SCROLLING CONTENT ── */}
-        <div className="flex flex-col md:flex-row gap-12">
+        {/* ── PHONES: a tap-to-open list, one module at a time ── */}
+        <ol className="md:hidden border-t border-[#1C1813]/10">
+          {features.map((feature, index) => {
+            const open = openIndex === index;
+            return (
+              <li key={feature.id} className="border-b border-[#1C1813]/10">
+                <button
+                  type="button"
+                  aria-expanded={open}
+                  onClick={(e) => toggleModule(index, e.currentTarget)}
+                  className="w-full flex items-center gap-4 py-5 text-left"
+                >
+                  <span className="text-[#80601F] text-sm tabular-nums w-6 shrink-0">{String(index + 1).padStart(2, '0')}</span>
+                  <span className="flex-1 min-w-0">
+                    <span className="block text-xl font-serif text-[#1C1813] leading-snug">{feature.title}</span>
+                    <span className="block text-sm text-[#6E665A] mt-0.5">{feature.subtitle}</span>
+                  </span>
+                  <ChevronDown className={`w-5 h-5 text-[#80601F] shrink-0 transition-transform duration-300 ${open ? 'rotate-180' : ''}`} />
+                </button>
+                {open && (
+                  <div className="pb-8 pl-10">
+                    <p className="text-[#4A443B] text-base leading-relaxed">{feature.description}</p>
+                    <ScaledVisual>{feature.visual}</ScaledVisual>
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+
+        {/* ── SCROLLING CONTENT (larger screens) ── */}
+        <div className="hidden md:flex flex-row gap-12">
           {/* LEFT COLUMN: SCROLLING TEXT */}
-          <div className="w-full md:w-1/2 py-[10vh]">
+          <div className="w-1/2 py-[10vh]">
             {features.map((feature, index) => (
               <div key={feature.id} className="service-step py-10 md:py-0 md:min-h-[80vh] flex flex-col justify-center">
                 <div className={`transition-all duration-500 ${activeIndex === index ? 'opacity-100 translate-x-0' : 'md:opacity-30 md:-translate-x-4'}`}>

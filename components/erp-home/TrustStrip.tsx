@@ -2,7 +2,7 @@ import { TRUST_STATS } from '@/lib/site';
 
 export default function TrustStrip() {
   return (
-    <section aria-label="Metavoq in numbers" className="relative z-30 w-full bg-[#F6F0E3] border-y border-[#D6B373]/20 py-8 px-6 md:px-12">
+    <section aria-label="Metavoq in numbers" className="hidden md:block relative z-30 w-full bg-[#F6F0E3] border-y border-[#D6B373]/20 py-8 px-6 md:px-12">
       <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
         {TRUST_STATS.map((stat) => (
           <div key={stat.label}>

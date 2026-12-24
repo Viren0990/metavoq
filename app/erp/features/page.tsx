@@ -33,9 +33,10 @@ export default function ErpFeaturesPage() {
           <p className="erp-rise text-[#665E52] max-w-2xl mx-auto text-lg leading-relaxed" style={{ animationDelay: "200ms" }}>
             Explore the full suite of jewellery software modules designed to streamline every aspect of your business — from inventory and billing to karigar management and B2B wholesale.
           </p>
-          <nav aria-label="Feature guides" className="erp-rise mt-10 flex flex-wrap justify-center gap-3" style={{ animationDelay: "300ms" }}>
+          {/* Phones: one row to swipe. Larger screens: wrapped. */}
+          <nav aria-label="Feature guides" className="erp-rise mt-10 flex md:flex-wrap md:justify-center gap-2 md:gap-3 overflow-x-auto md:overflow-visible -mx-6 px-6 md:mx-0 md:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" style={{ animationDelay: "300ms" }}>
             {featurePages.map((p) => (
-              <Link key={p.slug} href={p.path} className="px-4 py-2.5 rounded-full border border-[#D6B373]/40 bg-[#FDFAF3] text-xs font-bold tracking-wide text-[#1C1813] hover:border-[#80601F] hover:text-[#80601F] transition-colors">
+              <Link key={p.slug} href={p.path} className="shrink-0 whitespace-nowrap px-4 py-2.5 rounded-full border border-[#D6B373]/40 bg-[#FDFAF3] text-xs font-bold tracking-wide text-[#1C1813] hover:border-[#80601F] hover:text-[#80601F] transition-colors">
                 {p.navLabel}
               </Link>
             ))}

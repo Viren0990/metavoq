@@ -60,16 +60,11 @@ export default function FAQ() {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 space-y-4"
         >
-          <p className="text-[#80601F] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
-            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-            <span>Frequently Asked Questions</span>
-            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-          </p>
           <h2 className="text-3xl md:text-4xl font-serif text-[#1C1813]">
-            Everything About <span className="text-[#80601F]">Metavoq</span> Jewellery Software
+            Questions about Metavoq
           </h2>
           <p className="text-[#665E52] max-w-xl mx-auto text-base leading-relaxed">
-            Have questions about Metavoq jewellery software? Find your answers below.
+            GST, karigars, custom orders, HUID and more.
           </p>
         </motion.div>
 

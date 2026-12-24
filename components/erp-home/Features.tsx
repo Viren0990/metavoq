@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { 
   ScanBarcode, 
@@ -205,7 +205,8 @@ const BentoCard = ({
     viewport={{ once: true }}
     transition={{ duration: 0.7, delay: delay * 0.1, ease: "easeOut" }}
     className={`
-      group relative overflow-hidden rounded-3xl p-8 flex flex-col md:flex-row
+      group relative overflow-hidden rounded-3xl p-6 md:p-8 flex flex-col md:flex-row
+      w-[84%] shrink-0 snap-center md:w-auto
       bg-[#F6F0E3] border border-[#D6B373]/20 
       hover:shadow-2xl hover:shadow-[#D6B373]/15 hover:-translate-y-1 
       transition-all duration-500 ease-out h-full
@@ -215,9 +216,9 @@ const BentoCard = ({
     {/* Hover Gradient Background */}
     <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-[#D6B373]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
 
-    <div className="relative z-10 flex flex-col md:w-3/5 justify-between pr-4 h-full md:items-start items-center text-center md:text-left">
+    <div className="relative z-10 flex flex-col md:w-3/5 justify-between md:pr-4 h-full items-start text-left">
       <div>
-        <div className="flex items-center space-x-2 mb-3 justify-center md:justify-start">
+        <div className="flex items-center space-x-2 mb-3 justify-start">
           <div className="p-2 bg-[#FDFAF3] rounded-lg shadow-sm border border-[#D6B373]/10">
             <Icon className="w-5 h-5 text-[#80601F]" />
           </div>
@@ -239,7 +240,7 @@ const BentoCard = ({
       </Link>
     </div>
     
-    <div className="w-full md:w-2/5 mt-8 md:mt-0 relative z-0 min-h-[160px] flex items-center justify-center">
+    <div className="w-full md:w-2/5 mt-6 md:mt-0 relative z-0 min-h-[140px] md:min-h-[160px] flex items-center justify-center">
        {/* Background glow behind visual */}
        <div className="absolute inset-0 bg-gradient-to-t from-[#D6B373]/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-95 group-hover:scale-100"></div>
        {visual}
@@ -247,7 +248,43 @@ const BentoCard = ({
   </motion.div>
 );
 
+/** On phones, step the feature row along by itself; a touch pauses it for a while. */
+function useAutoAdvance(ref: React.RefObject<HTMLDivElement | null>) {
+  useEffect(() => {
+    const row = ref.current;
+    if (!row) return;
+    const phone = window.matchMedia('(max-width: 767px)');
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let pausedUntil = 0;
+    let visible = false;
+    const pause = () => { pausedUntil = Date.now() + 8000; };
+    const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0.4 });
+    io.observe(row);
+    row.addEventListener('pointerdown', pause, { passive: true });
+    row.addEventListener('touchstart', pause, { passive: true });
+    row.addEventListener('wheel', pause, { passive: true });
+    const timer = window.setInterval(() => {
+      if (!phone.matches || still.matches || !visible || Date.now() < pausedUntil) return;
+      // Centre the next card (the row snaps to card centres); after the last, go back to the first.
+      const cards = Array.from(row.children) as HTMLElement[];
+      const centre = row.scrollLeft + row.clientWidth / 2;
+      const next = cards.find((c) => c.offsetLeft + c.offsetWidth / 2 > centre + 10);
+      const left = next ? next.offsetLeft - (row.clientWidth - next.offsetWidth) / 2 : 0;
+      row.scrollTo({ left, behavior: 'smooth' });
+    }, 3200);
+    return () => {
+      window.clearInterval(timer);
+      io.disconnect();
+      row.removeEventListener('pointerdown', pause);
+      row.removeEventListener('touchstart', pause);
+      row.removeEventListener('wheel', pause);
+    };
+  }, [ref]);
+}
+
 export default function Features() {
+  const rowRef = useRef<HTMLDivElement>(null);
+  useAutoAdvance(rowRef);
   const featuresData = [
     {
       subtitle: "B2B eCommerce",
@@ -320,11 +357,6 @@ export default function Features() {
           transition={{ duration: 0.8 }}
           className="text-center mb-20 space-y-4"
         >
-          <p className="text-[#80601F] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
-            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-            <span>Powerful Features</span>
-            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-          </p>
           <h2 className="text-4xl md:text-5xl font-serif text-[#1C1813]">
             Everything Your Jewellery Business Needs
           </h2>
@@ -339,21 +371,18 @@ export default function Features() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-10 w-full bg-gradient-to-br from-[#F6F0E3] to-white rounded-[2rem] border border-[#D6B373]/20 p-8 md:p-12 shadow-sm relative overflow-hidden"
+          className="mb-10 w-full md:bg-gradient-to-br md:from-[#F6F0E3] md:to-white md:rounded-[2rem] md:border md:border-[#D6B373]/20 md:p-12 md:shadow-sm relative overflow-hidden"
         >
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#D6B373]/5 rounded-full blur-[80px]"></div>
           
           <div className="flex flex-col lg:flex-row gap-10 items-center">
             {/* Left side text */}
-            <div className="flex-1 text-center lg:text-left">
-              <span className="inline-block px-4 py-1.5 bg-[#D6B373]/10 text-[#80601F] text-xs font-bold tracking-widest uppercase rounded-full border border-[#D6B373]/20 mb-4">
-                Two Tailored Plans
-              </span>
+            <div className="flex-1 text-left">
               <h3 className="text-3xl md:text-4xl font-serif text-[#1C1813] mb-4">
-                Built for <span className="text-[#80601F]">Retailers</span> &amp; <span className="text-[#80601F]">Wholesalers</span>
+                Built for Retailers &amp; Wholesalers
               </h3>
               <p className="text-[#665E52] leading-relaxed mb-6">
-                Whether you run a fast-paced retail showroom or manage a high-volume B2B manufacturing business, we have a specialized edition designed exactly for your workflow. Explore the glimpse of shared features below, or dive into the complete plans.
+                Whether you run a fast-paced retail showroom or manage a high-volume B2B manufacturing business, we have a specialized edition designed exactly for your workflow.<span className="hidden md:inline"> Explore the glimpse of shared features below, or dive into the complete plans.</span>
               </p>
               <Link href="/erp/pricing" className="inline-flex items-center gap-2 border border-[#D6B373] text-[#80601F] px-6 py-3 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-[#D6B373] hover:text-white transition-all duration-300">
                 Compare Both Editions
@@ -362,11 +391,11 @@ export default function Features() {
             </div>
             
             {/* Right side cards */}
-            <div className="flex-1 w-full grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="flex-1 w-full grid grid-cols-2 gap-3 sm:gap-4">
               {/* Retailer Card */}
-              <Link href="/erp/features#retailers" className="group bg-[#FDFAF3] rounded-2xl border border-gray-200 p-6 shadow-sm hover:border-[#D6B373]/40 hover:shadow-md transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-[#D6B373]/10 flex items-center justify-center">
+              <Link href="/erp/features#retailers" className="group bg-[#FDFAF3] rounded-2xl border border-gray-200 p-4 sm:p-6 shadow-sm hover:border-[#D6B373]/40 hover:shadow-md transition-all">
+                <div className="flex items-center gap-3 mb-3 sm:mb-4">
+                  <div className="hidden sm:flex w-10 h-10 rounded-xl bg-[#D6B373]/10 items-center justify-center">
                     <Store className="w-5 h-5 text-[#80601F]" />
                   </div>
                   <div>
@@ -374,7 +403,7 @@ export default function Features() {
                     <div className="text-[10px] text-[#6E665A] font-medium uppercase tracking-wider">For Showrooms</div>
                   </div>
                 </div>
-                <ul className="space-y-2 text-xs text-[#665E52] mb-4">
+                <ul className="space-y-2 text-xs text-[#665E52] sm:mb-4">
                   <li className="flex items-center gap-2"><div className="w-1 h-1 rounded-full bg-[#D6B373]"></div> CRM & Customer Tracking</li>
                   <li className="flex items-center gap-2"><div className="w-1 h-1 rounded-full bg-[#D6B373]"></div> URD Purchases & Exchanges</li>
                   <li className="flex items-center gap-2"><div className="w-1 h-1 rounded-full bg-[#D6B373]"></div> Smart Billing & POS</li>
@@ -385,9 +414,9 @@ export default function Features() {
               </Link>
 
               {/* Wholesaler Card */}
-              <Link href="/erp/features#wholesalers" className="group bg-[#FDFAF3] rounded-2xl border border-gray-200 p-6 shadow-sm hover:border-[#D6B373]/40 hover:shadow-md transition-all">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-[#D6B373]/10 flex items-center justify-center">
+              <Link href="/erp/features#wholesalers" className="group bg-[#FDFAF3] rounded-2xl border border-gray-200 p-4 sm:p-6 shadow-sm hover:border-[#D6B373]/40 hover:shadow-md transition-all">
+                <div className="flex items-center gap-3 mb-3 sm:mb-4">
+                  <div className="hidden sm:flex w-10 h-10 rounded-xl bg-[#D6B373]/10 items-center justify-center">
                     <Briefcase className="w-5 h-5 text-[#80601F]" />
                   </div>
                   <div>
@@ -395,7 +424,7 @@ export default function Features() {
                     <div className="text-[10px] text-[#6E665A] font-medium uppercase tracking-wider">For B2B Mfg.</div>
                   </div>
                 </div>
-                <ul className="space-y-2 text-xs text-[#665E52] mb-4">
+                <ul className="space-y-2 text-xs text-[#665E52] sm:mb-4">
                   <li className="flex items-center gap-2"><div className="w-1 h-1 rounded-full bg-[#D6B373]"></div> B2B Digital Storefront</li>
                   <li className="flex items-center gap-2"><div className="w-1 h-1 rounded-full bg-[#D6B373]"></div> Bulk Management</li>
                   <li className="flex items-center gap-2"><div className="w-1 h-1 rounded-full bg-[#D6B373]"></div> Role-Based Access</li>
@@ -423,7 +452,8 @@ export default function Features() {
         </motion.div>
 
         {/* BENTO GRID LAYOUT */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(280px,auto)]">
+        {/* Phones: one row to swipe through. Larger screens: the bento grid. */}
+        <div ref={rowRef} className="flex md:grid md:grid-cols-3 gap-4 md:gap-6 md:auto-rows-[minmax(280px,auto)] overflow-x-auto md:overflow-visible snap-x snap-mandatory -mx-6 px-6 md:mx-0 md:px-0 pb-2 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {featuresData.map((feature, i) => (
             <BentoCard
               key={i}
@@ -438,6 +468,7 @@ export default function Features() {
             />
           ))}
         </div>
+        <p className="md:hidden text-[#6E665A] text-xs mt-3">Swipe or wait for more →</p>
 
         {/* EXPLORE ALL FEATURES CTA */}
         <motion.div

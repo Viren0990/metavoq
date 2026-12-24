@@ -66,7 +66,7 @@ export default function ContactForm() {
           onChange={handleChange}
         />
         <label htmlFor="erp-Business" className="absolute left-0 top-3 text-[#6E665A] text-sm transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#80601F] peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-xs peer-not-placeholder-shown:text-[#80601F]">
-          Jewelry Business Name
+          Jewellery Business Name
         </label>
       </div>
 

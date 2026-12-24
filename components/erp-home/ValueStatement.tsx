@@ -25,11 +25,9 @@ export default function ValueStatement() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-[#D6B373] text-xs font-bold tracking-[0.3em] uppercase mb-6 flex items-center justify-center space-x-4"
+          className="text-[#D6B373] text-2xl md:text-3xl font-serif mb-6"
         >
-          <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-          <span>What is Metavoq?</span>
-          <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
+          What is Metavoq?
         </motion.h2>
 
         {/* Main statement */}

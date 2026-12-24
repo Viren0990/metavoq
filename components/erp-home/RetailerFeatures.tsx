@@ -168,7 +168,7 @@ const PhoneMockup = () => (
 
 export default function RetailerFeatures() {
   return (
-    <section id="b2b-buyers" className="scroll-mt-24 w-full bg-[#F6F0E3] py-24 px-6 md:px-12 relative overflow-hidden">
+    <section id="b2b-buyers" className="scroll-mt-24 w-full bg-[#F6F0E3] py-16 md:py-24 px-6 md:px-12 relative overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-80 h-80 bg-[#D6B373]/5 rounded-full blur-[100px]"></div>
       <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#D6B373]/5 rounded-full blur-[100px]"></div>
@@ -180,15 +180,10 @@ export default function RetailerFeatures() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="text-center mb-16 space-y-4"
+          className="text-left md:text-center mb-10 md:mb-16 space-y-4"
         >
-          <p className="text-[#80601F] text-xs font-bold tracking-[0.3em] uppercase flex items-center justify-center space-x-4">
-            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-            <span>For Retailers</span>
-            <span className="w-8 h-[1px] bg-[#D6B373]/50"></span>
-          </p>
           <h2 className="text-3xl md:text-5xl font-serif text-[#1C1813]">
-            A <span className="text-[#80601F]">Premium</span> B2B Jewellery Buying Experience
+            The ordering app your retailers use
           </h2>
           <p className="text-[#665E52] max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
             Your B2B buyers get a Flipkart-like shopping experience — browse catalogues, save favourites, place orders, and track deliveries, all from their device.
@@ -232,7 +227,7 @@ export default function RetailerFeatures() {
                       <p className="text-[#665E52] text-xs leading-relaxed mb-2">
                         {feature.description}
                       </p>
-                      <span className="inline-block bg-[#D6B373]/10 text-[#80601F] text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
+                      <span className="inline-block bg-[#D6B373]/10 text-[#80601F] text-[11px] font-medium px-2 py-0.5 rounded-full">
                         {feature.highlight}
                       </span>
                     </div>
@@ -249,7 +244,7 @@ export default function RetailerFeatures() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-20 max-w-4xl mx-auto bg-[#1C1813] rounded-3xl p-8 md:p-12 text-center relative overflow-hidden"
+          className="mt-12 md:mt-20 max-w-4xl mx-auto bg-[#1C1813] rounded-3xl p-8 md:p-12 text-left md:text-center relative overflow-hidden"
         >
           {/* Subtle background glow */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#D6B373]/10 rounded-full blur-[80px]"></div>
@@ -257,14 +252,14 @@ export default function RetailerFeatures() {
           
           <div className="relative z-10">
             <h3 className="text-2xl md:text-4xl font-serif text-white mb-4">
-              Ready to Upgrade Your <span className="text-[#D6B373]">Jewellery Business?</span>
+              See both editions on a free demo
             </h3>
             <p className="text-[#B5AC9C] max-w-xl mx-auto mb-8 text-sm md:text-base">
-              Experience the power of Metavoq&apos;s Retailer and Wholesaler editions firsthand. Get a personalized walkthrough tailored to your operations.
+              Book a call and we&apos;ll walk you through the Retailer and Wholesaler editions.
             </p>
             <Link
               href="/contact" 
-              className="inline-flex items-center gap-2 bg-[#D6B373] text-[#1C1813] px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase hover:bg-[#D9BE92] hover:scale-105 transition-all duration-300 shadow-lg shadow-[#D6B373]/20"
+              className="inline-flex items-center gap-2 bg-[#D6B373] text-[#1C1813] px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase hover:bg-[#D9BE92] transition-colors duration-300 shadow-lg shadow-[#D6B373]/20"
             >
               Book a Free Demo
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>

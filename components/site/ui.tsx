@@ -92,9 +92,9 @@ export function TrustStats({ label }: { label: string }) {
 
 /** Closing demo-request block used across ERP pages. */
 export function ContactSection({
-  eyebrow = "Get Started",
-  title = (<>Ready to <span className="mv-gold">Transform</span> Your Jewelry Business?</>),
-  lede = "Book a personalized demo with our experts.",
+  eyebrow,
+  title = "Book a free demo",
+  lede = "Leave your details and our team will call you to set up a demo.",
   headingLevel = "h2",
 }: {
   eyebrow?: ReactNode;
@@ -107,8 +107,8 @@ export function ContactSection({
     <section id="contact" className="mv-section">
       <div className="mv-wrap mv-split">
         <div>
-          <div className="mv-eyebrow">{eyebrow}</div>
-          <H className="mv-h2" style={{ marginTop: "24px" }}>{title}</H>
+          {eyebrow && <div className="mv-eyebrow">{eyebrow}</div>}
+          <H className="mv-h2" style={{ marginTop: eyebrow ? "24px" : 0 }}>{title}</H>
           <p className="mv-lede" style={{ fontSize: "17px" }}>{lede}</p>
           <p className="mv-text mv-mt">
             Or call <a className="mv-inline-link" href={CONTACT.phoneHref}>{CONTACT.phoneDisplay}</a>, write to{" "}
@@ -134,18 +134,19 @@ export function CrossSell({ current, title }: { current: keyof typeof CROSS; tit
   return (
     <section className="mv-section mv-section--alt">
       <div className="mv-wrap">
-        <SectionHead eyebrow="One platform" title={title} />
-        <div className="mv-grid mv-grid--wide mv-mt-l">
+        <SectionHead title={title} />
+        {/* A ruled list rather than matching cards. */}
+        <div className="mv-cross mv-mt-l">
           {others.map((k) => {
             const c = CROSS[k];
             return (
-              <Link key={k} href={c.href} className="mv-card mv-card--hover">
-                <div className="mv-row" style={{ justifyContent: "space-between" }}>
+              <Link key={k} href={c.href} className="mv-cross__row">
+                <span className="mv-cross__name">
                   <span className="mv-h3">{c.name}</span>
                   {k === "erp" ? <span className="mv-badge">Live</span> : <span className="mv-badge mv-badge--soon">Coming soon</span>}
-                </div>
-                <p className="mv-text" style={{ marginTop: "16px" }}>{c.text}</p>
-                <span className="mv-arrow-link" style={{ marginTop: "20px" }}>{c.cta} <span aria-hidden="true">→</span></span>
+                </span>
+                <p className="mv-text">{c.text}</p>
+                <span className="mv-arrow-link">{c.cta} <span aria-hidden="true">→</span></span>
               </Link>
             );
           })}
