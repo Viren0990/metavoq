@@ -41,7 +41,7 @@ function Chip({ tone, children }: { tone: 'green' | 'amber' | 'gold'; children: 
 }
 
 /** Simple gold line drawings standing in for product photos. */
-function Jewel({ kind }: { kind: number }) {
+export function Jewel({ kind }: { kind: number }) {
   const g = { fill: 'none', stroke: '#A8822F', strokeWidth: 1.6, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
   const shapes = [
     <g key="n" {...g}><path d="M22 18 C24 44 40 56 50 56 C60 56 76 44 78 18" /><path d="M30 34 l-3 4 M38 44 l-2 5 M50 48 v6 M62 44 l2 5 M70 34 l3 4" /><path d="M50 56 l-5 7 5 7 5-7 z" /></g>,
