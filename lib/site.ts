@@ -19,8 +19,8 @@ export const CONTACT = {
 
 /** Checkout on metavoq.com (Razorpay, same account as dmdgold.com; metavoq.com is approved on it). */
 export const CHECKOUT_URL = "/checkout";
-/** Buy Now buttons stay hidden until a test payment has gone through on the live site. Flip to true to show them. */
-export const SHOW_CHECKOUT = false;
+/** Buy Now buttons on the pricing page (switched on after a live test payment went through). */
+export const SHOW_CHECKOUT = true;
 
 export const FOUNDER = {
   name: "Dhanaji Macchindra Dabade",

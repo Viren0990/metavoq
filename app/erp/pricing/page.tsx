@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ContactSection, CrossSell, JsonLd, PageHero } from "@/components/site/ui";
 import { CHECKOUT_URL, PRICING_PLANS, SHOW_CHECKOUT } from "@/lib/site";
 import { breadcrumbJsonLd, erpSoftwareJsonLd, pageMetadata } from "@/lib/seo";
@@ -37,9 +38,9 @@ export default function PricingPage() {
                   {p.features.map((f) => <li key={f}>{f}</li>)}
                 </ul>
                 {SHOW_CHECKOUT && (
-                  <a href={`${CHECKOUT_URL}?plan=${p.id}`} className="mv-btn" style={{ marginTop: "32px" }}>
+                  <Link href={`${CHECKOUT_URL}?plan=${p.id}`} className="mv-btn" style={{ marginTop: "32px" }}>
                     Buy Now <span className="mv-sr">— {p.name}</span> <span aria-hidden="true">→</span>
-                  </a>
+                  </Link>
                 )}
               </article>
             ))}
