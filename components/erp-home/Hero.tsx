@@ -4,7 +4,7 @@ import ScreenFan from './ScreenFan';
 /** /erp hero: dmdgold.com's headline and buttons, with a fan of ERP screens below. */
 export default function Hero() {
   return (
-    <section className="relative flex flex-col w-full md:h-[calc(100svh-8.5rem)] md:min-h-[600px] overflow-hidden">
+    <section className="relative flex flex-col w-full h-[calc(100svh-7.25rem)] min-h-[560px] md:h-[calc(100svh-8.5rem)] md:min-h-[600px] overflow-hidden">
       <div className="relative z-10 flex flex-col items-center pt-10 md:pt-14 lg:[@media(max-height:800px)]:pt-10 px-5">
         <div className="text-center space-y-4 md:space-y-5">
           <p className="erp-rise text-[#80601F] text-[10px] md:text-sm font-bold tracking-[0.3em] uppercase" style={{ animationDelay: '50ms' }}>

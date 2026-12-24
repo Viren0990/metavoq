@@ -467,6 +467,16 @@ export default function Features() {
               delay={i}
             />
           ))}
+          {/* Phones: the row ends in an arrow-shaped card to the full features page */}
+          <Link
+            href="/erp/features"
+            className="md:hidden w-[62%] shrink-0 snap-center self-center flex flex-col justify-center gap-3 bg-[#1C1813] text-[#FFFDF8] pl-6 pr-14 py-12 rounded-l-2xl"
+            style={{ clipPath: 'polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%)' }}
+          >
+            <span className="text-2xl font-serif leading-tight">See all features</span>
+            <span className="text-sm text-[#E6C273]">Tap to open the features page</span>
+            <ChevronRight className="w-7 h-7 text-[#E6C273]" />
+          </Link>
         </div>
         <p className="md:hidden text-[#6E665A] text-xs mt-3">Swipe or wait for more →</p>
 

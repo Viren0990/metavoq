@@ -29,10 +29,10 @@ const ERP_NARROW: Stage = {
 const ERP_PHONE: Stage = {
   w: 520, h: 340,
   cards: [
-    { View: InventoryVisual, x: 92, y: 44, rot: -9, scale: 0.42, z: 1 },
-    { View: BillingDeskVisual, x: 210, y: 0, rot: -3, scale: 0.5, z: 3 },
-    { View: KarigarVisual, x: 330, y: 12, rot: 4, scale: 0.47, z: 2 },
-    { View: B2BEcommerceStoreVisual, x: 432, y: 48, rot: 9, scale: 0.42, z: 1 },
+    { View: InventoryVisual, x: 118, y: 44, rot: -9, scale: 0.42, z: 1 },
+    { View: BillingDeskVisual, x: 250, y: 0, rot: -3, scale: 0.5, z: 3 },
+    { View: KarigarVisual, x: 372, y: 14, rot: 4, scale: 0.46, z: 2 },
+    { View: B2BEcommerceStoreVisual, x: 462, y: 50, rot: 9, scale: 0.42, z: 1 },
   ],
 };
 
@@ -51,8 +51,9 @@ export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout
     const ro = new ResizeObserver(([entry]) => {
       const { width, height } = entry.contentRect;
       if (width < 520) {
-        // On phones the width sets the size; the box grows to fit instead of shrinking the screens.
-        setFit({ mode: 'phone', scale: Math.min(1.1, width / PHONE.w) });
+        // On phones the hero fills the screen: grow the fan into the height left under the
+        // headline, letting the outer screens run off the edges a little.
+        setFit({ mode: 'phone', scale: Math.min((width / PHONE.w) * 1.35, Math.max(height, 200) / (PHONE.h * 0.95)) });
         return;
       }
       const wide = width >= 700;
@@ -68,7 +69,7 @@ export default function ScreenFan({ layout = 'erp', fade = '#FDFAF3' }: { layout
 
   const stage = fit?.mode === 'phone' ? PHONE : fit?.mode === 'narrow' ? NARROW : WIDE;
   return (
-    <div ref={ref} aria-hidden="true" className="relative w-full flex-1 min-h-[240px] md:min-h-[270px] overflow-hidden" style={fit?.mode === 'phone' ? { minHeight: Math.round(PHONE.h * fit.scale * 0.92) } : undefined}>
+    <div ref={ref} aria-hidden="true" className="relative w-full flex-1 min-h-[240px] md:min-h-[270px] overflow-hidden" style={fit?.mode === 'phone' ? { minHeight: 200 } : undefined}>
       {fit && (
         <div
           className="absolute left-1/2 top-0"
