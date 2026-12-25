@@ -5,19 +5,19 @@ import PhoneMock from './PhoneMock';
 /** /erp hero: dmdgold.com's headline and buttons. Larger screens get a fan of ERP screens below; phones get one phone-sized billing screen. */
 export default function Hero() {
   return (
-    <section className="relative flex flex-col w-full h-[calc(100svh-7.25rem)] min-h-[540px] md:h-[calc(100svh-8.5rem)] md:min-h-[600px] overflow-hidden">
+    <section className="relative flex flex-col w-full h-[calc(100svh-7.25rem)] min-h-[540px] md:h-[calc(100svh-6.9rem)] md:min-h-[460px] overflow-hidden">
       {/* Phones: gold glow and fine rings behind the phone */}
       <div aria-hidden="true" className="md:hidden pointer-events-none absolute left-1/2 bottom-[-180px] -translate-x-1/2 w-[640px] h-[640px] rounded-full" style={{ background: 'radial-gradient(circle, rgba(214,179,115,.38) 0%, rgba(214,179,115,.12) 38%, transparent 62%)' }} />
       <div aria-hidden="true" className="md:hidden pointer-events-none absolute left-1/2 bottom-[-150px] -translate-x-1/2 w-[520px] h-[520px] rounded-full border border-[#D6B373]/40" />
       <div aria-hidden="true" className="md:hidden pointer-events-none absolute left-1/2 bottom-[-90px] -translate-x-1/2 w-[400px] h-[400px] rounded-full border border-[#D6B373]/30" />
 
-      <div className="relative z-10 flex flex-col items-center pt-8 md:pt-14 lg:[@media(max-height:800px)]:pt-10 px-5">
-        <div className="text-center space-y-5">
+      <div className="relative z-10 flex flex-col items-center pt-8 md:pt-14 md:[@media(max-height:800px)]:pt-7 px-5">
+        <div className="text-center space-y-5 md:[@media(max-height:800px)]:space-y-4">
           <p className="erp-rise text-[#80601F] text-[10px] md:text-sm font-bold tracking-[0.3em] uppercase" style={{ animationDelay: '50ms' }}>
             Built by a Jeweller, for Jewellers
           </p>
 
-          <h1 className="erp-rise text-[#1C1813] text-[clamp(2.2rem,9.8vw,2.75rem)] leading-[1.1] sm:text-4xl md:text-5xl lg:text-[3.6rem] lg:[@media(max-height:800px)]:text-[3rem] font-serif md:leading-[1.15]" style={{ animationDelay: '150ms' }}>
+          <h1 className="erp-rise text-[#1C1813] text-[clamp(1.85rem,8.3vw,2.4rem)] leading-[1.1] sm:text-4xl md:text-5xl lg:text-[3.6rem] lg:[@media(max-height:800px)]:text-[2.9rem] lg:[@media(max-height:680px)]:text-[2.6rem] font-[family-name:var(--font-hero)] font-normal tracking-[-0.01em] md:leading-[1.15]" style={{ animationDelay: '150ms' }}>
             {/* Phones: three lines (Making Your / Jewellery Business / Just Got Simpler.). Larger screens: two. */}
             Making Your <br className="md:hidden" /><span className="text-[#80601F]">Jewellery Business</span> <br /> Just Got Simpler.
           </h1>
@@ -48,7 +48,7 @@ export default function Hero() {
         <PhoneMock />
       </div>
 
-      <div className="relative hidden md:flex flex-col flex-1 mt-10">
+      <div className="relative hidden md:flex flex-col flex-1 mt-10 md:[@media(max-height:800px)]:mt-6">
         <ScreenFan />
       </div>
     </section>
